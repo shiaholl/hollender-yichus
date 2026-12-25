@@ -940,6 +940,8 @@
     },
     {
       "id": "mordechai-hersh-weiss",
+      "siblingsTitle": { "yi": "שוועסטער פון ר' מרדכי צבי (הערש) ווייס", "en": "Sisters of R' Mordechai Tzvi (Hersh) Weiss" },
+      "siblings": [{"yi": "אילאנקא ליבע פריעדמאן (ווייס) הי\"ד", "en": "Ilonka Libe Friedmann (Weisz) הי\"ד"}],
       "branch": "weiss",
       "gen": 3,
       "name": {
@@ -963,8 +965,8 @@
         "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (ב 12 - 41)"
       },
       "story": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל, אב\"ד סאטמאר, און פון דעם בעל שם אליעזר זי\"ע, און ער איז אויך געווען פון די מבאי ביתו פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. דער הספד אין דער אידישער צייטונג שרייבט אז אין תשכ\"ג איז ער בחסדי ד' ארויסגעקומען אויף דער פרייער וועלט, געקומען קיין ניו יארק, און זיך באזעצט אין וויליאמסבורג. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף יד ושם און אויף דער סאטמארער מארטירער ליסטע ווערט אילאנקא ליבע פריעדמאן (ווייס), 28 יאר אלט, פון בערקו לעבן סאטמאר, די ווייב פון זלמן יחזקאל פריעדמאן, וואס איז אומגעקומען אין אוישוויץ אין מאי 1944 צוזאמען מיט אירע פיר קליינע קינדער אגי, יענעווקע, זשוזשיקא, און יאזשיקא, פארשריבן אלס א טאכטער פון יוסף חיים ווייס. מסתמא איז זי געווען איינע פון די זעקס שוועסטער וואס זענען אומגעקומען הי\"ד אין אוישוויץ.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l, the av beis din of Satmar, and of the Shem Eliezer zy\"a, and he was also a frequent visitor in the home of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for a year and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. The Yiddish newspaper obituary writes that in 5723 (תשכ\"ג) he came out to the free world, came to New York, and settled in Williamsburg. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman. Yad Vashem and the Satu Mare Martyrs List record Ilonka Libe Friedmann (Weisz), age 28, of Bercu near Satu Mare, married to Zoltan Jehezkel Friedmann, who was murdered at Auschwitz in May 1944 together with her four young children Agi, Jenoke, Zsuzsika, and Jozsika, as a daughter of Jozsef Haym Weisz. She was likely one of the six sisters who perished הי\"ד in Auschwitz."
       }
     },
     {
@@ -1240,6 +1242,7 @@
     },
     {
       "id": "shia-eimer",
+      "siblings": [{"yi": "נפתלי (נאנדאר) איימער הי\"ד (געבוירן 1920 אין מאטעסאלקא)", "en": "Naftali (Nandor) Eimer הי\"ד (born 1920 in Mátészalka)"}, {"yi": "צבי", "en": "Tzvi"}],
       "branch": "eimer",
       "gen": 3,
       "name": {
@@ -1269,6 +1272,7 @@
     },
     {
       "id": "esther-yenta-eimer",
+      "siblings": [{"yi": "ישראל משה שטיינבערגער (האט איבערגעלעבט)", "en": "Yisrael Moshe Steinberger (survived)"}, {"yi": "חיים שטיינבערגער הי\"ד (געבוירן 1904, שוחט אין הערנאדסענטאנדראש, ווייב פייגא (קרויס), אומגעקומען 1943 אין אוקריינא)", "en": "Chaim Steinberger הי\"ד (born 1904, shochet in Hernádszentandrás, married Feiga (Krausz), died 1943 in Ukraine)"}, {"yi": "אייזיק לייב שטיינבערגער הי\"ד (געבוירן 1905 אין נירבאטאר, סוחר אין אויפעסט, ווייב אסתר (פריימאן))", "en": "Aizik Leib Steinberger הי\"ד (born 1905 in Nyírbátor, merchant in Újpest, married Ester (Freiman))"}, {"yi": "ליפא שטיינבערגער הי\"ד (געבוירן 1908, בעל הבית פון א דרוקעריי, ווייב מלכה (פרייז))", "en": "Lipa Steinberger הי\"ד (born 1908, print shop owner, married Malka (Preis))"}, {"yi": "פריידא שטיינבערגער הי\"ד (געבוירן 1922, נייטארין)", "en": "Frieda Steinberger הי\"ד (born 1922, seamstress)"}, {"yi": "בן ציון (בענציון) שטיינבערגער הי\"ד (געבוירן 1925, איינבינדער)", "en": "Bencijon (Ben Zion) Steinberger הי\"ד (born 1925, bookbinder)"}],
       "branch": "eimer",
       "gen": 3,
       "name": {
@@ -1732,13 +1736,13 @@
     {
       "year": "1950s",
       "title": {
-        "yi": "אכט יאר אין קאמוניסטישער תפיסה, קיין איין נאמען נישט ארויסגעגעבן",
-        "en": "Eight Years in Communist Prison, Not One Name Given"
+        "yi": "א יאר אין קאמוניסטישער תפיסה, קיין איין נאמען נישט ארויסגעגעבן",
+        "en": "A Year in Communist Prison, Not One Name Given"
       },
       "branch": "weiss",
       "body": {
-        "yi": "נאך דער צווייטער וועלט מלחמה איז ר' מרדכי הערש ווייס ז\"ל געבליבן אין סאטמאר, רומעניע, וואו ער האט מיט מסירת נפש אנגעהאלטן אידישקייט אונטער דער שווערער קאמוניסטישער רעגירונג און געדינט אלס מלמד פאר אידישע קינדער. צוליב זיין ארבעט פאר חינוך און הצלת ישראל האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף גאנצע אכט יאר. זיי האבן אים אנגעבאטן לייכטערע באהאנדלונג אויב ער וועט אויסזאגן די נעמען פון אנדערע עסקנים און אידן, אבער ער האט זיך פעסט אפגעזאגט. זיי האבן אים געשלאגן מכות רצח, און ער האט בעסער געליטן שווערע יסורים איידער איבערצוגעבן אפילו איין איד אין די אכזריותדיגע הענט פון דער רעגירונג. אין יענע יארן איז ער אויך געווען שטארק נאענט צום סקולענער רבי'ן זצ\"ל, וועלכער האט אים שטארק מחשיב געווען פאר זיינע גרויסע מעשים פאר כלל ישראל.",
-        "en": "After the Second World War, R' Mordechai Hersh Weiss z\"l stayed on in Satmar, Romania, keeping Yiddishkeit alive under the harsh Communist regime and serving as a melamed for young Jewish children. Because of his devotion to Torah education and helping fellow Jews, the authorities imprisoned him for eight full years. They pressed him to give up the names of other Jews and activists, beating him mercilessly when he refused. He chose to endure brutal suffering rather than hand even a single Jew over to the regime. During those years he also stood close to the Skulener Rebbe zt\"l, who held him in deep esteem for his quiet heroism in hatzalas Yisrael."
+        "yi": "נאך דער צווייטער וועלט מלחמה איז ר' מרדכי הערש ווייס ז\"ל געבליבן אין סאטמאר, רומעניע, וואו ער האט מיט מסירת נפש אנגעהאלטן אידישקייט אונטער דער שווערער קאמוניסטישער רעגירונג און געדינט אלס מלמד פאר אידישע קינדער. צוליב זיין ארבעט פאר חינוך און הצלת ישראל האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט. זיי האבן אים אנגעבאטן לייכטערע באהאנדלונג אויב ער וועט אויסזאגן די נעמען פון אנדערע עסקנים און אידן, אבער ער האט זיך פעסט אפגעזאגט. זיי האבן אים געשלאגן מכות רצח, און ער האט בעסער געליטן שווערע יסורים איידער איבערצוגעבן אפילו איין איד אין די אכזריותדיגע הענט פון דער רעגירונג. אין יענע יארן איז ער אויך געווען שטארק נאענט צום סקולענער רבי'ן זצ\"ל, וועלכער האט אים שטארק מחשיב געווען פאר זיינע גרויסע מעשים פאר כלל ישראל.",
+        "en": "After the Second World War, R' Mordechai Hersh Weiss z\"l stayed on in Satmar, Romania, keeping Yiddishkeit alive under the harsh Communist regime and serving as a melamed for young Jewish children. Because of his devotion to Torah education and helping fellow Jews, the authorities imprisoned him for a year. They pressed him to give up the names of other Jews and activists, beating him mercilessly when he refused. He chose to endure brutal suffering rather than hand even a single Jew over to the regime. During those years he also stood close to the Skulener Rebbe zt\"l, who held him in deep esteem for his quiet heroism in hatzalas Yisrael."
       }
     },
     {
@@ -2514,8 +2518,8 @@
                       "en": "2x Great-grandparents (Weiss)"
                     },
                     "story": {
-                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס).",
-                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss)."
+                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס). אין דעם הספד אין דער אידישער צייטונג אויף זייער זון ר' מרדכי הערש ווערט זיין טאטע ר' יוסף חיים ז\"ל אנגערופן \"דער ארויסגעבער פון דעם קובץ 'מגד ירחים' אין סאטמאר\".",
+                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss). The Yiddish newspaper obituary for their son R' Mordechai Hersh calls his father R' Yosef Chaim z\"l \"the publisher of the journal 'מגד ירחים' in Satmar\"."
                     }
                   }
                 }
@@ -2623,8 +2627,27 @@
                       "en": "Parents of R' Chaim Zafir"
                     },
                     "story": {
-                      "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען. לויט די משפחה רעקארדס האט ר' אפרים צבי פריער געהייסן זאפרין, און איז נפטר געווארן אין 1929. העניא (בערקאוויטש) איז נפטר געווארן אין 1940.",
-                      "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name. Family records show R' Ephraim Tzvi was born Zafrin, and he passed away in 1929. Henya (Berkovitz) passed away in 1940."
+                      "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען. לויט די משפחה רעקארדס האט ר' אפרים צבי פריער געהייסן זאפרין, און איז נפטר געווארן אין 1929. העניא (בערקאוויטש) איז נפטר געווארן אין 1940. אויף א יד ושם בלאט פאר אפרים צבי זאפיר פון קארולי, וואס אליעזר זאב זאפיר האט אריינגעגעבן, שטייט אז ער איז געווען א זון פון דוד דוב, זיין ווייב העניא, און אז ער איז אומגעקומען הי\"ד.",
+                      "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name. Family records show R' Ephraim Tzvi was born Zafrin, and he passed away in 1929. Henya (Berkovitz) passed away in 1940. A Yad Vashem page for Efraim Tzvi Zafir of Carei, submitted by Eliezer Zeev Zafir, lists him as the son of David Dov, married to Henia, and says he perished הי\"ד."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "z4a-dd",
+                  "name": {
+                    "yi": "ר' דוד דוב זאפיר",
+                    "en": "R' Dovid Dov Zafir"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "טאטע פון ר' אפרים צבי זאפיר ז\"ל",
+                      "en": "Father of R' Ephraim Tzvi Zafir z\"l"
+                    },
+                    "story": {
+                      "yi": "ר' דוד דוב זאפיר, דער טאטע פון ר' אפרים צבי זאפיר ז\"ל (דער טאטע פון ר' חיים זאפיר). אויף א יד ושם בלאט פאר אפרים צבי זאפיר פון קארולי, וואס אליעזר זאב זאפיר האט אריינגעגעבן, שטייט אז ער איז געווען א זון פון דוד דוב, און זיין ווייב העניא.",
+                      "en": "R' Dovid Dov Zafir, father of R' Ephraim Tzvi Zafir z\"l (the father of R' Chaim Zafir). A Yad Vashem page for Efraim Tzvi Zafir of Carei, submitted by Eliezer Zeev Zafir, lists him as the son of David Dov, married to Henia."
                     }
                   }
                 }
@@ -2721,8 +2744,8 @@
                       "en": "Murdered in the Holocaust, May 1944"
                     },
                     "story": {
-                      "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
-                      "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                      "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות. אויף ר' יהושע איימער'ס מצבה אין בני ברק שטייט: \"ואמו האה\"ח מ' פייגא בת הרה\"ח ר' יצחק אייזיק, כ\"ח אייר תש\"ד\". אויף יד ושם בלעטער וואס אברהם מרדכי קליין האט אריינגעגעבן, פון נעמען וואס זענען געשריבן אין ספרים, ווערט ר' צבי איימער'ס ווייב, א טאכטער פון ר' יצחק אייזיק (גינצלער), פארשריבן אלס אסתר, אומגעקומען אין אוישוויץ.",
+                      "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos. On R' Shia Eimer's own matzeiva in Bnei Brak it says: \"ואמו האה\"ח מ' פייגא בת הרה\"ח ר' יצחק אייזיק, כ\"ח אייר תש\"ד\", his mother Feiga bas R' Yitzchak Isaac, 28 Iyar 5704. Yad Vashem pages submitted by Avraham Mordechai Klein, from names written in seforim, list Tzvi Eimer's wife, daughter of Yitzchak Isaac (Gintzler), as Ester, murdered at Auschwitz."
                     }
                   }
                 }
@@ -2797,6 +2820,10 @@
                     "en": "May 1944"
                   },
                   "detail": {
+                    "siblingGroups": [
+                        { "title": { "yi": "געשוויסטער פון ר' אברהם צבי שטיינבערגער", "en": "Siblings of R' Avraham Tzvi Steinberger" }, "forParent": "z6b", "siblings": [{"yi": "זאב (וואלף) שטיינבערגער הי\"ד (געבוירן 1881 אין גאניא, סוחר אין דעברעצין, ווייב רבקה (מאנדל))", "en": "Wolf Zeev Steinberger הי\"ד (born 1881 in Ganya, merchant in Debrecen, married Rivka (Mandel))"}, {"yi": "שלמה שטיינבערגער הי\"ד (געבוירן 1883 אין גאניא, מלמד אין נירבאטאר, ווייב רבקה (קאלין))", "en": "Schlomo Steinberger הי\"ד (born 1883 in Ganya, melamed in Nyírbátor, married Rivka (Kalin))"}] },
+                        { "title": { "yi": "געשוויסטער פון רבקה (שווארץ) שטיינבערגער", "en": "Siblings of Rivkah (Schwartz) Steinberger" }, "forParent": "z6b2", "siblings": [{"yi": "שמואל צבי (סאמו) שווארץ הי\"ד (געבוירן 1890 אין נירעדהאז, געוואוינט אין נירבאטאר, ווייב שרה (סערענא))", "en": "Samu Shmuel Tzvi Schwarz הי\"ד (born 1890 in Nyíregyháza, lived in Nyírbátor, married Sara (Serena))"}] }
+                      ],
                     "role": {
                       "yi": "עלטערן פון אסתר יענטא איימער",
                       "en": "Parents of Esther Yenta Eimer"
@@ -2806,8 +2833,8 @@
                       "en": "Murdered in the Holocaust, May 1944"
                     },
                     "story": {
-                      "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
-                      "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name."
+                      "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען. ר' אברהם צבי'ס ציווילער נאמען איז געווען אדאלף. ער איז געבוירן אין 1877 אין גאניא, קארפאטן רוס, און איז געווען א סוחר אין נירבאטאר. ער איז אומגעקומען אין אוישוויץ אין 1944, פארשריבן אויף יד ושם בלעטער וואס זיין זון ישראל משה, וואס האט איבערגעלעבט, און שלמה שטיינבערגער האבן אריינגעגעבן. רבקה (שווארץ) איז געבוירן אין 1882 אין נירעדהאז. אן אנדער יד ושם בלאט שרייבט 1885, אז זי איז געבוירן אין נירבאטאר, און אז איר מאמע האט געהייסן חנה. אויף יד ושם בלעטער פון א קוזין ווערן אויך דערמאנט נאך דריי קינדער: לאגאש (געבוירן 1909), מאנצי (געבוירן 1922), און אראנקא (געבוירן 1923).",
+                      "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name. R' Avraham Tzvi's civil name was Adolf. He was born in 1877 in Ganya, Carpathian Ruthenia, and was a merchant in Nyírbátor. He was murdered at Auschwitz in 1944, as recorded on Yad Vashem pages submitted by his surviving son Yisrael Moshe and by Shlomo Steinberger. Rivkah (Schwartz) was born in 1882 in Nyíregyháza. Another Yad Vashem page gives 1885, says she was born in Nyírbátor, and names her mother as Chana. A cousin's Yad Vashem pages also mention three more children: Lagosch (born 1909), Manzi (born 1922), and Aranka (born 1923)."
                     }
                   }
                 }
@@ -2817,8 +2844,8 @@
                   {
                     "key": "z6b",
                     "name": {
-                      "yi": "ר' ישראל משה ז\"ל",
-                      "en": "R' Yisrael Moshe z\"l"
+                      "yi": "ר' ישראל משה און פריידא שטיינבערגער ז\"ל",
+                      "en": "R' Yisrael Moshe & Freida Steinberger z\"l"
                     },
                     "tag": {
                       "yi": "דור 5 · בני ברק מצבה",
@@ -2826,20 +2853,20 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "טאטע פון ר' אברהם צבי הי\"ד",
-                        "en": "Father of R' Avraham Tzvi הי\"ד"
+                        "yi": "עלטערן פון ר' אברהם צבי שטיינבערגער הי\"ד",
+                        "en": "Parents of R' Avraham Tzvi Steinberger הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה.",
-                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe."
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה. אויף יד ושם בלעטער וואס זייער זון ישראל משה, וואס האט איבערגעלעבט, און שלמה שטיינבערגער האבן אריינגעגעבן, ווערן ר' אברהם צבי'ס עלטערן פארשריבן אלס ישראל משה און פריידא.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe. Yad Vashem pages submitted by their surviving son Yisrael Moshe and by Shlomo Steinberger name R' Avraham Tzvi's parents as Yisrael Moshe and Freida."
                       }
                     }
                   },
                   {
                     "key": "z6b2",
                     "name": {
-                      "yi": "ר' זאב דוב ז\"ל",
-                      "en": "R' Zev Dov z\"l"
+                      "yi": "ר' זאב דוב און חיה שווארץ ז\"ל",
+                      "en": "R' Zev Dov & Chaya Schwartz z\"l"
                     },
                     "tag": {
                       "yi": "דור 5 · בני ברק מצבה",
@@ -2847,12 +2874,12 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "טאטע פון רבקה הי\"ד",
-                        "en": "Father of Rivkah הי\"ד"
+                        "yi": "עלטערן פון רבקה (שווארץ) הי\"ד",
+                        "en": "Parents of Rivkah (Schwartz) הי\"ד"
                       },
                       "story": {
-                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב.",
-                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov."
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב. אויף א יד ושם בלאט וואס זייער אייניקל ישראל משה שטיינבערגער האט אריינגעגעבן, ווערן רבקה'ס עלטערן פארשריבן אלס זאב דוב און חיה. אן אנדער בלאט, פון א קוזין, שרייבט אז איר מאמע האט געהייסן חנה.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov. A Yad Vashem page submitted by their grandson Yisrael Moshe Steinberger names Rivkah's parents as Zeev Dov and Chaya. Another page, submitted by a cousin, names her mother as Chana."
                       }
                     }
                   }

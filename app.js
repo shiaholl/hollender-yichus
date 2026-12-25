@@ -2121,7 +2121,7 @@
     "chaya-sarah-zafir": { parents: ["z4b"], spouse: ["chaim-zafir"], children: ["dovid-dov-zafir"] },
     "shia-eimer": { parents: ["z5a"], spouse: ["esther-yenta-eimer"], children: ["rivkah-zafir"] },
     "esther-yenta-eimer": { parents: ["z5b"], spouse: ["shia-eimer"], children: ["rivkah-zafir"] },
-    "z4a": { children: ["chaim-zafir"] },
+    "z4a": { parents: ["z4a-dd"], children: ["chaim-zafir"] }, "z4a-dd": { children: ["z4a"] },
     "z4b": { children: ["chaya-sarah-zafir"] },
     "z5a": { parents: ["z6a", "z6a2"], children: ["shia-eimer"] },
     "z5b": { parents: ["z6b", "z6b2"], children: ["esther-yenta-eimer"] },
@@ -2175,6 +2175,7 @@
     "h5b-eb>h4b": { en: "R' Yosef Chaim HaKohen Weiss's wife (daughter)", yi: "ר' יוסף חיים הכהן ווייס'ס ווייב (טאכטער)" },
     "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) Weiss z\"l", yi: "ר' מרדכי צבי (הערש) ווייס ז\"ל" },
     "h4b-g>breindel-leah-weiss": { en: "Breindel Leah Weiss (Guttman) a\"h", yi: "בריינדל לאה ווייס (גוטמאן) ע\"ה" },
+    "z4a-dd>z4a": { en: "R' Ephraim Tzvi Zafir z\"l", yi: "ר' אפרים צבי זאפיר ז\"ל" },
     "z4a>chaim-zafir": { en: "R' Chaim Zafir z\"l", yi: "ר' חיים זאפיר ז\"ל" },
     "z4b>chaya-sarah-zafir": { en: "Baba Chaya Sarah (Gross) Zafir a\"h", yi: "באבא חיה שרה (גראס) זאפיר ע\"ה" },
     "z5a>shia-eimer": { en: "R' Shia Eimer z\"l", yi: "ר' יהושע איימער ז\"ל" },
@@ -2193,8 +2194,8 @@
     "esther-yenta-eimer>z5b": { en: "R' Avraham Tzvi & Rivkah הי\"ד (Esther Yenta's parents)", yi: "ר' אברהם צבי און רבקה הי\"ד (אסתר יענטא'ס עלטערן)" },
     "z5a>z6a": { en: "R' Naftali Eimer (R' Tzvi's father)", yi: "ר' נפתלי איימער (ר' צבי'ס טאטע)" },
     "z5a>z6a2": { en: "R' Yitzchak Isaac (Feiga's father)", yi: "ר' יצחק אייזיק (פייגא'ס טאטע)" },
-    "z5b>z6b": { en: "R' Yisrael Moshe (R' Avraham Tzvi's father)", yi: "ר' ישראל משה (ר' אברהם צבי'ס טאטע)" },
-    "z5b>z6b2": { en: "R' Zev Dov (Rivkah's father)", yi: "ר' זאב דוב (רבקה'ס טאטע)" }
+    "z5b>z6b": { en: "R' Yisrael Moshe & Freida Steinberger (R' Avraham Tzvi's parents)", yi: "ר' ישראל משה און פריידא שטיינבערגער (ר' אברהם צבי'ס עלטערן)" },
+    "z5b>z6b2": { en: "R' Zev Dov & Chaya Schwartz (Rivkah's parents)", yi: "ר' זאב דוב און חיה שווארץ (רבקה'ס עלטערן)" }
   };
   function chipLabel(id) {
     var s0 = personLabel(id).replace(/^★\s*/, "");
@@ -2203,6 +2204,13 @@
   function relChipText(from, to) { var o = REL_CHIP[from + ">" + to]; return o ? t(o) : chipLabel(to); }
   // ASS75: parent cards show every known child: the direct-line child plus that child's brothers and sisters.
   var REL_ARROW_DOWN = '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function cardSiblingGroups(id) {
+    var p = person(id);
+    if (p && p.siblingGroups) return p.siblingGroups;
+    var n = chainNodes[id];
+    if (n && n.detail && n.detail.siblingGroups) return n.detail.siblingGroups;
+    return null;
+  }
   function cardSiblings(id) {
     var p = person(id);
     if (p) return p.siblings || null;
@@ -2234,6 +2242,8 @@
       out.push({ text: sb });
     }
     if (!KIDS_SKIP_PULL[id]) childIds.forEach(function (c) {
+      var groups = cardSiblingGroups(c);
+      if (groups) { groups.forEach(function (g) { if (g.forParent && g.forParent !== id) return; (g.siblings || []).forEach(add); }); return; }
       var sibs = cardSiblings(c);
       if (!sibs || !sibs.length) return;
       if (SPOUSE_SIBS_OF[c] && SPOUSE_SIBS_OF[c].parent !== id) return;
@@ -2322,12 +2332,12 @@
     var p = person(id), s = sibling(id), n = chainNodes[id];
     var d = { branch: "shared" };
     if (p) {
-      d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsTitle: p.siblingsTitle, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
+      d = { id: p.id, branch: p.branch, name: enName(p.id) || t(p.name), role: t(p.role), dates: t(p.dates), yahrzeit: t(p.yahrzeit), towns: t(p.towns), namesake: t(p.namesake), story: t(p.story), siblings: p.siblings, siblingsTitle: p.siblingsTitle, siblingGroups: p.siblingGroups, siblingsPartial: p.siblingsPartial, image: p.image, badge: t(D.GEN_SHORT[p.gen]) };
     } else if (s) {
       var info = D.SIDE_INFO[s.side];
       d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(s.story) || t(info.parents), towns: t(s.towns), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
-      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, dates: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
+      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, siblingGroups: n.detail.siblingGroups, dates: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
@@ -2354,6 +2364,14 @@
     if (facts) h += '<div class="m-facts">' + facts + "</div>";
     if (d.story) h += '<div class="m-story">' + linkPeople(d.story, d.id, "span") + "</div>";
     h += relChips(d.id, (s || EXTRA_PEOPLE[d.id]) ? familyBlock(d.id) : "");
+    if (d.siblingGroups && d.siblingGroups.length) {
+      d.siblingGroups.forEach(function (g) {
+        if (!g.siblings || !g.siblings.length) return;
+        h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(g.title ? t(g.title) : (yi() ? "געשוויסטער" : "Siblings")) + '</div><div class="m-sibs-list">' +
+          g.siblings.map(function (sb) { return sb.open ? '<button type="button" class="msib-chip msib-open" data-walk="' + esc(sb.open) + '">' + esc(t(sb)) + '</button>' : '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
+          '</div></div>';
+      });
+    }
     if (d.siblings && d.siblings.length) {
       h += '<div class="m-sibs"><div class="m-sibs-title">' + esc(d.siblingsTitle ? t(d.siblingsTitle) : (yi() ? "געשוויסטער" : "Siblings")) + '</div><div class="m-sibs-list">' +
         d.siblings.map(function (sb) { return sb.open ? '<button type="button" class="msib-chip msib-open" data-walk="' + esc(sb.open) + '">' + esc(t(sb)) + '</button>' : '<span class="msib-chip">' + esc(t(sb)) + '</span>'; }).join("") +
