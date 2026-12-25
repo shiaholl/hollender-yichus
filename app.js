@@ -2052,6 +2052,7 @@
     D.PEOPLE.forEach(function (p) { add(p.id, EN_EVERYDAY[p.id] ? { yi: p.name.yi, en: EN_EVERYDAY[p.id] } : p.name, [t2(p.role), t2(p.towns), t2(p.dates), t2(D.TAGS[p.id])].join(" "), p.role); });
     D.ALL_SIBLINGS.forEach(function (x) { var info = D.SIDE_INFO[x.side]; add(x.id, { yi: x.name.yi + (info.surname.yi ? " " + info.surname.yi : ""), en: EN_EVERYDAY[x.id] ? (EN_EVERYDAY[x.id] + ((x.side === "shia" || x.side === "yides") && info.surname.en ? " " + info.surname.en : "")) : x.name.en + (info.surname.en ? " " + info.surname.en : "") }, t2(info.strip) + " " + x.name.en, info.strip); });
     Object.keys(chainNodes).forEach(function (k) { var n = chainNodes[k]; if (n.detail) add(k, { yi: n.name.yi.replace(/^★\s*/, ""), en: n.name.en.replace(/^★\s*/, "") }, t2(n.tag) + " " + t2(n.detail.role), n.detail.role || n.tag); });
+    Object.keys(EXTRA_PEOPLE).forEach(function (k) { var ep = EXTRA_PEOPLE[k]; add(ep.id || k, ep.name, [t2(ep.role), t2(ep.towns), t2(ep.dates)].join(" "), ep.role); });
     NAME_LINKS.forEach(function (e) { var it = seen[searchKey(e[0])]; if (it) it.hay += " " + e[1].map(norm).join(" "); });
     SEARCH_INDEX = items;
     return items;
