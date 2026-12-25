@@ -1,0 +1,2698 @@
+(() => {
+  window.FD = {
+  "BRANCH_COLORS": {
+    "hollender": "#8B3A3A",
+    "weiss": "#9A6B16",
+    "zafir": "#2F5D50",
+    "eimer": "#3D5A73",
+    "shared": "#8A6A3B"
+  },
+  "BRANCH_LABELS": {
+    "hollender": {
+      "yi": "האללענדער · פריעדמאן · לאקס",
+      "en": "Hollender · Friedman · Laks"
+    },
+    "weiss": {
+      "yi": "ווייס · גוטמאן",
+      "en": "Weiss · Guttman"
+    },
+    "zafir": {
+      "yi": "זאפיר · גראס",
+      "en": "Zafir · Gross"
+    },
+    "eimer": {
+      "yi": "איימער · שטיינבערגער",
+      "en": "Eimer · Steinberger"
+    },
+    "shared": {
+      "yi": "משפחת האללענדער",
+      "en": "Hollender Family"
+    }
+  },
+  "TAGS": {
+    "matisyahu-hollender": {
+      "yi": "האללענדער",
+      "en": "Hollender"
+    },
+    "chana-faiga-hollender": {
+      "yi": "זאפיר",
+      "en": "Zafir"
+    },
+    "yaakov-zalman-hollender": {
+      "yi": "וויליאמסבורג",
+      "en": "Williamsburg"
+    },
+    "frimet-hollender": {
+      "yi": "ווייס · וויליאמסבורג",
+      "en": "Weiss · Williamsburg"
+    },
+    "dovid-dov-zafir": {
+      "yi": "זאפיר · וויליאמסבורג",
+      "en": "Zafir · Williamsburg"
+    },
+    "rivkah-zafir": {
+      "yi": "איימער · בני ברק",
+      "en": "Eimer · Bnei Brak"
+    },
+    "getzil-sarah-hollender": {
+      "yi": "ראחאוו · פריעדמאן",
+      "en": "Rahov · Friedman"
+    },
+    "getzil-hollender": {
+      "yi": "ראחאוו · קרית יואל",
+      "en": "Rahov · Kiryas Yoel"
+    },
+    "sarah-hollender": {
+      "yi": "פריעדמאן · לאקס",
+      "en": "Friedman · Laks"
+    },
+    "chaim-zafir": {
+      "yi": "בדחן · בני ברק",
+      "en": "Badchan · Bnei Brak"
+    },
+    "yehoshua-esther-eimer": {
+      "yi": "בני ברק",
+      "en": "Bnei Brak"
+    },
+    "yisrael-moshe-hollender": {
+      "yi": "ראחאוו · תש\"ה",
+      "en": "Rahov · 1944"
+    },
+    "avraham-david-laks": {
+      "yi": "מקובל · תש\"ד",
+      "en": "Mekubal · 1944"
+    },
+    "yisrael-dov-laks": {
+      "yi": "לאקס קייט",
+      "en": "Laks chain"
+    },
+    "buczacz-rav": {
+      "yi": "לאקס קייט",
+      "en": "Laks chain"
+    }
+  },
+  "SIBLINGS": [
+    {
+      "id": "sib-shia",
+      "side": "shia",
+      "name": {
+        "yi": "יושע",
+        "en": "Shia"
+      },
+      "parent": false,
+      "towns": {
+        "yi": "מאנסי, ניו יארק",
+        "en": "Monsey, NY"
+      },
+      "story": {
+        "yi": "עלסטער זון פון ר' מתתיהו דוב און חנה פייגא האללענדער. וואוינט אין מאנסי, ניו יארק.",
+        "en": "Eldest son of R' Matisyahu Dov & Chana Faiga Hollender. Lives in Monsey, NY."
+      }
+    },
+    {
+      "id": "sib-elyakim",
+      "side": "shia",
+      "name": {
+        "yi": "אליקים צבי (הערשי)",
+        "en": "Elyakim Tzvi (Hershy)"
+      },
+      "namesake": {
+        "yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל",
+        "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-mordechai",
+      "side": "shia",
+      "name": {
+        "yi": "מרדכי",
+        "en": "Mordechai"
+      },
+      "namesake": {
+        "yi": "הייסט נאך ר' מרדכי פריעדמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער",
+        "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"
+      },
+      "image": {
+        "src": "./photos/mordechai-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "מרדכי האללענדער",
+          "en": "Mordechai Hollender"
+        },
+        "caption": {
+          "yi": "מרדכי האללענדער, יושע'ס ברודער",
+          "en": "Mordechai Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-yisrael-yosef",
+      "side": "shia",
+      "name": {
+        "yi": "ישראל יוסף",
+        "en": "Yisrael Yosef"
+      },
+      "image": {
+        "src": "./photos/yisroel-yosef-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "ישראל יוסף האללענדער",
+          "en": "Yisroel Yosef Hollender"
+        },
+        "caption": {
+          "yi": "ישראל יוסף האללענדער, יושע'ס ברודער",
+          "en": "Yisroel Yosef Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-esther-yenta",
+      "side": "shia",
+      "name": {
+        "yi": "אסתר יענטא",
+        "en": "Esther Yenta"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה",
+        "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"
+      },
+      "image": {
+        "src": "./photos/esther-yenta-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "אסתר יענטא האללענדער",
+          "en": "Esther Yenta Hollender"
+        },
+        "caption": {
+          "yi": "אסתר יענטא האללענדער, יושע'ס שוועסטער",
+          "en": "Esther Yenta Hollender, Shia's sister"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-chaim-zanvil",
+      "side": "shia",
+      "name": {
+        "yi": "חיים זאנוויל",
+        "en": "Chaim Zanvil"
+      },
+      "namesake": {
+        "yi": "נאך ריבניץ, דער ריבניצער רבי זצ\"ל",
+        "en": "Named after the Ribnitzer Rebbe zt\"l"
+      },
+      "image": {
+        "src": "./photos/chaim-zanvil-hollender.jpg",
+        "ratio": "459/1100",
+        "alt": {
+          "yi": "חיים זאנוויל האללענדער",
+          "en": "Chaim Zanvil Hollender"
+        },
+        "caption": {
+          "yi": "חיים זאנוויל האללענדער, יושע'ס ברודער",
+          "en": "Chaim Zanvil Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-moshe",
+      "side": "shia",
+      "name": {
+        "yi": "משה",
+        "en": "Moshe"
+      },
+      "namesake": {
+        "yi": "נאך ברך משה, דער סאטמארער רבי, דער ברך משה זצ\"ל",
+        "en": "Named after the Satmar Rebbe, the Beirach Moshe zt\"l"
+      },
+      "image": {
+        "src": "./photos/moshe-hollender.jpg",
+        "ratio": "488/1100",
+        "alt": {
+          "yi": "משה האללענדער",
+          "en": "Moshe Hollender"
+        },
+        "caption": {
+          "yi": "משה האללענדער, יושע'ס ברודער",
+          "en": "Moshe Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-sarah",
+      "side": "shia",
+      "name": {
+        "yi": "שרה",
+        "en": "Sarah"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר עלטער-באבע שרה האללענדער ע\"ה",
+        "en": "Named after her great-grandmother Sarah Hollender a\"h"
+      },
+      "parent": false
+    }
+  ],
+  "GRAND_SIBLINGS": [
+    {
+      "id": "gp-h-1",
+      "side": "hollender",
+      "name": {
+        "yi": "יוסף חיים משה",
+        "en": "Yosef Chaim Moshe"
+      }
+    },
+    {
+      "id": "gp-h-2",
+      "side": "hollender",
+      "name": {
+        "yi": "מרים גיטל (ליכטענשטיין)",
+        "en": "Miriam Gittel (Lichtenstein)"
+      }
+    },
+    {
+      "id": "gp-h-3",
+      "side": "hollender",
+      "name": {
+        "yi": "פייגא פראדעל (אינדיג)",
+        "en": "Feiga Fradel (Indig)"
+      }
+    },
+    {
+      "id": "gp-h-4",
+      "side": "hollender",
+      "name": {
+        "yi": "מתתיהו דוב",
+        "en": "Matisyahu Dov"
+      },
+      "parent": true
+    },
+    {
+      "id": "gp-h-5",
+      "side": "hollender",
+      "name": {
+        "yi": "שיינדעל (רובינפעלד)",
+        "en": "Sheindel (Rubinfeld)"
+      }
+    },
+    {
+      "id": "gp-h-6",
+      "side": "hollender",
+      "name": {
+        "yi": "ישראל אריה",
+        "en": "Yisrael Aryeh"
+      }
+    },
+    {
+      "id": "gp-h-7",
+      "side": "hollender",
+      "name": {
+        "yi": "יואל",
+        "en": "Yoel"
+      }
+    },
+    {
+      "id": "gp-h-8",
+      "side": "hollender",
+      "name": {
+        "yi": "אברהם יצחק",
+        "en": "Avraham Yitzchak"
+      }
+    },
+    {
+      "id": "gp-h-9",
+      "side": "hollender",
+      "name": {
+        "yi": "אהרן",
+        "en": "Aharon"
+      }
+    },
+    {
+      "id": "gp-z-1",
+      "side": "zafir",
+      "name": {
+        "yi": "אפרים צבי (הערשי)",
+        "en": "Efraim Tzvi (Hershy)"
+      }
+    },
+    {
+      "id": "gp-z-2",
+      "side": "zafir",
+      "name": {
+        "yi": "נפתלי",
+        "en": "Naftali"
+      }
+    },
+    {
+      "id": "gp-z-3",
+      "side": "zafir",
+      "name": {
+        "yi": "חנה פייגא (האללענדער)",
+        "en": "Chana Faiga (Hollender)"
+      },
+      "parent": true
+    },
+    {
+      "id": "gp-z-4",
+      "side": "zafir",
+      "name": {
+        "yi": "משה",
+        "en": "Moshe"
+      }
+    },
+    {
+      "id": "gp-z-5",
+      "side": "zafir",
+      "name": {
+        "yi": "יואל",
+        "en": "Yoel"
+      }
+    },
+    {
+      "id": "gp-z-6",
+      "side": "zafir",
+      "name": {
+        "yi": "אסתר יענטא (גליק)",
+        "en": "Esther Yenta (Glick)"
+      }
+    },
+    {
+      "id": "gp-z-7",
+      "side": "zafir",
+      "name": {
+        "yi": "יצחק אייזיק (ייצי)",
+        "en": "Yitzchak Isaac (Itzy)"
+      }
+    },
+    {
+      "id": "gp-z-8",
+      "side": "zafir",
+      "name": {
+        "yi": "מרדכי מענדל",
+        "en": "Mordechai Mendel"
+      }
+    },
+    {
+      "id": "gp-z-9",
+      "side": "zafir",
+      "name": {
+        "yi": "יושע",
+        "en": "Shia"
+      }
+    }
+  ],
+  "ALL_SIBLINGS": [
+    {
+      "id": "sib-shia",
+      "side": "shia",
+      "name": {
+        "yi": "יושע",
+        "en": "Shia"
+      },
+      "parent": false,
+      "towns": {
+        "yi": "מאנסי, ניו יארק",
+        "en": "Monsey, NY"
+      },
+      "story": {
+        "yi": "עלסטער זון פון ר' מתתיהו דוב און חנה פייגא האללענדער. וואוינט אין מאנסי, ניו יארק.",
+        "en": "Eldest son of R' Matisyahu Dov & Chana Faiga Hollender. Lives in Monsey, NY."
+      }
+    },
+    {
+      "id": "sib-elyakim",
+      "side": "shia",
+      "name": {
+        "yi": "אליקים צבי (הערשי)",
+        "en": "Elyakim Tzvi (Hershy)"
+      },
+      "namesake": {
+        "yi": "הייסט נאך זיין עלטער-זיידן ר' אליקים צבי (געציל) האללענדער ז\"ל",
+        "en": "Named after his great-grandfather R' Elyakim Tzvi (Getzil) Hollender z\"l"
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-mordechai",
+      "side": "shia",
+      "name": {
+        "yi": "מרדכי",
+        "en": "Mordechai"
+      },
+      "namesake": {
+        "yi": "הייסט נאך ר' מרדכי פריעדמאן, דער שוחט, דער טאטע פון באבע שרה האללענדער",
+        "en": "Named after R' Mordechai Friedman, the shochet, father of Bubby Sarah Hollender"
+      },
+      "image": {
+        "src": "./photos/mordechai-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "מרדכי האללענדער",
+          "en": "Mordechai Hollender"
+        },
+        "caption": {
+          "yi": "מרדכי האללענדער, יושע'ס ברודער",
+          "en": "Mordechai Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-yisrael-yosef",
+      "side": "shia",
+      "name": {
+        "yi": "ישראל יוסף",
+        "en": "Yisrael Yosef"
+      },
+      "image": {
+        "src": "./photos/yisroel-yosef-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "ישראל יוסף האללענדער",
+          "en": "Yisroel Yosef Hollender"
+        },
+        "caption": {
+          "yi": "ישראל יוסף האללענדער, יושע'ס ברודער",
+          "en": "Yisroel Yosef Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-esther-yenta",
+      "side": "shia",
+      "name": {
+        "yi": "אסתר יענטא",
+        "en": "Esther Yenta"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר עלטער-באבע אסתר יענטא איימער ע\"ה",
+        "en": "Named after her great-grandmother Esther Yenta Eimer a\"h"
+      },
+      "image": {
+        "src": "./photos/esther-yenta-hollender.jpg",
+        "ratio": "1600/2400",
+        "alt": {
+          "yi": "אסתר יענטא האללענדער",
+          "en": "Esther Yenta Hollender"
+        },
+        "caption": {
+          "yi": "אסתר יענטא האללענדער, יושע'ס שוועסטער",
+          "en": "Esther Yenta Hollender, Shia's sister"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-chaim-zanvil",
+      "side": "shia",
+      "name": {
+        "yi": "חיים זאנוויל",
+        "en": "Chaim Zanvil"
+      },
+      "namesake": {
+        "yi": "נאך ריבניץ, דער ריבניצער רבי זצ\"ל",
+        "en": "Named after the Ribnitzer Rebbe zt\"l"
+      },
+      "image": {
+        "src": "./photos/chaim-zanvil-hollender.jpg",
+        "ratio": "459/1100",
+        "alt": {
+          "yi": "חיים זאנוויל האללענדער",
+          "en": "Chaim Zanvil Hollender"
+        },
+        "caption": {
+          "yi": "חיים זאנוויל האללענדער, יושע'ס ברודער",
+          "en": "Chaim Zanvil Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-moshe",
+      "side": "shia",
+      "name": {
+        "yi": "משה",
+        "en": "Moshe"
+      },
+      "namesake": {
+        "yi": "נאך ברך משה, דער סאטמארער רבי, דער ברך משה זצ\"ל",
+        "en": "Named after the Satmar Rebbe, the Beirach Moshe zt\"l"
+      },
+      "image": {
+        "src": "./photos/moshe-hollender.jpg",
+        "ratio": "488/1100",
+        "alt": {
+          "yi": "משה האללענדער",
+          "en": "Moshe Hollender"
+        },
+        "caption": {
+          "yi": "משה האללענדער, יושע'ס ברודער",
+          "en": "Moshe Hollender, Shia's brother"
+        }
+      },
+      "parent": false
+    },
+    {
+      "id": "sib-sarah",
+      "side": "shia",
+      "name": {
+        "yi": "שרה",
+        "en": "Sarah"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר עלטער-באבע שרה האללענדער ע\"ה",
+        "en": "Named after her great-grandmother Sarah Hollender a\"h"
+      },
+      "parent": false
+    },
+    {
+      "id": "gp-h-1",
+      "side": "hollender",
+      "name": {
+        "yi": "יוסף חיים משה",
+        "en": "Yosef Chaim Moshe"
+      }
+    },
+    {
+      "id": "gp-h-2",
+      "side": "hollender",
+      "name": {
+        "yi": "מרים גיטל (ליכטענשטיין)",
+        "en": "Miriam Gittel (Lichtenstein)"
+      }
+    },
+    {
+      "id": "gp-h-3",
+      "side": "hollender",
+      "name": {
+        "yi": "פייגא פראדעל (אינדיג)",
+        "en": "Feiga Fradel (Indig)"
+      }
+    },
+    {
+      "id": "gp-h-4",
+      "side": "hollender",
+      "name": {
+        "yi": "מתתיהו דוב",
+        "en": "Matisyahu Dov"
+      },
+      "parent": true
+    },
+    {
+      "id": "gp-h-5",
+      "side": "hollender",
+      "name": {
+        "yi": "שיינדעל (רובינפעלד)",
+        "en": "Sheindel (Rubinfeld)"
+      }
+    },
+    {
+      "id": "gp-h-6",
+      "side": "hollender",
+      "name": {
+        "yi": "ישראל אריה",
+        "en": "Yisrael Aryeh"
+      }
+    },
+    {
+      "id": "gp-h-7",
+      "side": "hollender",
+      "name": {
+        "yi": "יואל",
+        "en": "Yoel"
+      }
+    },
+    {
+      "id": "gp-h-8",
+      "side": "hollender",
+      "name": {
+        "yi": "אברהם יצחק",
+        "en": "Avraham Yitzchak"
+      }
+    },
+    {
+      "id": "gp-h-9",
+      "side": "hollender",
+      "name": {
+        "yi": "אהרן",
+        "en": "Aharon"
+      }
+    },
+    {
+      "id": "gp-z-1",
+      "side": "zafir",
+      "name": {
+        "yi": "אפרים צבי (הערשי)",
+        "en": "Efraim Tzvi (Hershy)"
+      }
+    },
+    {
+      "id": "gp-z-2",
+      "side": "zafir",
+      "name": {
+        "yi": "נפתלי",
+        "en": "Naftali"
+      }
+    },
+    {
+      "id": "gp-z-3",
+      "side": "zafir",
+      "name": {
+        "yi": "חנה פייגא (האללענדער)",
+        "en": "Chana Faiga (Hollender)"
+      },
+      "parent": true
+    },
+    {
+      "id": "gp-z-4",
+      "side": "zafir",
+      "name": {
+        "yi": "משה",
+        "en": "Moshe"
+      }
+    },
+    {
+      "id": "gp-z-5",
+      "side": "zafir",
+      "name": {
+        "yi": "יואל",
+        "en": "Yoel"
+      }
+    },
+    {
+      "id": "gp-z-6",
+      "side": "zafir",
+      "name": {
+        "yi": "אסתר יענטא (גליק)",
+        "en": "Esther Yenta (Glick)"
+      }
+    },
+    {
+      "id": "gp-z-7",
+      "side": "zafir",
+      "name": {
+        "yi": "יצחק אייזיק (ייצי)",
+        "en": "Yitzchak Isaac (Itzy)"
+      }
+    },
+    {
+      "id": "gp-z-8",
+      "side": "zafir",
+      "name": {
+        "yi": "מרדכי מענדל",
+        "en": "Mordechai Mendel"
+      }
+    },
+    {
+      "id": "gp-z-9",
+      "side": "zafir",
+      "name": {
+        "yi": "יושע",
+        "en": "Shia"
+      }
+    }
+  ],
+  "SIDE_INFO": {
+    "shia": {
+      "strip": {
+        "yi": "קינדער פון ר' מתתיהו דוב און חנה פייגא האללענדער",
+        "en": "Children of R' Matisyahu Dov & Chana Faiga Hollender"
+      },
+      "surname": {
+        "yi": "האללענדער",
+        "en": "Hollender"
+      }
+    },
+    "hollender": {
+      "accent": "#8B3A3A",
+      "strip": {
+        "yi": "האללענדער, טאטע'ס געשוויסטער",
+        "en": "Hollender, Father's siblings"
+      },
+      "label": {
+        "yi": "האללענדער געשוויסטער",
+        "en": "Hollender siblings"
+      },
+      "parents": {
+        "yi": "",
+        "en": ""
+      },
+      "surname": {
+        "yi": "",
+        "en": ""
+      },
+      "highlight": {
+        "yi": " · יושע'ס טאטע",
+        "en": " · Shia's father"
+      }
+    },
+    "zafir": {
+      "accent": "#2F5D50",
+      "strip": {
+        "yi": "זאפיר, מאמע'ס געשוויסטער",
+        "en": "Zafir, Mother's siblings"
+      },
+      "label": {
+        "yi": "זאפיר געשוויסטער",
+        "en": "Zafir siblings"
+      },
+      "parents": {
+        "yi": "",
+        "en": ""
+      },
+      "surname": {
+        "yi": "",
+        "en": ""
+      },
+      "highlight": {
+        "yi": " · יושע'ס מאמע",
+        "en": " · Shia's mother"
+      }
+    }
+  },
+  "GEN_SHORT": {
+    "0": {
+      "yi": "קינדער",
+      "en": "Children"
+    },
+    "1": {
+      "yi": "עלטערן",
+      "en": "Parents"
+    },
+    "2": {
+      "yi": "זיידעס און באבעס",
+      "en": "Grandparents"
+    },
+    "3": {
+      "yi": "עלטער-זיידעס און באבעס",
+      "en": "Great-grandparents"
+    },
+    "4": {
+      "yi": "2x עלטער-זיידעס",
+      "en": "2x Great-grandparents"
+    },
+    "5": {
+      "yi": "3x עלטער-זיידעס",
+      "en": "3x Great-grandparents"
+    },
+    "6": {
+      "yi": "גדולי ישראל",
+      "en": "Tzadikim & Sages"
+    }
+  },
+  "PEOPLE": [
+    {
+      "id": "matisyahu-hollender",
+      "branch": "hollender",
+      "gen": 1,
+      "name": {
+        "yi": "ר' מתתיהו דוב האללענדער",
+        "en": "R' Matisyahu Dov Hollender"
+      },
+      "role": {
+        "yi": "טאטע (האללענדער)",
+        "en": "Father (Hollender)"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג, ניו יארק",
+        "en": "Williamsburg, NY"
+      },
+      "namesake": {
+        "yi": "גערופן נאך זיין באבע שרה האללענדער'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג",
+        "en": "Named after his paternal grandmother Sarah Hollender's brother, who was killed in the Holocaust הי\"ד"
+      },
+      "story": {
+        "yi": "פירט ווייטער די מסורה פון ראחאוו, פריעדמאן און לאקס.",
+        "en": "He carries on the Rahov Hollender, Friedman, and Laks family."
+      }
+    },
+    {
+      "id": "chana-faiga-hollender",
+      "branch": "zafir",
+      "gen": 1,
+      "name": {
+        "yi": "חנה פייגא האללענדער (זאפיר)",
+        "en": "Chana Faiga Hollender (Zafir)"
+      },
+      "role": {
+        "yi": "מאמע (זאפיר)",
+        "en": "Mother (Zafir)"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג, ניו יארק",
+        "en": "Williamsburg, NY"
+      },
+      "namesake": {
+        "yi": "הייסט נאך איר עלטער-באבע חנה פייגא (מאמע פון באבא חיה שרה זאפיר)",
+        "en": "Named after her great-grandmother Chana Feiga (mother of Baba Chaya Sarah Zafir)"
+      }
+    },
+    {
+      "id": "yaakov-zalman-hollender",
+      "branch": "hollender",
+      "gen": 2,
+      "name": {
+        "yi": "ר' יעקב זלמן האללענדער",
+        "en": "R' Yaakov Zalman Hollender"
+      },
+      "role": {
+        "yi": "זיידע (האללענדער)",
+        "en": "Grandfather (Hollender)"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג, ניו יארק",
+        "en": "Williamsburg, NY"
+      },
+      "namesake": {
+        "yi": "זיידע ר' יעקב זלמן הייסט נאך זיין אייגענעם זיידן ר' יעקב זלמן האללענדער פון ראחאוו!",
+        "en": "Zeide R' Yaakov Zalman is named after his own grandfather R' Yaakov Zalman Hollender of Rahov!"
+      },
+      "siblings": [
+        {
+          "yi": "ישראל משה ז\"ל",
+          "en": "Yisroel Moshe z\"l"
+        },
+        {
+          "yi": "דוד",
+          "en": "Dovid"
+        },
+        {
+          "yi": "יודל",
+          "en": "Yidel"
+        }
+      ],
+      "story": {
+        "yi": "האט אויפגעשטעלט א שיינע משפחה אין וויליאמסבורג.",
+        "en": "Raised a warm family in Williamsburg."
+      }
+    },
+    {
+      "id": "frimet-hollender",
+      "branch": "weiss",
+      "gen": 2,
+      "name": {
+        "yi": "פרומעט האללענדער (ווייס)",
+        "en": "Frimet Hollender (Weiss)"
+      },
+      "role": {
+        "yi": "באבע (ווייס)",
+        "en": "Grandmother (Weiss)"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג, ניו יארק",
+        "en": "Williamsburg, NY"
+      },
+      "siblings": [
+        {
+          "yi": "יצחק ווייס",
+          "en": "Yitzchok Weiss"
+        },
+        {
+          "yi": "יוסף חיים ווייס",
+          "en": "Yosef Chaim Weiss"
+        },
+        {
+          "yi": "זישא ווייס",
+          "en": "Zisha Weiss"
+        },
+        {
+          "yi": "פייגי בערגער",
+          "en": "Faigy Berger"
+        }
+      ],
+      "namesake": {
+        "yi": "הייסט נאך איר באבע פרומעט גוטמאן, די מאמע פון איר מאמע בריינדל לאה",
+        "en": "Named after her maternal grandmother Frimet Guttman, her mother Breindel Leah's mother"
+      }
+    },
+    {
+      "id": "mordechai-hersh-weiss",
+      "branch": "weiss",
+      "gen": 3,
+      "name": {
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה ווייס (גוטמאן) ע\"ה",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l & Breindel (Brandel) Leah Weiss (Guttman) a\"h"
+      },
+      "role": {
+        "yi": "עלטער-זיידע און באבע (ווייס)",
+        "en": "Great-grandparents (Weiss)"
+      },
+      "dates": {
+        "yi": "ר' מרדכי צבי: געבוירן ח' ניסן תר\"ע (17 אפריל 1910), נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995), 85 יאר אלט · בריינדל לאה (גוטמאן, סערענא): געבוירן 2 סעפטעמבער 1918 (לויט איר אימיגראציע פערמיט), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
+        "en": "R' Mordechai Tzvi: born Apr 17, 1910 (8 Nisan 5670), niftar 11 Tishrei 5756 (Oct 5, 1995), age 85 · Breindel Leah (Guttman, civil name Serena): born Sept 2, 1918 (per 1966 INS permit), niftar 11 Sivan 5758 (June 5, 1998)"
+      },
+      "yahrzeit": {
+        "yi": "ר' מרדכי צבי: י\"א תשרי · בריינדל לאה: י\"א סיון",
+        "en": "R' Mordechai Tzvi: 11 Tishrei · Breindel Leah: 11 Sivan"
+      },
+      "towns": {
+        "yi": "סאטמאר, וויליאמסבורג (119 ראטלעדזש סט.), קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
+        "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
+      },
+      "story": {
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, זון פון ר' יוסף חיים הכהן ווייס און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, son of R' Yosef Chaim HaKohen Weiss and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
+      }
+    },
+    {
+      "id": "dovid-dov-zafir",
+      "branch": "zafir",
+      "gen": 2,
+      "name": {
+        "yi": "ר' דוד דוב זאפיר",
+        "en": "R' Dovid Dov Zafir"
+      },
+      "role": {
+        "yi": "זיידע (זאפיר)",
+        "en": "Grandfather (Zafir)"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג, ניו יארק",
+        "en": "Williamsburg, NY"
+      },
+      "siblings": [
+        {
+          "yi": "העניא (קליין) ע\"ה",
+          "en": "Henya (Klein) a\"h"
+        },
+        {
+          "yi": "חנה (צייגער)",
+          "en": "Chana (Tzeiger)"
+        },
+        {
+          "yi": "רוחי (גלאזער)",
+          "en": "Ruchy (Glazer)"
+        },
+        {
+          "yi": "אליעזר וואלף",
+          "en": "Eliezer Volf"
+        },
+        {
+          "yi": "יענקל",
+          "en": "Yankel"
+        }
+      ],
+      "story": {
+        "yi": "זיין ווייב חיה רבקה (איימער) איז פון בני ברק.",
+        "en": "His wife Chaya Rivkah (Eimer) is from Bnei Brak."
+      }
+    },
+    {
+      "id": "rivkah-zafir",
+      "branch": "eimer",
+      "gen": 2,
+      "name": {
+        "yi": "חיה רבקה זאפיר (איימער)",
+        "en": "Chaya Rivkah Zafir (Eimer)"
+      },
+      "role": {
+        "yi": "באבע (איימער)",
+        "en": "Grandmother (Eimer)"
+      },
+      "towns": {
+        "yi": "בני ברק, וויליאמסבורג, ניו יארק",
+        "en": "Bnei Brak, Williamsburg, NY"
+      },
+      "siblings": [
+        {
+          "yi": "אברהם הערש (בארא פארק)",
+          "en": "Avrum Hersh (Boro Park)"
+        },
+        {
+          "yi": "בערל (ארץ ישראל, צווילינג מיט פייגי)",
+          "en": "Berel (Israel, twin with Faigy)"
+        },
+        {
+          "yi": "פייגי (מיללער, צווילינג מיט בערל)",
+          "en": "Faigy (Miller, twin with Berel)"
+        },
+        {
+          "yi": "מרדכי (ארץ ישראל)",
+          "en": "Mordechai (Israel)"
+        }
+      ]
+    },
+    {
+      "id": "getzil-sarah-hollender",
+      "branch": "hollender",
+      "gen": 3,
+      "name": {
+        "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
+        "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
+      },
+      "role": {
+        "yi": "עלטער-זיידע און עלטער-באבע (האללענדער / פריעדמאן)",
+        "en": "Great-grandparents (Hollender / Friedman)"
+      },
+      "dates": {
+        "yi": "ר' געציל: ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997) · שרה: געבוירן י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
+        "en": "R' Getzil: ~1928, d. 21 Kislev 5757 (1997) · Sarah: b. Jan 25, 1929, d. 26 Nissan 5775 (Apr 15, 2015)"
+      },
+      "yahrzeit": {
+        "yi": "ר' געציל: כ\"א כסלו · שרה: כ\"ו ניסן",
+        "en": "R' Getzil: 21 Kislev · Sarah: 26 Nissan"
+      },
+      "towns": {
+        "yi": "ראחאוו (מאראמאראש), קרית יואל (#1732, #1211)",
+        "en": "Rahov (Maramures), Kiryas Yoel (#1732, #1211)"
+      },
+      "story": {
+        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו און שרה (פריעדמאן). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג. זייער אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך באבע שרה.",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov and Sarah (Friedman). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד. Their great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after Bubby Sarah."
+      }
+    },
+    {
+      "id": "getzil-hollender",
+      "branch": "hollender",
+      "gen": 3,
+      "name": {
+        "yi": "ר' אליקים צבי (געציל) האללענדער ז\"ל",
+        "en": "R' Elyakim Tzvi (Getzil) Hollender z\"l"
+      },
+      "role": {
+        "yi": "עלטער-זיידע (ראחאוו)",
+        "en": "Great-grandfather (from Rahov)"
+      },
+      "dates": {
+        "yi": "געבוירן ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997)",
+        "en": "b. ~1928, d. 21 Kislev 5757 (1997)"
+      },
+      "yahrzeit": {
+        "yi": "כ\"א כסלו",
+        "en": "21 Kislev"
+      },
+      "towns": {
+        "yi": "ראחאוו (מאראמאראש), קרית יואל (#1732)",
+        "en": "Rahov (Maramureș), Kiryas Yoel (#1732)"
+      },
+      "namesake": {
+        "yi": "זיין אור-אייניקל אליקים צבי (הערשי) האללענדער הייסט נאך אים",
+        "en": "His great-grandson Elyakim Tzvi (Hershy) Hollender is named after him"
+      },
+      "story": {
+        "yi": "די מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו און צוויי פריערדיגע דורות ביז ר' יעקב זלמן האללענדער!",
+        "en": "His Kiryas Yoel matzeiva (#1732) showed us the Hollender hometown of Rahov and two earlier generations back to R' Yaakov Zalman Hollender!"
+      }
+    },
+    {
+      "id": "sarah-hollender",
+      "branch": "hollender",
+      "gen": 3,
+      "name": {
+        "yi": "שרה האללענדער (פריעדמאן) ע\"ה",
+        "en": "Sarah Hollender (Friedman) a\"h"
+      },
+      "role": {
+        "yi": "עלטער-באבע (פריעדמאן)",
+        "en": "Great-grandmother (Friedman)"
+      },
+      "dates": {
+        "yi": "געבוירן י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
+        "en": "b. Jan 25, 1929, d. 26 Nissan 5775 (Apr 15, 2015)"
+      },
+      "yahrzeit": {
+        "yi": "כ\"ו ניסן",
+        "en": "26 Nissan"
+      },
+      "towns": {
+        "yi": "קרית יואל (#1211)",
+        "en": "Kiryas Yoel (#1211)"
+      },
+      "namesake": {
+        "yi": "איר אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך איר",
+        "en": "Her great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after her"
+      },
+      "story": {
+        "yi": "איר טאטע ר' מרדכי פריעדמאן איז געווען א שוחט. דורך איר קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! איר אייניקל ר' מתתיהו דוב האללענדער הייסט נאך איר ברודער הי\"ד וואס איז אומגעקומען אינעם קריג.",
+        "en": "Her father R' Mordechai Friedman was a shochet. Through her, the Hollender family goes back to R' Avraham David Laks הי\"ד and the Buczacz Rav! Her grandson R' Matisyahu Dov Hollender is named after her brother, who was killed in the Holocaust הי\"ד."
+      },
+      "image": {
+        "src": "./photos/matzeiva-sarah-hollender-1211.jpg",
+        "ratio": "551/1100",
+        "alt": {
+          "yi": "מצבה פון שרה האללענדער ע\"ה",
+          "en": "Matzeiva of Sarah Hollender a\"h"
+        },
+        "caption": {
+          "yi": "מצבה אין קרית יואל (#1211), מרת שרה בת ר' מרדכי פריעדמאן",
+          "en": "Kiryas Yoel matzeiva (#1211), Sarah bas R' Mordechai Friedman"
+        }
+      }
+    },
+    {
+      "id": "chaim-zafir",
+      "branch": "zafir",
+      "gen": 3,
+      "name": {
+        "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+        "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
+      },
+      "role": {
+        "yi": "עלטער-זיידע און באבע (זאפיר)",
+        "en": "Great-grandparents (Zafir)"
+      },
+      "dates": {
+        "yi": "ר' חיים: געבוירן ט\"ו אלול תרע\"ד (6 סעפטעמבער 1914), נפ' כ\"א סיון תשס\"ד (10 יוני 2004, 90) · חיה שרה: געבוירן כ\"ו אב תרפ\"ב (20 אויגוסט 1922), נפ' כ\"ח כסלו תשס\"ב (13 דעצעמבער 2001, 80)",
+        "en": "R' Chaim: b. Sep 6, 1914, d. 21 Sivan 5764 (Jun 10, 2004, age 90) · Chaya Sarah: b. Aug 20, 1922, d. 28 Kislev 5762 (Dec 13, 2001, age 80)"
+      },
+      "yahrzeit": {
+        "yi": "ר' חיים: כ\"א סיון · חיה שרה: כ\"ח כסלו",
+        "en": "R' Chaim: 21 Sivan · Chaya Sarah: 28 Kislev"
+      },
+      "towns": {
+        "yi": "רומעניע (געבורט), בני ברק, ברוקלין, סאטמאר בית החיים, קרית יואל (#184, #784)",
+        "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184, #784)"
+      },
+      "story": {
+        "yi": "ר' חיים (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
+        "en": "R' Chaim (son of R' Ephraim Tzvi & Henya) lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah (daughter of R' Eliezer Zev & Chana Feiga). A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
+      },
+      "image": {
+        "src": "./photos/chaim-zafir.jpg",
+        "ratio": "1100/825",
+        "alt": {
+          "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+          "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
+        },
+        "caption": {
+          "yi": "ר' חיים און באבא חיה שרה זאפיר (רעסטארירט בילד)",
+          "en": "R' Chaim & Baba Chaya Sarah Zafir (restored portrait)"
+        }
+      }
+    },
+    {
+      "id": "yehoshua-esther-eimer",
+      "branch": "eimer",
+      "gen": 3,
+      "name": {
+        "yi": "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה",
+        "en": "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h"
+      },
+      "role": {
+        "yi": "עלטער-זיידע און באבע (איימער)",
+        "en": "Great-grandparents (Eimer)"
+      },
+      "dates": {
+        "yi": "ר' יהושע: געבוירן 15 אויגוסט 1912 (אונגארן), נפ' י\"ז טבת תשנ\"ב (24 דעצעמבער 1991) · אסתר יענטא: געבוירן נירבאטאר, אונגארן, נפ' י' ניסן תשמ\"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק",
+        "en": "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak"
+      },
+      "yahrzeit": {
+        "yi": "ר' יהושע: י\"ז טבת · אסתר יענטא: י' ניסן",
+        "en": "R' Shia: 17 Tevet · Esther Yenta: 10 Nissan"
+      },
+      "towns": {
+        "yi": "אונגארן (אסתר יענטא געבוירן אין נירבאטאר), בני ברק",
+        "en": "Hungary (Esther Yenta born in Nyírbátor), Bnei Brak"
+      },
+      "namesake": {
+        "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
+        "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
+      },
+      "story": {
+        "yi": "ר' יהושע'ס עלטערן ר' צבי איימער בן ר' נפתלי (י\"ב/י\"ג אייר תש\"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ\"ח אייר תש\"ד) מיט 9 קינדער זענען אומגעקומען ע\"ק השם. אסתר יענטא'ס עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.",
+        "en": "R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust together with 9 of their children. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד."
+      },
+      "image": {
+        "src": "./photos/esther-yenta-eimer-portrait.jpg",
+        "ratio": "864/887",
+        "alt": {
+          "yi": "מרת אסתר יענטא איימער ע\"ה",
+          "en": "Esther Yenta Eimer a\"h"
+        },
+        "caption": {
+          "yi": "מרת אסתר יענטא איימער ע\"ה (רעסטארירט פארטרעט)",
+          "en": "Esther Yenta Eimer a\"h (restored portrait)"
+        }
+      }
+    },
+    {
+      "id": "yisrael-moshe-hollender",
+      "branch": "hollender",
+      "gen": 4,
+      "name": {
+        "yi": "ר' ישראל משה און אלטא מענצא גאלדא האללענדער הי\"ד",
+        "en": "R' Yisrael Moshe & Alta Mentza Golda Hollender הי\"ד"
+      },
+      "role": {
+        "yi": "2x עלטער-זיידע און באבע (ראחאוו)",
+        "en": "2x Great-grandparents (Rahov)"
+      },
+      "dates": {
+        "yi": "ר' ישראל משה: כ' כסלו תש\"ה (6 דעצ' 1944) · אלטא מענצא גאלדא: כ\"ה אייר תש\"ד (18 מאי 1944)",
+        "en": "R' Yisrael Moshe: 20 Kislev 5705 (Dec 6, 1944) · Alta Mentza Golda: 25 Iyar 5704 (May 18, 1944)"
+      },
+      "yahrzeit": {
+        "yi": "כ' כסלו · כ\"ה אייר",
+        "en": "20 Kislev · 25 Iyar"
+      },
+      "towns": {
+        "yi": "ראחאוו, מאראמאראש",
+        "en": "Rahov, Maramureș"
+      },
+      "story": {
+        "yi": "ר' ישראל משה בן ר' יעקב זלמן האללענדער הי\"ד און זיין פרוי אלטא מענצא גאלדא בת ר' אברהם משה הי\"ד, וועלכע איז אומגעקומען מיט אירע קינדער כ\"ה אייר תש\"ד. זייער זון ר' געציל האט איבערגעלעבט און געבויט א דור ישרים. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, א זון פון יעקב זלמן פריד. אלטא מענצא גאלדא איז געבוירן געווארן שפינדל, א טאכטער פון אברהם משה שפינדל און חיה דבורה.",
+        "en": "R' Yisrael Moshe ben R' Yaakov Zalman Hollender הי\"ד and Alta Mentza Golda bas R' Avraham Moshe הי\"ד (murdered with her children 25 Iyar 5704). Their son R' Getzil survived and rebuilt. Family records list R' Yisrael Moshe as born Fried, a son of Jacob Zalman Fried. Alta Mentza Golda was born Schpindel, a daughter of Avraham Moshe Schpindel and Chaya Devorah."
+      }
+    },
+    {
+      "id": "avraham-david-laks",
+      "branch": "hollender",
+      "gen": 4,
+      "name": {
+        "yi": "המקובל ר' אברהם דוד און חיה רחל לאקס הי\"ד",
+        "en": "Mekubal R' Avraham David & Chaya Rachel Laks הי\"ד"
+      },
+      "role": {
+        "yi": "2x עלטער-זיידע (לאקס קייט ביזן בוטשאטשער רב)",
+        "en": "2x Great-grandfather (Laks link to Buczacz Rav)"
+      },
+      "dates": {
+        "yi": "אומגעקומען ע\"ק השם י\"ח אלול תש\"ד (6 סעפט' 1944) · חיה רחל: י\"ד כסלו",
+        "en": "Murdered 18 Elul 5704 (Sept 6, 1944) · Chaya Rachel: 14 Kislev"
+      },
+      "yahrzeit": {
+        "yi": "י\"ח אלול · י\"ד כסלו",
+        "en": "18 Elul · 14 Kislev"
+      },
+      "tzadik": true,
+      "story": {
+        "yi": "הרב המקובל ר' אברהם דוד בן ר' מרדכי צבי לאקס הי\"ד און חיה רחל בת ר' דוב ע\"ה. זייער טאכטער גיטל האט חתונה געהאט מיט ר' מרדכי פריעדמאן (עלטערן פון שרה האללענדער). דערמאנט אויף דער מצבה פון זיין זון ר' יהוסף לאקס (#1793).",
+        "en": "Kabbalist R' Avraham David ben R' Mordechai Tzvi Laks הי\"ד & Chaya Rachel bas R' Dov a\"h; their daughter Gittel married R' Mordechai Friedman (parents of Sarah Hollender). Memorialized on son R' Yehosef Laks's stone (#1793)."
+      },
+      "image": {
+        "src": "./photos/matzeiva-laks-1793.jpg",
+        "ratio": "544/1100",
+        "alt": {
+          "yi": "מצבה פון ר' יהוסף לאקס מיט הזכרה פאר ר' אברהם דוד לאקס הי\"ד",
+          "en": "Matzeiva of R' Yehosef Laks memorializing R' Avraham David Laks הי\"ד"
+        },
+        "caption": {
+          "yi": "מצבה אין קרית יואל (#1793), הזכרה פאר המקובל ר' אברהם דוד לאקס הי\"ד",
+          "en": "Kiryas Yoel matzeiva (#1793) memorializing Mekubal R' Avraham David Laks הי\"ד"
+        }
+      }
+    },
+    {
+      "id": "yisrael-dov-laks",
+      "branch": "hollender",
+      "gen": 5,
+      "name": {
+        "yi": "★ ר' ישראל דוב לאקס",
+        "en": "★ R' Yisrael Dov Laks"
+      },
+      "role": {
+        "yi": "זיידע אויף דער לאקס קייט (בוטשאטשער רב)",
+        "en": "Ancestor on the Laks chain (Buczacz Rav)"
+      },
+      "tzadik": true,
+      "story": {
+        "yi": "א וויכטיגע קייט אין אונזער משפחה-יוחס: דורך ר' מרדכי צבי לאקס, המקובל ר' אברהם דוד לאקס הי\"ד, גיטל פריעדמאן, און שרה האללענדער ציען מיר זיך צוריק צו ר' ישראל דוב לאקס און צום ★ בוטשאטשער רב זי\"ע.",
+        "en": "A key link in the family tree: through R' Mordechai Tzvi Laks, Mekubal R' Avraham David Laks הי\"ד, Gittel Friedman, and Sarah Hollender, the Hollender line traces back to R' Yisrael Dov Laks and ★ the Buczacz Rav zt\"l."
+      }
+    },
+    {
+      "id": "buczacz-rav",
+      "branch": "hollender",
+      "gen": 5,
+      "name": {
+        "yi": "★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי\"ע)",
+        "en": "★ The Buczacz Rav (R' Avraham David Wahrmann zt\"l)"
+      },
+      "role": {
+        "yi": "גאון וקדוש · לאקס און פריעדמאן קייט",
+        "en": "Tzadik & Gadol · Laks & Friedman lineage"
+      },
+      "towns": {
+        "yi": "בוטשאטש, גאליציע",
+        "en": "Buczacz, Galicia"
+      },
+      "tzadik": true,
+      "story": {
+        "yi": "מחבר פון 'אשל אברהם', 'דעת קדושים' און 'ברכת אברהם', איינער פון די גרעסטע גאונים און צדיקים פון גאליציע. פון אים ציען זיך די גאלדענע קייטן צו ★ דעם פרעמישלאנער רבי, ★ דעם זלאטשאווער מגיד, ★ יושר דברי אמת, ★ תוספות יום טוב, ★ ש\"ך, ★ נודע ביהודה, ★ סמ\"ק און ★ ר' יהודה החסיד!",
+        "en": "Author of Eshel Avraham and Da'as Kedoshim, one of the greatest tzadikim and gaonim of Galicia. His lineage leads to ★ the Premishlaner, ★ Zlotchover Maggid, ★ Yosher Divrei Emes, ★ Tosafos Yom Tov, ★ Shach, ★ Noda BiYehuda, ★ Semak, and ★ R' Yehuda HeChasid!"
+      }
+    }
+  ],
+  "NAMESAKES": [
+    {
+      "child": {
+        "yi": "זיידע ר' יעקב זלמן האללענדער",
+        "en": "Zeide R' Yaakov Zalman Hollender"
+      },
+      "after": {
+        "yi": "ר' יעקב זלמן האללענדער פון ראחאוו",
+        "en": "R' Yaakov Zalman Hollender of Rahov"
+      },
+      "branch": "hollender",
+      "note": {
+        "yi": "הייסט נאך זיין זיידן (טאטע פון ר' ישראל משה הי\"ד)",
+        "en": "Named after his grandfather (father of R' Yisrael Moshe הי\"ד)"
+      }
+    },
+    {
+      "child": {
+        "yi": "באבע חנה פייגא האללענדער",
+        "en": "Bubby Chana Faiga Hollender"
+      },
+      "after": {
+        "yi": "חנה פייגא (מאמע פון באבא חיה שרה זאפיר)",
+        "en": "Chana Feiga (mother of Baba Chaya Sarah Zafir)"
+      },
+      "branch": "zafir",
+      "note": {
+        "yi": "טראגט ווייטער איר עלטער-באבע'ס נאמען",
+        "en": "Carries her great-grandmother's name"
+      }
+    }
+  ],
+  "TOWNS": [
+    {
+      "id": "rahov",
+      "lat": 48.05,
+      "lng": 24.2,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "ראחאוו (Rahov)",
+        "en": "Rahov (Rakhiv)"
+      },
+      "detail": {
+        "yi": "האללענדער היים-שטעטל אין מאראמאראש",
+        "en": "Hollender hometown in Maramureș"
+      },
+      "people": {
+        "yi": "ר' יעקב זלמן, ר' ישראל משה הי\"ד, ר' געציל האללענדער",
+        "en": "R' Yaakov Zalman, R' Yisrael Moshe הי\"ד, R' Getzil Hollender"
+      },
+      "note": {
+        "yi": "אנטפלעקט אויף ר' געציל האללענדער'ס מצבה אין קרית יואל (#1732).",
+        "en": "Found on R' Getzil Hollender's Kiryas Yoel matzeiva (#1732)."
+      }
+    },
+    {
+      "id": "satmar",
+      "lat": 47.79,
+      "lng": 22.89,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "סאטמאר (Satu Mare)",
+        "en": "Satmar (Satu Mare)"
+      },
+      "detail": {
+        "yi": "ווייס היים-שטאט אין רומעניע",
+        "en": "Weiss hometown in Romania"
+      },
+      "people": {
+        "yi": "ר' מרדכי הערש און בריינדל לאה ווייס, ר' יוסף חיים ווייס",
+        "en": "R' Mordechai Hersh & Breindel Leah Weiss, R' Yosef Chaim Weiss"
+      },
+      "note": {
+        "yi": "געבוירן-שטאט פון ר' מרדכי הערש הכהן ווייס ז\"ל, וואו ער האט געלערנט תורה מיט קינדער ביז 1962.",
+        "en": "Birthplace of R' Mordechai Hersh HaKohen Weiss z\"l, where he taught children Torah until leaving Romania in 1962."
+      }
+    },
+    {
+      "id": "nyirbator",
+      "lat": 47.835,
+      "lng": 22.13,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "נירבאטאר (Nyírbátor)",
+        "en": "Nyírbátor, Hungary"
+      },
+      "detail": {
+        "yi": "שטיינבערגער און איימער ווארצלען",
+        "en": "Steinberger & Eimer roots"
+      },
+      "people": {
+        "yi": "אסתר יענטא (שטיינבערגער) איימער ע\"ה, ר' אברהם צבי און רבקה שטיינבערגער הי\"ד",
+        "en": "Esther Yenta (Steinberger) Eimer a\"h, R' Avraham Tzvi & Rivkah Steinberger הי\"ד"
+      },
+      "note": {
+        "yi": "געבוירן-שטאט פון אסתר יענטא (שטיינבערגער) איימער ע\"ה אין אונגארן.",
+        "en": "Birthplace of Esther Yenta (Steinberger) Eimer a\"h in Hungary."
+      }
+    },
+    {
+      "id": "buczacz",
+      "lat": 49.06,
+      "lng": 25.39,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "★ בוטשאטש (Buczacz)",
+        "en": "★ Buczacz, Galicia"
+      },
+      "detail": {
+        "yi": "לאקס און פריעדמאן קייט",
+        "en": "Laks & Friedman lineage"
+      },
+      "people": {
+        "yi": "★ דער בוטשאטשער רב (ר' אברהם דוד וואהרמאן זי\"ע)",
+        "en": "★ The Buczacz Rav (R' Avraham David Wahrmann)"
+      },
+      "note": {
+        "yi": "די שטאט פונעם בוטשאטשער רב זי\"ע אויף דער לאקס קייט.",
+        "en": "Home of the Buczacz Rav zt\"l on the Laks chain."
+      }
+    },
+    {
+      "id": "premishlan",
+      "lat": 49.67,
+      "lng": 24.56,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "★ פרעמישלאן (Premishlan)",
+        "en": "★ Premishlan"
+      },
+      "detail": {
+        "yi": "חסידישער יחוס",
+        "en": "Chasidic yichus"
+      },
+      "people": {
+        "yi": "★ דער פרעמישלאנער רבי זי\"ע",
+        "en": "★ The Premishlaner Rebbe"
+      },
+      "note": {
+        "yi": "א טייל פון דער בוטשאטשער-לאקס גאלדענער קייט.",
+        "en": "Part of the Buczacz-Laks golden chain."
+      }
+    },
+    {
+      "id": "zlotchov",
+      "lat": 49.81,
+      "lng": 24.9,
+      "category": {
+        "yi": "אייראפע",
+        "en": "Europe"
+      },
+      "name": {
+        "yi": "★ זלאטשאוו (Zlotchov)",
+        "en": "★ Zlotchov"
+      },
+      "detail": {
+        "yi": "דער זלאטשאווער מגיד",
+        "en": "The Zlotchover Maggid"
+      },
+      "people": {
+        "yi": "★ דער זלאטשאווער מגיד און ★ יושר דברי אמת",
+        "en": "★ Zlotchover Maggid & ★ Yosher Divrei Emes"
+      },
+      "note": {
+        "yi": "גאלדענע קייט פון תלמידי הבעש\"ט.",
+        "en": "Golden chain of early Chasidic masters."
+      }
+    },
+    {
+      "id": "bnei-brak",
+      "lat": 32.08,
+      "lng": 34.83,
+      "category": {
+        "yi": "ארץ ישראל",
+        "en": "Israel"
+      },
+      "name": {
+        "yi": "בני ברק (Bnei Brak)",
+        "en": "Bnei Brak, Israel"
+      },
+      "detail": {
+        "yi": "זאפיר און איימער",
+        "en": "Zafir & Eimer"
+      },
+      "people": {
+        "yi": "ר' חיים זאפיר (1958 'שערים'), ר' יהושע און אסתר יענטא איימער",
+        "en": "R' Chaim Zafir (1958 She'arim), R' Shia & Esther Yenta Eimer"
+      },
+      "note": {
+        "yi": "אין בני ברק האבן די זאפיר און איימער משפחות איבערגעבויט נאך דער מלחמה.",
+        "en": "Postwar rebuilding home of the Zafir and Eimer families."
+      }
+    },
+    {
+      "id": "williamsburg",
+      "lat": 40.71,
+      "lng": -73.96,
+      "category": {
+        "yi": "אמעריקע און קאנאדע",
+        "en": "North America"
+      },
+      "name": {
+        "yi": "וויליאמסבורג (Williamsburg)",
+        "en": "Williamsburg, Brooklyn"
+      },
+      "detail": {
+        "yi": "האללענדער, ווייס, זאפיר און איימער היים",
+        "en": "Hollender, Weiss, Zafir & Eimer home"
+      },
+      "people": {
+        "yi": "ר' מתתיהו דוב און חנה פייגא האללענדער, ר' יעקב זלמן און פרומעט האללענדער, ר' מרדכי הערש ווייס ז\"ל, ר' דוד דוב און חיה רבקה זאפיר",
+        "en": "R' Matisyahu Dov & Chana Faiga Hollender, R' Yaakov Zalman & Frimet Hollender, R' Mordechai Hersh Weiss z\"l, R' Dovid Dov & Chaya Rivkah Zafir"
+      },
+      "note": {
+        "yi": "דא וואוינען ר' מתתיהו דוב און חנה פייגא האללענדער און ביידע זיידעס, און אויף 119 Rutledge St. האט ר' מרדכי הערש ווייס ז\"ל זיך באזעצט אין 1962.",
+        "en": "Home of R' Matisyahu Dov & Chana Faiga Hollender and both grandparents, and where R' Mordechai Hersh Weiss z\"l settled at 119 Rutledge St. in 1962."
+      }
+    },
+    {
+      "id": "kiryas-yoel",
+      "lat": 41.34,
+      "lng": -74.17,
+      "category": {
+        "yi": "אמעריקע און קאנאדע",
+        "en": "North America"
+      },
+      "name": {
+        "yi": "קרית יואל (Kiryas Yoel)",
+        "en": "Kiryas Yoel, NY"
+      },
+      "detail": {
+        "yi": "דער בית עולם פון די האללענדער, ווייס און זאפיר צווייגן",
+        "en": "Resting place of the Hollender, Weiss & Zafir branches"
+      },
+      "people": {
+        "yi": "ר' געציל און שרה האללענדער, ר' מרדכי הערש און בריינדל לאה ווייס, ר' חיים און באבא חיה שרה זאפיר, ר' יהוסף לאקס",
+        "en": "R' Getzil & Sarah Hollender, R' Mordechai Hersh & Breindel Leah Weiss, R' Chaim & Baba Chaya Sarah Zafir, R' Yehosef Laks"
+      },
+      "note": {
+        "yi": "די מצבות דא האבן געהאלפן באשטעטיגן דעם גאנצן יוחס.",
+        "en": "The matzeivos here helped confirm the whole family tree."
+      }
+    },
+    {
+      "id": "monsey",
+      "lat": 41.1112,
+      "lng": -74.0685,
+      "category": {
+        "yi": "אמעריקע און קאנאדע",
+        "en": "North America"
+      },
+      "name": {
+        "yi": "מאנסי (Monsey, NY)",
+        "en": "Monsey, NY"
+      },
+      "detail": {
+        "yi": "היים פון יושע האללענדער און זיין משפחה",
+        "en": "Home of Shia Hollender and his family"
+      },
+      "people": {
+        "yi": "יושע האללענדער",
+        "en": "Shia Hollender"
+      },
+      "note": {
+        "yi": "דא וואוינט יושע האללענדער מיט זיין משפחה.",
+        "en": "Home of Shia Hollender and his family."
+      }
+    }
+  ],
+  "STORIES": [
+    {
+      "year": "1770s-1840",
+      "title": {
+        "yi": "★ דער בוטשאטשער רב און די גאלדענע לאקס קייט",
+        "en": "★ The Buczacz Rav & the Golden Laks Chain"
+      },
+      "branch": "hollender",
+      "body": {
+        "yi": "דורך שרה האללענדער (פריעדמאן), איר מאמע גיטל (לאקס), און המקובל ר' אברהם דוד לאקס הי\"ד, ציען מיר זיך צוריק צו ר' ישראל דוב לאקס און ★ דעם בוטשאטשער רב זי\"ע, און פון דארט צום פרעמישלאנער, זלאטשאווער מגיד, ש\"ך, תוספות יום טוב און נודע ביהודה.",
+        "en": "Through Sarah Hollender (Friedman), her mother Gittel (Laks), and Mekubal R' Avraham David Laks הי\"ד, the Hollender family traces back to R' Yisrael Dov Laks and ★ the Buczacz Rav zt\"l, and from there the golden chain goes on to the Premishlaner, Zlotchover Maggid, Shach, Tosafos Yom Tov, and Noda BiYehuda."
+      }
+    },
+    {
+      "year": "1944",
+      "title": {
+        "yi": "ראחאוו און די קדושים פון תש\"ד-תש\"ה",
+        "en": "Rahov & the Martyrs of 1944"
+      },
+      "branch": "hollender",
+      "body": {
+        "yi": "אין אייר-אלול תש\"ד און כסלו תש\"ה זענען אומגעקומען ע\"ק השם אונזערע זיידעס און באבעס: ר' ישראל משה און אלטא מענצא גאלדא האללענדער פון ראחאוו, המקובל ר' אברהם דוד לאקס הי\"ד, און די איימער עלטערן מיט זייערע קינדער. פון יענע פינסטערע טעג זענען ארויס די גיבורים וואס האבן געבויט נייע אידישע הייזער.",
+        "en": "In 1944, our ancestors R' Yisrael Moshe & Alta Mentza Golda Hollender of Rahov, Mekubal R' Avraham David Laks הי\"ד, and the Eimer parents with nine children were murdered in the Holocaust. From their memory rose the survivors who rebuilt every branch of our family."
+      }
+    },
+    {
+      "year": "1950s",
+      "title": {
+        "yi": "אכט יאר אין קאמוניסטישער תפיסה, קיין איין נאמען נישט ארויסגעגעבן",
+        "en": "Eight Years in Communist Prison, Not One Name Given"
+      },
+      "branch": "weiss",
+      "body": {
+        "yi": "נאך דער צווייטער וועלט מלחמה איז ר' מרדכי הערש ווייס ז\"ל געבליבן אין סאטמאר, רומעניע, וואו ער האט מיט מסירת נפש אנגעהאלטן אידישקייט אונטער דער שווערער קאמוניסטישער רעגירונג און געדינט אלס מלמד פאר אידישע קינדער. צוליב זיין ארבעט פאר חינוך און הצלת ישראל האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף גאנצע אכט יאר. זיי האבן אים אנגעבאטן לייכטערע באהאנדלונג אויב ער וועט אויסזאגן די נעמען פון אנדערע עסקנים און אידן, אבער ער האט זיך פעסט אפגעזאגט. זיי האבן אים געשלאגן מכות רצח, און ער האט בעסער געליטן שווערע יסורים איידער איבערצוגעבן אפילו איין איד אין די אכזריותדיגע הענט פון דער רעגירונג. אין יענע יארן איז ער אויך געווען שטארק נאענט צום סקולענער רבי'ן זצ\"ל, וועלכער האט אים שטארק מחשיב געווען פאר זיינע גרויסע מעשים פאר כלל ישראל.",
+        "en": "After the Second World War, R' Mordechai Hersh Weiss z\"l stayed on in Satmar, Romania, keeping Yiddishkeit alive under the harsh Communist regime and serving as a melamed for young Jewish children. Because of his devotion to Torah education and helping fellow Jews, the authorities imprisoned him for eight full years. They pressed him to give up the names of other Jews and activists, beating him mercilessly when he refused. He chose to endure brutal suffering rather than hand even a single Jew over to the regime. During those years he also stood close to the Skulener Rebbe zt\"l, who held him in deep esteem for his quiet heroism in hatzalas Yisrael."
+      }
+    },
+    {
+      "year": "1958",
+      "title": {
+        "yi": "ר' חיים זאפיר, א בדחן וואס האט משמח געווען אידן",
+        "en": "R' Chaim Zafir, a Badchan Who Brought Simcha"
+      },
+      "branch": "zafir",
+      "body": {
+        "yi": "נאכדעם וואס ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן, האט ער חתונה געהאט מיט באבא חיה שרה און געברענגט שמחה צו טויזנטער אידן אלס באליבטער בדחן און זינגער. אפילו די 1958 בני-ברק צייטונג 'שערים' שרייבט וועגן אים. ער האט זוכה געווען צו לעבן ביז 90 יאר.",
+        "en": "After losing his first family in the Holocaust, R' Chaim Zafir rebuilt with Baba Chaya Sarah and brought simcha to so many as a beloved badchan and wedding singer, even mentioned in the 1958 Bnei Brak newspaper She'arim! He lived to age 90."
+      }
+    },
+    {
+      "year": "1962",
+      "title": {
+        "yi": "ארויס פון רומעניע קיין וויליאמסבורג",
+        "en": "Out of Romania to Williamsburg"
+      },
+      "branch": "weiss",
+      "body": {
+        "yi": "דעם 24סטן אפריל 1962 (תשכ\"ב) האט ר' מרדכי הערש ווייס באקומען זיין רומענישן רייזע-דאקומענט (Certificat de Calatorie) צו פארן דורך בעלגיע, און בחסדי השם ארויסגעקומען פון הינטערן אייזערנעם פארהאנג אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. דארט איז ער געווארן פון די ותיקי המתפללים אין סאטמארער בית המדרש, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט, געווען מרביץ תורה אלס מלמד אין דער וויזניצער תלמוד תורה, און זיך אפגעגעבן מיט צדקה און זאמלען פושקעס פאר מוסדות יטב לב אין ארץ ישראל.",
+        "en": "On April 24, 1962 (5722), R' Mordechai Hersh Weiss received his Romanian travel certificate (Certificat de Calatorie) to depart via Belgium, finally leaving Communist Romania for the free world. He and his wife Breindel Leah (Guttman) settled at 119 Rutledge St. in Williamsburg. There he became one of the steady fixtures of the Satmar Beis Medrash, attending shiurim morning and evening, teaching Torah as a melamed in the Vizhnitzer Talmud Torah, and faithfully collecting pushkes for Mosdos Yitav Lev in Eretz Yisrael."
+      }
+    },
+    {
+      "year": "1995",
+      "title": {
+        "yi": "זיין לעצטער יום כיפור",
+        "en": "His Final Yom Kippur"
+      },
+      "branch": "weiss",
+      "body": {
+        "yi": "אין זיינע לעצטע יארן האט ר' מרדכי הערש ווייס געליטן פון א סטראוק, אבער ער האט געקעמפט מיט זיין מחלה בחרוף נפש און קיינמאל נישט נאכגעלאזט פון זיין תקיפות און פלייס אין תורה ותפילה, אפילו זייענדיג שוואך איז ער ווייטער געקומען צו די שיעורים. ערב יום כיפור תשנ\"ו, צו 85 יאר, איז ער נאך געווען ביי כל נדרי אין סאטמארער בית המדרש. שחרית האט ער געדאוונט מיט א מנין ביי זיך אין שטוב און געהאט אן עליה לתורה. גלייך נאך שחרית האט ער זיך דערפילט שלעכט, מ'האט אים אפגעפירט אין שפיטאל, און ממחרת יום הכיפורים, י\"א תשרי תשנ\"ו (5 אקטאבער 1995), איז ער נפטר געווארן בשיבה טובה.",
+        "en": "In his final years R' Mordechai Hersh Weiss suffered from a stroke, yet he met his illness with quiet grit and never slacked in his tefillah or his daily shiurim. On Yom Kippur 5756 (October 1995), at age 85, he still made it to the Satmar Beis Medrash for Kol Nidrei. The next morning he davened Shacharis with a minyan at home and was called up for an aliyah to the Torah. Right after Shacharis he felt unwell and was taken to the hospital, where he passed away the very next day, 11 Tishrei 5756 (October 5, 1995)."
+      }
+    }
+  ],
+  "GALLERY": [
+    {
+      "id": "g1",
+      "kind": "portraits",
+      "src": "./photos/chaim-zafir.jpg",
+      "ratio": "1100/825",
+      "title": {
+        "yi": "ר' חיים ז\"ל און באבא חיה שרה זאפיר ע\"ה",
+        "en": "R' Chaim z\"l & Baba Chaya Sarah Zafir a\"h"
+      },
+      "caption": {
+        "yi": "רעסטארירט פאמיליע-בילד",
+        "en": "Restored family portrait"
+      },
+      "branch": {
+        "yi": "זאפיר",
+        "en": "Zafir"
+      }
+    },
+    {
+      "id": "g2",
+      "kind": "portraits",
+      "src": "./photos/esther-yenta-eimer-portrait.jpg",
+      "ratio": "864/887",
+      "title": {
+        "yi": "מרת אסתר יענטא איימער ע\"ה",
+        "en": "Esther Yenta Eimer a\"h"
+      },
+      "caption": {
+        "yi": "רעסטארירט פארטרעט (מאמע פון באבע זאפיר)",
+        "en": "Restored portrait (mother of Bubby Zafir)"
+      },
+      "branch": {
+        "yi": "איימער",
+        "en": "Eimer"
+      }
+    },
+    {
+      "id": "g3",
+      "kind": "portraits",
+      "src": "./photos/esther-yenta-eimer-wedding.jpg",
+      "ratio": "1100/827",
+      "title": {
+        "yi": "חתונה בילד מיט אסתר יענטא איימער",
+        "en": "Vintage wedding photo with Esther Yenta Eimer"
+      },
+      "caption": {
+        "yi": "אין צענטער מיט דער גאלדענער קייט, רעכטס פון דער כלה",
+        "en": "Center with gold chain, right of the kallah"
+      },
+      "branch": {
+        "yi": "איימער",
+        "en": "Eimer"
+      }
+    },
+    {
+      "id": "g11",
+      "kind": "matzeivos",
+      "src": "./photos/matzeiva-chaim-zafir-184.jpg",
+      "ratio": "491/1100",
+      "title": {
+        "yi": "מצבה: ר' חיים זאפיר ז\"ל",
+        "en": "Matzeiva: R' Chaim Zafir z\"l"
+      },
+      "caption": {
+        "yi": "קרית יואל (#184), כ\"א סיון תשס\"ד",
+        "en": "Kiryas Yoel (#184), 21 Sivan 5764"
+      },
+      "branch": {
+        "yi": "זאפיר",
+        "en": "Zafir"
+      }
+    },
+    {
+      "id": "g12",
+      "kind": "matzeivos",
+      "src": "./photos/matzeiva-sarah-hollender-1211.jpg",
+      "ratio": "551/1100",
+      "title": {
+        "yi": "מצבה: שרה האללענדער (פריעדמאן) ע\"ה",
+        "en": "Matzeiva: Sarah Hollender (Friedman) a\"h"
+      },
+      "caption": {
+        "yi": "קרית יואל (#1211), כ\"ו ניסן תשע\"ה",
+        "en": "Kiryas Yoel (#1211), 26 Nissan 5775"
+      },
+      "branch": {
+        "yi": "האללענדער",
+        "en": "Hollender"
+      }
+    },
+    {
+      "id": "g13",
+      "kind": "matzeivos",
+      "src": "./photos/matzeiva-laks-1793.jpg",
+      "ratio": "544/1100",
+      "title": {
+        "yi": "מצבה: ר' יהוסף לאקס (הזכרה פאר ר' אברהם דוד הי\"ד)",
+        "en": "Matzeiva: R' Yehosef Laks (memorializing R' Avraham David הי\"ד)"
+      },
+      "caption": {
+        "yi": "קרית יואל (#1793), י\"ח אלול תש\"ד",
+        "en": "Kiryas Yoel (#1793), 18 Elul 5704"
+      },
+      "branch": {
+        "yi": "לאקס",
+        "en": "Laks"
+      }
+    },
+    {
+      "id": "g38",
+      "kind": "matzeivos",
+      "src": "./photos/matzeiva-mordechai-tzvi-weiss.jpg",
+      "ratio": "2014/4650",
+      "people": [
+        "mordechai-hersh-weiss"
+      ],
+      "title": {
+        "yi": "מצבה: ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל",
+        "en": "Matzeiva: R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"
+      },
+      "caption": {
+        "yi": "קרית יואל (ב 12 - 41), י\"א תשרי תשנ\"ו, בן הרה\"ח ר' יוסף חיים הכהן ווייס, פון סאטמאר",
+        "en": "Kiryas Yoel (ב 12 - 41), 11 Tishrei 5756, son of R' Yosef Chaim HaKohen Weiss, from Satmar"
+      },
+      "branch": {
+        "yi": "ווייס",
+        "en": "Weiss"
+      }
+    },
+    {
+      "id": "g39",
+      "kind": "matzeivos",
+      "src": "./photos/matzeiva-breindel-leah-weiss.jpg",
+      "ratio": "2507/4873",
+      "people": [
+        "mordechai-hersh-weiss"
+      ],
+      "title": {
+        "yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה",
+        "en": "Matzeiva: Breindel (Brandel) Leah Weiss (Guttman) a\"h"
+      },
+      "caption": {
+        "yi": "קרית יואל (א 30 - 40), י\"א סיון תשנ\"ח, בת ר' יצחק גוטמאן, שם אמה פרומעט",
+        "en": "Kiryas Yoel (א 30 - 40), 11 Sivan 5758, daughter of R' Yitzchok Guttman, mother's name Frimet"
+      },
+      "branch": {
+        "yi": "ווייס",
+        "en": "Weiss"
+      }
+    },
+    {
+      "id": "g24",
+      "kind": "portraits",
+      "src": "./photos/noda-biyehuda-portrait.jpg",
+      "ratio": "190/210",
+      "people": [
+        "h8e"
+      ],
+      "title": {
+        "yi": "הגה\"ק בעל נודע ביהודה (ר' יחזקאל לנדא זצ\"ל)",
+        "en": "The Noda BiYehuda (R' Yechezkel Landau zt\"l)"
+      },
+      "caption": {
+        "yi": "היסטארישע גראווירונג פון 18טן יארהונדערט (וויקימעדיא, רשות הרבים)",
+        "en": "Authentic 18th-century historical engraving (Wikimedia Commons, Public Domain)"
+      },
+      "branch": {
+        "yi": "לאקס / צדיקים",
+        "en": "Laks / Tzadikim"
+      }
+    },
+    {
+      "id": "g25",
+      "kind": "places",
+      "src": "./photos/buczacz-great-synagogue.jpg",
+      "ratio": "960/1299",
+      "people": [
+        "buczacz-rav"
+      ],
+      "title": {
+        "yi": "די גרויסע שול אין בוטשאטש (פאר דער מלחמה)",
+        "en": "The Great Synagogue of Buczacz (pre-war)"
+      },
+      "caption": {
+        "yi": "וואו דער בוטשאטשער רב זי\"ע האט געדינט אלס רב (וויקימעדיא, רשות הרבים)",
+        "en": "Where the Buczacz Rav zt\"l served as Rav (Wikimedia Commons, Public Domain)"
+      },
+      "branch": {
+        "yi": "בוטשאטש",
+        "en": "Buczacz"
+      }
+    },
+    {
+      "id": "g26",
+      "kind": "documents",
+      "src": "./photos/eshel-avraham-1906-title.jpg",
+      "ratio": "469/664",
+      "people": [
+        "buczacz-rav"
+      ],
+      "title": {
+        "yi": "שער-בלאט פון ספר אשל אברהם (בוטשאטש, תרס\"ו / 1906)",
+        "en": "Title page of Eshel Avraham (Buczacz, 1906)"
+      },
+      "caption": {
+        "yi": "פונעם בוטשאטשער רב זי\"ע, געדרוקט אין בוטשאטש (HebrewBooks #14125)",
+        "en": "By the Buczacz Rav zt\"l, printed in Buczacz (HebrewBooks #14125)"
+      },
+      "branch": {
+        "yi": "בוטשאטש",
+        "en": "Buczacz"
+      }
+    },
+    {
+      "id": "g27",
+      "kind": "documents",
+      "src": "./photos/daas-kedoshim-1871-title.jpg",
+      "ratio": "771/1228",
+      "people": [
+        "buczacz-rav"
+      ],
+      "title": {
+        "yi": "שער-בלאט פון ספר דעת קדושים (לעמבערג, תרל\"א / 1871)",
+        "en": "Title page of Da'as Kedoshim (Lemberg, 1871)"
+      },
+      "caption": {
+        "yi": "פונעם בוטשאטשער רב זי\"ע, געדרוקט אין לעמבערג (HebrewBooks #37192)",
+        "en": "By the Buczacz Rav zt\"l, printed in Lemberg (HebrewBooks #37192)"
+      },
+      "branch": {
+        "yi": "בוטשאטש",
+        "en": "Buczacz"
+      }
+    },
+    {
+      "id": "g28",
+      "kind": "documents",
+      "src": "./photos/yosher-divrei-emes-1905-title.jpg",
+      "ratio": "419/601",
+      "people": [
+        "h8a"
+      ],
+      "title": {
+        "yi": "שער-בלאט פון ספר יושר דברי אמת און נזירת שמשון (מונקאטש, 1905)",
+        "en": "Title page of Yosher Divrei Emes & Neziros Shimshon (Munkacs, 1905)"
+      },
+      "caption": {
+        "yi": "פון הרה\"ק ר' משולם פייבוש מזבארוז און זיין זון ר' שמשון (HebrewBooks #46809)",
+        "en": "By R' Meshulam Feivish of Zbarazh & his son R' Shimshon (HebrewBooks #46809)"
+      },
+      "branch": {
+        "yi": "לאקס / צדיקים",
+        "en": "Laks / Tzadikim"
+      }
+    },
+    {
+      "id": "g29",
+      "kind": "documents",
+      "src": "./photos/tosafos-yom-tov-1615-title.png",
+      "ratio": "633/849",
+      "people": [
+        "h8b"
+      ],
+      "title": {
+        "yi": "ערשטע דרוק פון תוספות יום טוב (פראג, שע\"ה / 1615)",
+        "en": "First-edition title page of Tosafos Yom Tov (Prague, 1615)"
+      },
+      "caption": {
+        "yi": "משניות סדר זרעים מיטן פירוש פונעם תוספות יום טוב (וויקימעדיא, רשות הרבים)",
+        "en": "Mishnayos Zeraim with the Tosafos Yom Tov commentary (Wikimedia Commons, Public Domain)"
+      },
+      "branch": {
+        "yi": "לאקס / צדיקים",
+        "en": "Laks / Tzadikim"
+      }
+    }
+  ],
+  "COLUMNS": [
+    {
+      "key": "hollender",
+      "title": {
+        "yi": "האללענדער",
+        "en": "Hollender"
+      },
+      "side": {
+        "yi": "ר' מתתיהו דוב'ס זייט",
+        "en": "R' Matisyahu Dov's Side"
+      },
+      "chain": [
+        {
+          "node": {
+            "key": "h2a",
+            "person": "yaakov-zalman-hollender",
+            "name": {
+              "yi": "ר' יעקב זלמן האללענדער",
+              "en": "R' Yaakov Zalman Hollender"
+            }
+          }
+        },
+        {
+          "node": {
+            "key": "h3",
+            "person": "getzil-sarah-hollender",
+            "name": {
+              "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
+              "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
+            },
+            "tag": {
+              "yi": "ראחאוו · פריעדמאן",
+              "en": "Rahov · Friedman"
+            }
+          }
+        },
+        {
+          "beside": true,
+          "tracks": [
+            [
+              {
+                "node": {
+                  "key": "h_ym",
+                  "person": "yisrael-moshe-hollender",
+                  "name": {
+                    "yi": "ר' ישראל משה און אלטא מענצא גאלדא האללענדער הי\"ד",
+                    "en": "R' Yisrael Moshe & Alta Mentza Golda Hollender הי\"ד"
+                  },
+                  "tag": {
+                    "yi": "ראחאוו · תש\"ד-תש\"ה",
+                    "en": "Rahov · 1944-1945"
+                  }
+                }
+              },
+              {
+                "pair": [
+                  {
+                    "key": "h_yz0",
+                    "name": {
+                      "yi": "ר' יעקב זלמן האללענדער ז\"ל",
+                      "en": "R' Yaakov Zalman Hollender z\"l"
+                    },
+                    "tag": {
+                      "yi": "ראחאוו · דור 5",
+                      "en": "Rahov · Gen 5"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון ר' ישראל משה האללענדער הי\"ד",
+                        "en": "Father of R' Yisrael Moshe Hollender הי\"ד"
+                      },
+                      "town": {
+                        "yi": "ראחאוו, מאראמאראש",
+                        "en": "Rahov (Rakhiv), Maramures"
+                      },
+                      "story": {
+                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריד.",
+                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried."
+                      }
+                    }
+                  },
+                  {
+                    "key": "h_am",
+                    "name": {
+                      "yi": "ר' אברהם משה ז\"ל",
+                      "en": "R' Avraham Moshe z\"l"
+                    },
+                    "tag": {
+                      "yi": "דור 5",
+                      "en": "Gen 5"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון אלטא מענצא גאלדא האללענדער הי\"ד",
+                        "en": "Father of Alta Mentza Golda Hollender הי\"ד"
+                      },
+                      "story": {
+                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אמו אלטא מענצא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
+                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Mentza Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah."
+                      }
+                    }
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "node": {
+                  "key": "h4",
+                  "name": {
+                    "yi": "ר' מרדכי פריעדמאן ז\"ל און גיטל (לאקס)",
+                    "en": "R' Mordechai Friedman z\"l & Gittel (Laks)"
+                  },
+                  "tag": {
+                    "yi": "שוחט",
+                    "en": "Shochet"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "עלטערן פון שרה האללענדער",
+                      "en": "Parents of Sarah Hollender"
+                    },
+                    "story": {
+                      "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל (לאקס). זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
+                      "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks). His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h5",
+                  "person": "avraham-david-laks",
+                  "name": {
+                    "yi": "★ המקובל ר' אברהם דוד לאקס הי\"ד",
+                    "en": "★ Mekubal R' Avraham David Laks הי\"ד"
+                  },
+                  "tzadik": true
+                }
+              },
+              {
+                "node": {
+                  "key": "h5b",
+                  "name": {
+                    "yi": "ר' מרדכי צבי לאקס ז\"ל",
+                    "en": "R' Mordechai Tzvi Laks z\"l"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "טאטע פון ר' אברהם דוד לאקס",
+                      "en": "Father of R' Avraham David Laks"
+                    },
+                    "story": {
+                      "yi": "פארשריבן אויפן שלשלת היחוסין בלאט פון ר' יהוסף לאקס.",
+                      "en": "Recorded on R' Yehosef Laks's lineage sheet."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h6",
+                  "person": "yisrael-dov-laks",
+                  "name": {
+                    "yi": "ר' ישראל דוב לאקס ז\"ל",
+                    "en": "R' Yisrael Dov Laks z\"l"
+                  },
+                  "tag": {
+                    "yi": "לאקס קייט",
+                    "en": "Laks chain"
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h6b",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' אברהם דוד וואהרמאן",
+                    "en": "★ R' Avraham David Wahrmann"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "זון פון ר' ישראל ליב און איידעם פון ר' יעקב יצחק מפאלטישאן",
+                      "en": "Son of R' Yisrael Leib & son-in-law of R' Yaakov Yitzchak of Falticeni"
+                    },
+                    "story": {
+                      "yi": "ר' אברהם דוד, זון פון ר' ישראל ליב (זון פונעם בוטשאטשער רב) און טאטע פון ר' ישראל דוב לאקס. ער איז אויך געווען אן איידעם ביי ר' יעקב יצחק מפאלטישאן (זון פון ר' יוסף יהושע בן הבוטשאטשער רב), וואס פארבינדט די משפחה צו פרעמישלאן און וואלאטשיסק.",
+                      "en": "R' Avraham David, son of R' Yisrael Leib (son of the Buczacz Rav) and father of R' Yisrael Dov Laks. He was also son-in-law of R' Yaakov Yitzchak of Falticeni (son of R' Yosef Yehoshua ben Buczacz Rav), linking the family to the Premishlan and Volochysk dynasties."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h6c",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' ישראל ליב וואהרמאן",
+                    "en": "★ R' Yisrael Leib Wahrmann"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "זון פונעם בוטשאטשער רב זי\"ע",
+                      "en": "Son of the Buczacz Rav zt\"l"
+                    },
+                    "story": {
+                      "yi": "הגה\"צ ר' ישראל ליב זצ\"ל, זון פונעם בוטשאטשער רב זי\"ע. אויפן לאקס יחוס-בלאט איז ער אויך פארבונדן מיטן זבארוזער (יושר דברי אמת), נזירות שמשון, און דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ צום מגיד מזלאטשאוו.",
+                      "en": "R' Yisrael Leib zt\"l, son of the Buczacz Rav zt\"l. On the Laks lineage sheet, his line also connects to R' Shimshon (Neziros Shimshon), R' Meshulam Feivish of Zbarazh (Yosher Divrei Emes), and through R' Yeshayahu Shor and R' Yoske of Lashkovitz to the Zlotchover Maggid."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h7",
+                  "person": "buczacz-rav",
+                  "name": {
+                    "yi": "★ הרה\"ק מבוטשאטש",
+                    "en": "★ The Buczacz Rav"
+                  },
+                  "tzadik": true,
+                  "gold": true
+                },
+                "bridge": true
+              },
+              {
+                "node": {
+                  "key": "h7b",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' אשר אנטשיל און ר' נתן נטע קרא (נטע שעשועים)",
+                    "en": "★ R' Asher Anschel & R' Nosson Nota Kara (Neta Sha'ashuim)"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "טאטע און זיידע פונעם בוטשאטשער רב זי\"ע",
+                      "en": "Father & grandfather of the Buczacz Rav zt\"l"
+                    },
+                    "town": {
+                      "yi": "בוטשאטש, גאליציע",
+                      "en": "Buczacz, Galicia"
+                    },
+                    "story": {
+                      "yi": "דער בוטשאטשער רב איז געווען א זון פון ר' אשר אנטשיל ז\"ל, און אן אייניקל פונעם גאון הקדוש ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
+                      "en": "The Buczacz Rav was the son of R' Asher Anschel z\"l, and a descendant of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h8a",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' שמשון (נזירות שמשון), ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
+                    "en": "★ R' Shimshon (Neziros Shimshon), ★ R' Meshulam Feivish of Zbarazh"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "זבארוזער צדיקים אויפן לאקס יחוס-בלאט",
+                      "en": "Zbarazh Tzadikim on the Laks lineage sheet"
+                    },
+                    "dates": {
+                      "yi": "ת\"ק-תקנ\"ה (1742-1794)",
+                      "en": "1742-1794"
+                    },
+                    "town": {
+                      "yi": "זבארוז און אזשיראן, גאליציע",
+                      "en": "Zbarazh & Oziran, Galicia"
+                    },
+                    "story": {
+                      "yi": "הרה\"ק ר' משולם פייבוש העלער מזבארוז זי\"ע, תלמיד פונעם מעזריטשער מגיד און מחבר פון יושר דברי אמת, און זיין זון הרה\"ק ר' שמשון מאזשיראן, בעל קונטרס נזירות שמשון. דער יחוס גייט ווייטער בן אחר בן צום תוספות יום טוב און ר' יהודה החסיד.",
+                      "en": "R' Meshulam Feivish Heller of Zbarazh zt\"l (1742-1794), disciple of the Maggid of Mezeritch and author of Yosher Divrei Emes, and his son R' Shimshon of Oziran, author of Neziros Shimshon. Their paternal line continues directly to the Tosafos Yom Tov and R' Yehuda HeChasid."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h8b",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ בעל תוספות יום טוב, ★ ר' יהודה החסיד",
+                    "en": "★ Tosafos Yom Tov, ★ R' Yehuda HeChasid"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "גדולי הראשונים והאחרונים",
+                      "en": "Great Sages of Ashkenaz & Prague"
+                    },
+                    "dates": {
+                      "yi": "1150-1654",
+                      "en": "1150-1654"
+                    },
+                    "town": {
+                      "yi": "פראג, וויען, קראקא און רעגענסבורג",
+                      "en": "Prague, Vienna, Krakow & Regensburg"
+                    },
+                    "story": {
+                      "yi": "רבינו יום טוב ליפמאן העלער (1579-1654), בעל תוספות יום טוב אויף משניות (געזען דא דער ערשטער דרוק פון פראג שע\"ה / 1615), בן אחר בן ביז רבינו יהודה החסיד (1150-1217), מחבר פון ספר חסידים.",
+                      "en": "R' Yom-Tov Lipmann Heller (1579-1654), author of the Tosafos Yom Tov commentary on Mishnayos (1615 Prague first edition pictured), direct paternal descendant of R' Yehuda HeChasid (1150-1217), author of Sefer Chasidim."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h8c",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' מרדכי מקרעמניץ, ★ המגיד מזלאטשאוו",
+                    "en": "★ R' Mordechai of Kremnitz, ★ The Zlotchover Maggid"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "זלאטשאווער חסידות קייט",
+                      "en": "Zlotchov Chassidic lineage"
+                    },
+                    "dates": {
+                      "yi": "1726-1820",
+                      "en": "1726-1820"
+                    },
+                    "town": {
+                      "yi": "קרעמניץ און זלאטשאוו",
+                      "en": "Kremenets & Zolochiv"
+                    },
+                    "story": {
+                      "yi": "דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ קומט דער לאקס יחוס צו הרה\"ק ר' מרדכי מקרעמניץ זי\"ע, זון פונעם הייליגן מגיד מזלאטשאוו, הרה\"ק ר' יחיאל מיכל מזלאטשאוו זי\"ע (1726-1786).",
+                      "en": "Through R' Yeshayahu Shor and R' Yoske of Lashkovitz, the Laks lineage reaches R' Mordechai of Kremnitz zt\"l, son of the Zlotchover Maggid, R' Yechiel Michel of Zlotchov zt\"l (1726-1786)."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h8d",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן, ★ סמ\"ק",
+                    "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan, ★ Semak"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "פרעמישלאנער רבי'ס ביזן סמ\"ק",
+                      "en": "Premishlan Rebbes back to the Semak"
+                    },
+                    "dates": {
+                      "yi": "1200s-1850",
+                      "en": "1200s-1850"
+                    },
+                    "town": {
+                      "yi": "פרעמישלאן און קורביל",
+                      "en": "Peremyshliany & Corbeil"
+                    },
+                    "story": {
+                      "yi": "דורך ר' יעקב יצחק מפאלטישאן און ר' יוסף יוסקה מלאשקוביץ קומט דער יחוס צו הרה\"ק ר' מאיר מפרעמישלאן (1783-1850), זון פון ר' אהרן לייב מפרעמישלאן, זון פון ר' מאיר הגדול מפרעמישלאן, אן אייניקל פון רבינו יצחק מקורביל (בעל הסמ\"ק, מבעלי התוספות).",
+                      "en": "Through R' Yaakov Yitzchak of Falticeni and R' Yosef Yoske of Lashkovitz, the line reaches R' Meir of Premishlan (1783-1850), son of R' Aharon Leib, son of R' Meir HaGadol of Premishlan, descending from R' Yitzchak of Corbeil (author of the Semak, of the Ba'alei HaTosafos)."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h8e",
+                  "tzadik": true,
+                  "gold": true,
+                  "name": {
+                    "yi": "★ נודע ביהודה · ★ ר' צבי הירש מרימנוב · ★ ש\"ך",
+                    "en": "★ Noda BiYehuda · ★ R' Tzvi Hirsh of Rimanov · ★ Shach"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "גדולי ישראל אויפן לאקס יחוס",
+                      "en": "Great Sages on the Laks lineage"
+                    },
+                    "dates": {
+                      "yi": "1621-1846",
+                      "en": "1621-1846"
+                    },
+                    "town": {
+                      "yi": "פראג, רימנוב און האלעשוי",
+                      "en": "Prague, Rymanow & Holesov"
+                    },
+                    "story": {
+                      "yi": "דאס לאקס יחוס-בלאט צייכענט אן דעם יחוס צום נודע ביהודה (ר' יחזקאל לנדא, 1713-1793, אב\"ד פראג), הרה\"ק ר' צבי הירש מרימנוב (1778-1846), און דעם הייליגן ש\"ך (ר' שבתי הכהן, 1621-1662).",
+                      "en": "The Laks lineage sheet records descent from the Noda BiYehuda (R' Yechezkel Landau, 1713-1793, Chief Rabbi of Prague, 18th-century engraving shown), R' Tzvi Hirsh of Rimanov (1778-1846), and the Shach (R' Shabsai HaKohen, 1621-1662)."
+                    }
+                  }
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "weiss",
+      "title": {
+        "yi": "ווייס",
+        "en": "Weiss"
+      },
+      "side": {
+        "yi": "ר' מתתיהו דוב'ס זייט",
+        "en": "R' Matisyahu Dov's Side"
+      },
+      "chain": [
+        {
+          "node": {
+            "key": "h2b",
+            "person": "frimet-hollender",
+            "name": {
+              "yi": "פרומעט (ווייס)",
+              "en": "Frimet (Weiss)"
+            }
+          }
+        },
+        {
+          "node": {
+            "key": "h3b",
+            "person": "mordechai-hersh-weiss",
+            "name": {
+              "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה (גוטמאן) ע\"ה",
+              "en": "R' Mordechai Tzvi (Hersh) Weiss z\"l & Breindel Leah (Guttman) a\"h"
+            }
+          }
+        },
+        {
+          "pair": [
+            {
+              "key": "h4b",
+              "name": {
+                "yi": "ר' יוסף חיים הכהן ווייס ז\"ל",
+                "en": "R' Yosef Chaim HaKohen Weiss z\"l"
+              },
+              "detail": {
+                "role": {
+                  "yi": "2x עלטער-זיידע (ווייס)",
+                  "en": "2x Great-grandfather (Weiss)"
+                },
+                "story": {
+                  "yi": "טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר, און איידעם פון ר' אליעזר בערבשטער ז\"ל. זיידע פון פרומעט האללענדער (ווייס).",
+                  "en": "Father of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar, and son-in-law of R' Eliezer Berbeshter z\"l. Grandfather of Frimet Hollender (Weiss)."
+                }
+              }
+            },
+            {
+              "key": "h4b-g",
+              "name": {
+                "yi": "ר' יצחק ז\"ל און פרומעט גוטמאן ע\"ה",
+                "en": "R' Yitzchok z\"l & Frimet Guttman a\"h"
+              },
+              "detail": {
+                "role": {
+                  "yi": "2x עלטער-זיידע און באבע (גוטמאן)",
+                  "en": "2x Great-grandparents (Guttman)"
+                },
+                "story": {
+                  "yi": "זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
+                  "en": "Grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zafir",
+      "title": {
+        "yi": "זאפיר",
+        "en": "Zafir"
+      },
+      "side": {
+        "yi": "חנה פייגא'ס זייט",
+        "en": "Chana Faiga's Side"
+      },
+      "chain": [
+        {
+          "node": {
+            "key": "z2a",
+            "person": "dovid-dov-zafir",
+            "name": {
+              "yi": "ר' דוד דוב זאפיר",
+              "en": "R' Dovid Dov Zafir"
+            }
+          }
+        },
+        {
+          "node": {
+            "key": "z3a",
+            "person": "chaim-zafir",
+            "name": {
+              "yi": "ר' חיים ז\"ל און חיה שרה זאפיר ע\"ה",
+              "en": "R' Chaim z\"l & Chaya Sarah Zafir a\"h"
+            }
+          }
+        },
+        {
+          "pair": [
+            {
+              "key": "z4a",
+              "name": {
+                "yi": "ר' אפרים צבי ז\"ל און העניא זאפיר ע\"ה",
+                "en": "R' Ephraim Tzvi z\"l & Henya Zafir a\"h"
+              },
+              "detail": {
+                "role": {
+                  "yi": "עלטערן פון ר' חיים זאפיר",
+                  "en": "Parents of R' Chaim Zafir"
+                },
+                "story": {
+                  "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען. לויט די משפחה רעקארדס האט ר' אפרים צבי פריער געהייסן זאפרין, און איז נפטר געווארן אין 1929. העניא (בערקאוויטש) איז נפטר געווארן אין 1940.",
+                  "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name. Family records show R' Ephraim Tzvi was born Zafrin, and he passed away in 1929. Henya (Berkovitz) passed away in 1940."
+                }
+              }
+            },
+            {
+              "key": "z4b",
+              "name": {
+                "yi": "ר' אליעזר זאב (גראס) ז\"ל און חנה פייגא (פאסטערנאק) ע\"ה",
+                "en": "R' Eliezer Zev (Gross) z\"l & Chana Feiga (Pasternak) a\"h"
+              },
+              "detail": {
+                "role": {
+                  "yi": "עלטערן פון באבא חיה שרה זאפיר",
+                  "en": "Parents of Baba Chaya Sarah Zafir"
+                },
+                "story": {
+                  "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבא חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען. לויט די משפחה רעקארדס איז ר' אליעזר זאב (לאזער) געווען א גראס, און חנה פייגא איז געבוירן געווארן פאסטערנאק.",
+                  "en": "R' Eliezer Zev and Chana Feiga, parents of Baba Chaya Sarah Zafir a\"h (Kiryas Yoel matzeiva #784). Chana Faiga Hollender carries her name. Family records give R' Eliezer Zev (Lazer) the surname Gross, and Chana Feiga's family name as Pasternak."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eimer",
+      "title": {
+        "yi": "איימער",
+        "en": "Eimer"
+      },
+      "side": {
+        "yi": "חנה פייגא'ס זייט",
+        "en": "Chana Faiga's Side"
+      },
+      "chain": [
+        {
+          "node": {
+            "key": "z2b",
+            "person": "rivkah-zafir",
+            "name": {
+              "yi": "חיה רבקה (איימער)",
+              "en": "Chaya Rivkah (Eimer)"
+            }
+          }
+        },
+        {
+          "node": {
+            "key": "z3b",
+            "person": "yehoshua-esther-eimer",
+            "name": {
+              "yi": "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה",
+              "en": "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h"
+            }
+          }
+        },
+        {
+          "pair": [
+            {
+              "key": "z5a",
+              "name": {
+                "yi": "ר' צבי און פייגא איימער הי\"ד",
+                "en": "R' Tzvi & Feiga Eimer הי\"ד"
+              },
+              "tag": {
+                "yi": "אייר תש\"ד · 1944",
+                "en": "May 1944"
+              },
+              "detail": {
+                "role": {
+                  "yi": "עלטערן פון ר' יהושע איימער",
+                  "en": "Parents of R' Shia Eimer"
+                },
+                "dates": {
+                  "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                  "en": "Murdered in the Holocaust, May 1944"
+                },
+                "story": {
+                  "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
+                  "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                }
+              }
+            },
+            {
+              "key": "z5b",
+              "name": {
+                "yi": "ר' אברהם צבי און רבקה הי\"ד",
+                "en": "R' Avraham Tzvi & Rivkah הי\"ד"
+              },
+              "tag": {
+                "yi": "אייר תש\"ד · 1944",
+                "en": "May 1944"
+              },
+              "detail": {
+                "role": {
+                  "yi": "עלטערן פון אסתר יענטא איימער",
+                  "en": "Parents of Esther Yenta Eimer"
+                },
+                "dates": {
+                  "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                  "en": "Murdered in the Holocaust, May 1944"
+                },
+                "story": {
+                  "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
+                  "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name."
+                }
+              }
+            }
+          ]
+        },
+        {
+          "pair": [
+            {
+              "key": "z6a",
+              "name": {
+                "yi": "ר' נפתלי איימער ז\"ל",
+                "en": "R' Naftali Eimer z\"l"
+              },
+              "tag": {
+                "yi": "דור 5 · בני ברק מצבה",
+                "en": "Gen 5 · Bnei Brak stone"
+              },
+              "detail": {
+                "role": {
+                  "yi": "טאטע פון ר' צבי איימער הי\"ד",
+                  "en": "Father of R' Tzvi Eimer הי\"ד"
+                },
+                "story": {
+                  "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע חיה רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
+                  "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Chaya Rivkah's son Naftali carries his name."
+                }
+              }
+            },
+            {
+              "key": "z6a2",
+              "name": {
+                "yi": "ר' יצחק אייזיק ז\"ל",
+                "en": "R' Yitzchak Isaac z\"l"
+              },
+              "tag": {
+                "yi": "דור 5 · בני ברק מצבה",
+                "en": "Gen 5 · Bnei Brak stone"
+              },
+              "detail": {
+                "role": {
+                  "yi": "טאטע פון פייגא איימער הי\"ד",
+                  "en": "Father of Feiga Eimer הי\"ד"
+                },
+                "story": {
+                  "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע חיה רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
+                  "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Chaya Rivkah's son Yitzchak Isaac carries his name."
+                }
+              }
+            },
+            {
+              "key": "z6b",
+              "name": {
+                "yi": "ר' ישראל משה ז\"ל",
+                "en": "R' Yisrael Moshe z\"l"
+              },
+              "tag": {
+                "yi": "דור 5 · בני ברק מצבה",
+                "en": "Gen 5 · Bnei Brak stone"
+              },
+              "detail": {
+                "role": {
+                  "yi": "טאטע פון ר' אברהם צבי הי\"ד",
+                  "en": "Father of R' Avraham Tzvi הי\"ד"
+                },
+                "story": {
+                  "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה.",
+                  "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe."
+                }
+              }
+            },
+            {
+              "key": "z6b2",
+              "name": {
+                "yi": "ר' זאב דוב ז\"ל",
+                "en": "R' Zev Dov z\"l"
+              },
+              "tag": {
+                "yi": "דור 5 · בני ברק מצבה",
+                "en": "Gen 5 · Bnei Brak stone"
+              },
+              "detail": {
+                "role": {
+                  "yi": "טאטע פון רבקה הי\"ד",
+                  "en": "Father of Rivkah הי\"ד"
+                },
+                "story": {
+                  "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב.",
+                  "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov."
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "COL_COLORS": {
+    "hollender": "#8B3A3A",
+    "weiss": "#9A6B16",
+    "zafir": "#2F5D50",
+    "eimer": "#3D5A73"
+  }
+};
+})();
