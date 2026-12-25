@@ -280,7 +280,7 @@
     var top = e.board.querySelector(".children");
     // Use the scale the board is actually drawn at: after a re-render (language or branch change) the new board starts unscaled.
     var cur = new DOMMatrix(getComputedStyle(e.board).transform).a || 1;
-    if (top) { var br = e.board.getBoundingClientRect(), tr = top.getBoundingClientRect(); cx = (tr.left - br.left + tr.width / 2) / cur; }
+    if (top) { var br = e.board.getBoundingClientRect(), tr = top.getBoundingClientRect(); var topW = tr.width / cur; cx = (tr.left - br.left + tr.width / 2) / cur; if (topW > 40) s = Math.max(tpz.fit, Math.min(s, (tpz.sw - 20) / topW)); }
     tpz.s = s; tpz.mode = "initial";
     tpz.x = tpz.sw / 2 - cx * s;
     tpz.y = 0;
