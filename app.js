@@ -1000,7 +1000,7 @@
     var ARCH = [
       { id: "chaim-zafir", yi: "זאפיר", en: "Zafir" }
     ];
-    h += '<section class="nsec archives"><h2>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h2><div class="arch-note">' + (yi() ? "צייטונגען פון Library of Congress און ארכיוו מקורות, דרוקט צו עפענען דעם מקור." : "Library of Congress newspapers and archival sources, click to open the original source.") + '</div>' + ARCH.map(function (g) {
+    h += '<section class="nsec archives"><h2>' + (yi() ? "ארכיוו מקורות" : "Archival sources") + '</h2><div class="arch-note">' + (yi() ? "צייטונגען פון Library of Congress און ארכיוו מקורות." : "Library of Congress newspapers and archival sources.") + '</div>' + ARCH.map(function (g) {
       var p = person(g.id); if (!p || !p.sources || !p.sources.length) return "";
       return '<div class="arch-grp"><h3>' + esc(yi() ? g.yi : g.en) + '</h3><div class="arch-list">' + p.sources.map(function (s) {
         return '<a class="arch" href="' + esc(s.url) + '" target="_blank" rel="noopener"><span class="arch-t">' + esc(t(s.label)) + '</span>' + (s.note ? '<span class="arch-n">' + esc(t(s.note)) + '</span>' : "") + '<span class="arch-go">' + (yi() ? "עפענען מקור ↗" : "Open source ↗") + '</span></a>';
