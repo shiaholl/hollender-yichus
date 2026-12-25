@@ -24,6 +24,7 @@
     { id: "x27", kind: "matzeivos", src: "./photos/eimer-bnei-brak-matzeivos.jpg", people: ["shia-eimer", "esther-yenta-eimer", "z5a", "z5b", "z6a", "z6a2", "z6b", "z6b2"], title: { yi: "מצבות אין בני ברק: ר' יהושע און אסתר יענטא איימער", en: "Bnei Brak Matzeivos: R' Shia & Esther Yenta Eimer" }, caption: { yi: "זכרון יעקב (פאנעוועזש) בית החיים, בני ברק", en: "Zichron Yaakov (Ponevezh) Cemetery, Bnei Brak" }, branch: { yi: "איימער", en: "Eimer" } },
     { id: "x49", kind: "portraits", src: "./photos/mordechai-hersh-weiss-portrait.jpg", ratio: "912/792", people: ["mordechai-hersh-weiss"], title: { yi: "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l" }, caption: { yi: "עלטער-זיידע (ווייס), אין זיין שטריימל", en: "Great-grandfather (Weiss), wearing his shtreimel" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x53", kind: "portraits", src: "./photos/mordechai-breindel-weiss-family-vintage.jpg", ratio: "1200/845", people: ["mordechai-hersh-weiss", "breindel-leah-weiss"], title: { yi: "ר' מרדכי הערש ז\"ל און בריינדל לאה ווייס ע\"ה מיט זייערע קינדער", en: "R' Mordechai Hersh z\"l & Breindel Leah Weiss a\"h with Their Children" }, caption: { yi: "אלטע פאמיליע בילד מיט דריי פון זייערע קליינע קינדער", en: "Vintage family photograph with three of their young children" }, branch: { yi: "ווייס", en: "Weiss" } },
+    { id: "x54", kind: "portraits", src: "./photos/yosef-chaim-faiga-weiss-passport-family.jpg", ratio: "1410/1080", people: ["h4b", "h5b-eb", "mordechai-hersh-weiss"], title: { yi: "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער", en: "Pre-war Passport Photo: The Family of Faiga Berbeshter" }, caption: { yi: "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער", en: "From the old family notebook, captioned: the family of Faiga Berbeshter" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x50", kind: "portraits", src: "./photos/mordechai-weiss-shabbos-table.jpg", ratio: "864/648", people: ["mordechai-hersh-weiss"], title: { yi: "ר' מרדכי הערש ווייס ז\"ל ביים שבת טיש", en: "R' Mordechai Hersh Weiss z\"l at the Shabbos Table" }, caption: { yi: "ר' מרדכי הערש ווייס ז\"ל אין שטריימל ביים שבת טיש מיט א קליינעם אייניקל", en: "R' Mordechai Hersh Weiss z\"l in his shtreimel at the Shabbos table with a young grandchild" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x51", kind: "documents", src: "./photos/doc-mordechai-weiss-romania-1962.jpg", ratio: "737/921", people: ["mordechai-hersh-weiss"], title: { yi: "רומענישער רייזע-דאקומענט (1962): ר' מרדכי הערש ווייס", en: "Romanian Travel Certificate (1962): R' Mordechai Hersh Weiss" }, caption: { yi: "Certificat de Calatorie פאר Weisz Maximilian, געבוירן 17 אפריל 1910, ארויסגעגעבן 24 אפריל 1962 אין סאטמאר צו פארן קיין בעלגיע", en: "Certificat de Calatorie for Weisz Maximilian, born April 17, 1910, issued April 24, 1962 in Satu Mare for travel to Belgium" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x52", kind: "documents", src: "./photos/doc-breindel-leah-weiss-permit-1966.jpg", ratio: "768/860", people: ["breindel-leah-weiss"], title: { yi: "אמעריקאנער אימיגראציע פערמיט (1966): בריינדל לאה (סערענא) ווייס", en: "U.S. INS Re-entry Permit (1966): Breindel Leah (Serena) Weiss" }, caption: { yi: "ארויסגעגעבן 23 מאי 1966 אין ניו יארק פאר Serena Weisz, 119 Rutledge St., Brooklyn, געבוירן 2 סעפטעמבער 1918", en: "Issued May 23, 1966 in NYC for Serena Weisz, 119 Rutledge St., Brooklyn, born Sept 2, 1918" }, branch: { yi: "ווייס", en: "Weiss" } }
@@ -1092,6 +1093,19 @@
   }
 
   var POPUP_PHOTOS = {
+  "h4b": [
+    {
+      "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
+      "title": {
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
+        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+      },
+      "sub": {
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
+        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
+      }
+    }
+  ],
   "mordechai-hersh-weiss": [
     {
       "src": "./photos/mordechai-breindel-weiss-family-vintage.jpg",
@@ -1102,6 +1116,17 @@
       "sub": {
         "yi": "אלטע פאמיליע בילד מיט דריי פון זייערע קליינע קינדער",
         "en": "Vintage family photograph with three of their young children"
+      }
+    },
+    {
+      "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
+      "title": {
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
+        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+      },
+      "sub": {
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
+        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
       }
     },
     {
@@ -1148,6 +1173,17 @@
       "sub": {
         "yi": "אלטע פאמיליע בילד מיט דריי פון זייערע קליינע קינדער",
         "en": "Vintage family photograph with three of their young children"
+      }
+    },
+    {
+      "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
+      "title": {
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
+        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+      },
+      "sub": {
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
+        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
       }
     },
     {

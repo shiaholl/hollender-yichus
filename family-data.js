@@ -963,8 +963,8 @@
         "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (ב 12 - 41)"
       },
       "story": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, זון פון ר' יוסף חיים הכהן ווייס און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, son of R' Yosef Chaim HaKohen Weiss and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
       }
     },
     {
@@ -2505,17 +2505,17 @@
                 "node": {
                   "key": "h4b",
                   "name": {
-                    "yi": "ר' יוסף חיים הכהן ווייס ז\"ל",
-                    "en": "R' Yosef Chaim HaKohen Weiss z\"l"
+                    "yi": "ר' יוסף חיים הכהן ווייס ז\"ל און פייגא (בערבשטער) ווייס ע\"ה",
+                    "en": "R' Yosef Chaim HaKohen Weiss z\"l & Faiga (Berbeshter) Weiss a\"h"
                   },
                   "detail": {
                     "role": {
-                      "yi": "2x עלטער-זיידע (ווייס)",
-                      "en": "2x Great-grandfather (Weiss)"
+                      "yi": "2x עלטער-זיידע און באבע (ווייס)",
+                      "en": "2x Great-grandparents (Weiss)"
                     },
                     "story": {
-                      "yi": "טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר, און איידעם פון ר' אליעזר בערבשטער ז\"ל. זיידע פון פרומעט האללענדער (ווייס).",
-                      "en": "Father of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar, and son-in-law of R' Eliezer Berbeshter z\"l. Grandfather of Frimet Hollender (Weiss)."
+                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס).",
+                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss)."
                     }
                   }
                 }
@@ -2533,8 +2533,8 @@
                       "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
                     },
                     "story": {
-                      "yi": "שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
-                      "en": "Father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+                      "yi": "טאטע פון פייגא (בערבשטער) ווייס ע\"ה, שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
+                      "en": "Father of Faiga (Berbeshter) Weiss a\"h, father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
                     }
                   }
                 }
