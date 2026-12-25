@@ -1068,7 +1068,7 @@
       { yi: "אברהם יצחק", en: "Avrum Yitzchok", img: "./photos/av-avrum-yitzchok.jpg", full: "./photos/avrum-yitzchok.jpg" },
       { yi: "שלמה זאב", en: "Shloma Zev", img: "./photos/shloma-zev-hollender.jpg" }
     ] },
-    "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יטי", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
+    "sib-elyakim": { spouse: { yi: "העני האללענדער (גרין)", en: "Henny Hollender (Green)", img: "./photos/henny-hollender.jpg" }, children: [{ yi: "יוטע", en: "Yitty", img: "./photos/yitty-hershy-hollender.jpg" }] },
     "gp-z-1": { spouse: { yi: "חיה (סאמעט)", en: "Chaya (Samet)" } },
     "gp-z-2": { spouse: { yi: "טאמי", en: "Tamee" } },
     "gp-z-4": { spouse: { yi: "ברוכי", en: "Bruchy" } },
