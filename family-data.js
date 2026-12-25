@@ -2438,6 +2438,25 @@
               }
             }
           ]
+        },
+        {
+          "node": {
+            "key": "h5b-eb",
+            "name": {
+              "yi": "ר' אליעזר בערבשטער ז\"ל",
+              "en": "R' Eliezer Berbeshter z\"l"
+            },
+            "detail": {
+              "role": {
+                "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
+                "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
+              },
+              "story": {
+                "yi": "שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
+                "en": "Father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+              }
+            }
+          }
         }
       ]
     },
@@ -2467,8 +2486,8 @@
             "key": "z3a",
             "person": "chaim-zafir",
             "name": {
-              "yi": "ר' חיים ז\"ל און חיה שרה זאפיר ע\"ה",
-              "en": "R' Chaim z\"l & Chaya Sarah Zafir a\"h"
+              "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+              "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
             }
           }
         },
