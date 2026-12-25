@@ -1890,7 +1890,28 @@
   LINK_FIX["חנה פייגא"] = chanaFeigaYiFix;
   LINK_FIX["Chana Feiga"] = function () { return "z4b"; };
   var EXTRA_PEOPLE = {};
-  var EXTRA_NAME_LINKS = [];
+  var EXTRA_NAME_LINKS = [
+  [
+    "h7b",
+    [
+      "R' Asher Anschel z\"l",
+      "R' Asher Anschel",
+      "ר' אשר אנשיל ז\"ל",
+      "ר' אשר אנשיל"
+    ]
+  ],
+  [
+    "h7c",
+    [
+      "R' Nosson Nota Kara of Buczacz",
+      "R' Nosson Nota Kara",
+      "Neta Sha'ashuim",
+      "ר' נתן נטע קרא מבוטשאטש",
+      "ר' נתן נטע קרא",
+      "נטע שעשועים"
+    ]
+  ]
+];
   var NAME_INDEX = null;
   function nameIndex() {
     if (NAME_INDEX) return NAME_INDEX;
@@ -2147,7 +2168,8 @@
     "h6b": { parents: ["h6c", "h8d"], children: ["yisrael-dov-laks"] },
     "h6c": { parents: ["buczacz-rav", "h8a", "h8c"], children: ["h6b"] },
     "buczacz-rav": { parents: ["h7b", "h8e"], children: ["h6c"] },
-    "h7b": { children: ["buczacz-rav"] },
+    "h7b": { parents: ["h7c"], children: ["buczacz-rav"] },
+    "h7c": { children: ["h7b"] },
     "h8a": { parents: ["h8b"], children: ["h6c"] },
     "h8b": { children: ["h8a"] },
     "h8c": { children: ["h6c"] },

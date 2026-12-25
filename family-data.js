@@ -940,8 +940,16 @@
     },
     {
       "id": "mordechai-hersh-weiss",
-      "siblingsTitle": { "yi": "שוועסטער פון ר' מרדכי צבי (הערש) ווייס", "en": "Sisters of R' Mordechai Tzvi (Hersh) Weiss" },
-      "siblings": [{"yi": "אילאנקא ליבע פריעדמאן (ווייס) הי\"ד", "en": "Ilonka Libe Friedmann (Weisz) הי\"ד"}],
+      "siblingsTitle": {
+        "yi": "שוועסטער פון ר' מרדכי צבי (הערש) ווייס",
+        "en": "Sisters of R' Mordechai Tzvi (Hersh) Weiss"
+      },
+      "siblings": [
+        {
+          "yi": "אילאנקא ליבע פריעדמאן (ווייס) הי\"ד",
+          "en": "Ilonka Libe Friedmann (Weisz) הי\"ד"
+        }
+      ],
       "branch": "weiss",
       "gen": 3,
       "name": {
@@ -1242,7 +1250,16 @@
     },
     {
       "id": "shia-eimer",
-      "siblings": [{"yi": "נפתלי (נאנדאר) איימער הי\"ד (געבוירן 1920 אין מאטעסאלקא)", "en": "Naftali (Nandor) Eimer הי\"ד (born 1920 in Mátészalka)"}, {"yi": "צבי", "en": "Tzvi"}],
+      "siblings": [
+        {
+          "yi": "נפתלי (נאנדאר) איימער הי\"ד (געבוירן 1920 אין מאטעסאלקא)",
+          "en": "Naftali (Nandor) Eimer הי\"ד (born 1920 in Mátészalka)"
+        },
+        {
+          "yi": "צבי",
+          "en": "Tzvi"
+        }
+      ],
       "branch": "eimer",
       "gen": 3,
       "name": {
@@ -1272,7 +1289,32 @@
     },
     {
       "id": "esther-yenta-eimer",
-      "siblings": [{"yi": "ישראל משה שטיינבערגער (האט איבערגעלעבט)", "en": "Yisrael Moshe Steinberger (survived)"}, {"yi": "חיים שטיינבערגער הי\"ד (געבוירן 1904, שוחט אין הערנאדסענטאנדראש, ווייב פייגא (קרויס), אומגעקומען 1943 אין אוקריינא)", "en": "Chaim Steinberger הי\"ד (born 1904, shochet in Hernádszentandrás, married Feiga (Krausz), died 1943 in Ukraine)"}, {"yi": "אייזיק לייב שטיינבערגער הי\"ד (געבוירן 1905 אין נירבאטאר, סוחר אין אויפעסט, ווייב אסתר (פריימאן))", "en": "Aizik Leib Steinberger הי\"ד (born 1905 in Nyírbátor, merchant in Újpest, married Ester (Freiman))"}, {"yi": "ליפא שטיינבערגער הי\"ד (געבוירן 1908, בעל הבית פון א דרוקעריי, ווייב מלכה (פרייז))", "en": "Lipa Steinberger הי\"ד (born 1908, print shop owner, married Malka (Preis))"}, {"yi": "פריידא שטיינבערגער הי\"ד (געבוירן 1922, נייטארין)", "en": "Frieda Steinberger הי\"ד (born 1922, seamstress)"}, {"yi": "בן ציון (בענציון) שטיינבערגער הי\"ד (געבוירן 1925, איינבינדער)", "en": "Bencijon (Ben Zion) Steinberger הי\"ד (born 1925, bookbinder)"}],
+      "siblings": [
+        {
+          "yi": "ישראל משה שטיינבערגער (האט איבערגעלעבט)",
+          "en": "Yisrael Moshe Steinberger (survived)"
+        },
+        {
+          "yi": "חיים שטיינבערגער הי\"ד (געבוירן 1904, שוחט אין הערנאדסענטאנדראש, ווייב פייגא (קרויס), אומגעקומען 1943 אין אוקריינא)",
+          "en": "Chaim Steinberger הי\"ד (born 1904, shochet in Hernádszentandrás, married Feiga (Krausz), died 1943 in Ukraine)"
+        },
+        {
+          "yi": "אייזיק לייב שטיינבערגער הי\"ד (געבוירן 1905 אין נירבאטאר, סוחר אין אויפעסט, ווייב אסתר (פריימאן))",
+          "en": "Aizik Leib Steinberger הי\"ד (born 1905 in Nyírbátor, merchant in Újpest, married Ester (Freiman))"
+        },
+        {
+          "yi": "ליפא שטיינבערגער הי\"ד (געבוירן 1908, בעל הבית פון א דרוקעריי, ווייב מלכה (פרייז))",
+          "en": "Lipa Steinberger הי\"ד (born 1908, print shop owner, married Malka (Preis))"
+        },
+        {
+          "yi": "פריידא שטיינבערגער הי\"ד (געבוירן 1922, נייטארין)",
+          "en": "Frieda Steinberger הי\"ד (born 1922, seamstress)"
+        },
+        {
+          "yi": "בן ציון (בענציון) שטיינבערגער הי\"ד (געבוירן 1925, איינבינדער)",
+          "en": "Bencijon (Ben Zion) Steinberger הי\"ד (born 1925, bookbinder)"
+        }
+      ],
       "branch": "eimer",
       "gen": 3,
       "name": {
@@ -2305,21 +2347,45 @@
                   "key": "h7b",
                   "tzadik": true,
                   "name": {
-                    "yi": "★ ר' אשר אנטשיל און ר' נתן נטע קרא (נטע שעשועים)",
-                    "en": "★ R' Asher Anschel & R' Nosson Nota Kara (Neta Sha'ashuim)"
+                    "yi": "★ ר' אשר אנשיל ז\"ל",
+                    "en": "★ R' Asher Anschel z\"l"
                   },
                   "detail": {
                     "role": {
-                      "yi": "טאטע און זיידע פונעם בוטשאטשער רב זי\"ע",
-                      "en": "Father & grandfather of the Buczacz Rav zt\"l"
+                      "yi": "טאטע פונעם בוטשאטשער רב זי\"ע",
+                      "en": "Father of the Buczacz Rav zt\"l"
                     },
                     "town": {
-                      "yi": "בוטשאטש, גאליציע",
-                      "en": "Buczacz, Galicia"
+                      "yi": "בוטשאטש",
+                      "en": "Buczacz"
                     },
                     "story": {
-                      "yi": "דער בוטשאטשער רב איז געווען א זון פון ר' אשר אנטשיל ז\"ל, און אן אייניקל פונעם גאון הקדוש ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
-                      "en": "The Buczacz Rav was the son of R' Asher Anschel z\"l, and a descendant of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
+                      "yi": "ר' אשר אנשיל ז\"ל, טאטע פונעם הייליגן בוטשאטשער רב (הרה\"ק ר' אברהם דוד מבוטשאטש זי\"ע) און זון פון הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
+                      "en": "R' Asher Anschel z\"l, father of the Buczacz Rav (R' Avraham David of Buczacz zt\"l) and son of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h7c",
+                  "tzadik": true,
+                  "name": {
+                    "yi": "★ ר' נתן נטע קרא מבוטשאטש (נטע שעשועים)",
+                    "en": "★ R' Nosson Nota Kara of Buczacz (Neta Sha'ashuim)"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "זיידע פונעם בוטשאטשער רב זי\"ע",
+                      "en": "Grandfather of the Buczacz Rav zt\"l"
+                    },
+                    "town": {
+                      "yi": "בוטשאטש",
+                      "en": "Buczacz"
+                    },
+                    "story": {
+                      "yi": "הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים, טאטע פון ר' אשר אנשיל און זיידע פונעם הייליגן בוטשאטשער רב זי\"ע.",
+                      "en": "R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim, father of R' Asher Anschel and grandfather of the Buczacz Rav zt\"l."
                     }
                   }
                 }
@@ -2821,9 +2887,37 @@
                   },
                   "detail": {
                     "siblingGroups": [
-                        { "title": { "yi": "געשוויסטער פון ר' אברהם צבי שטיינבערגער", "en": "Siblings of R' Avraham Tzvi Steinberger" }, "forParent": "z6b", "siblings": [{"yi": "זאב (וואלף) שטיינבערגער הי\"ד (געבוירן 1881 אין גאניא, סוחר אין דעברעצין, ווייב רבקה (מאנדל))", "en": "Wolf Zeev Steinberger הי\"ד (born 1881 in Ganya, merchant in Debrecen, married Rivka (Mandel))"}, {"yi": "שלמה שטיינבערגער הי\"ד (געבוירן 1883 אין גאניא, מלמד אין נירבאטאר, ווייב רבקה (קאלין))", "en": "Schlomo Steinberger הי\"ד (born 1883 in Ganya, melamed in Nyírbátor, married Rivka (Kalin))"}] },
-                        { "title": { "yi": "געשוויסטער פון רבקה (שווארץ) שטיינבערגער", "en": "Siblings of Rivkah (Schwartz) Steinberger" }, "forParent": "z6b2", "siblings": [{"yi": "שמואל צבי (סאמו) שווארץ הי\"ד (געבוירן 1890 אין נירעדהאז, געוואוינט אין נירבאטאר, ווייב שרה (סערענא))", "en": "Samu Shmuel Tzvi Schwarz הי\"ד (born 1890 in Nyíregyháza, lived in Nyírbátor, married Sara (Serena))"}] }
-                      ],
+                      {
+                        "title": {
+                          "yi": "געשוויסטער פון ר' אברהם צבי שטיינבערגער",
+                          "en": "Siblings of R' Avraham Tzvi Steinberger"
+                        },
+                        "forParent": "z6b",
+                        "siblings": [
+                          {
+                            "yi": "זאב (וואלף) שטיינבערגער הי\"ד (געבוירן 1881 אין גאניא, סוחר אין דעברעצין, ווייב רבקה (מאנדל))",
+                            "en": "Wolf Zeev Steinberger הי\"ד (born 1881 in Ganya, merchant in Debrecen, married Rivka (Mandel))"
+                          },
+                          {
+                            "yi": "שלמה שטיינבערגער הי\"ד (געבוירן 1883 אין גאניא, מלמד אין נירבאטאר, ווייב רבקה (קאלין))",
+                            "en": "Schlomo Steinberger הי\"ד (born 1883 in Ganya, melamed in Nyírbátor, married Rivka (Kalin))"
+                          }
+                        ]
+                      },
+                      {
+                        "title": {
+                          "yi": "געשוויסטער פון רבקה (שווארץ) שטיינבערגער",
+                          "en": "Siblings of Rivkah (Schwartz) Steinberger"
+                        },
+                        "forParent": "z6b2",
+                        "siblings": [
+                          {
+                            "yi": "שמואל צבי (סאמו) שווארץ הי\"ד (געבוירן 1890 אין נירעדהאז, געוואוינט אין נירבאטאר, ווייב שרה (סערענא))",
+                            "en": "Samu Shmuel Tzvi Schwarz הי\"ד (born 1890 in Nyíregyháza, lived in Nyírbátor, married Sara (Serena))"
+                          }
+                        ]
+                      }
+                    ],
                     "role": {
                       "yi": "עלטערן פון אסתר יענטא איימער",
                       "en": "Parents of Esther Yenta Eimer"
