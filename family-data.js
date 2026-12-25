@@ -286,7 +286,7 @@
       "id": "gp-h-3",
       "side": "hollender",
       "name": {
-        "yi": "פייגא פראדעל (אינדיג)",
+        "yi": "פייגא פראדל (אינדיג)",
         "en": "Feiga Fradel (Indig)"
       }
     },
@@ -598,7 +598,7 @@
       "id": "gp-h-3",
       "side": "hollender",
       "name": {
-        "yi": "פייגא פראדעל (אינדיג)",
+        "yi": "פייגא פראדל (אינדיג)",
         "en": "Feiga Fradel (Indig)"
       }
     },
