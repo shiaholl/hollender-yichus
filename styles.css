@@ -1016,3 +1016,7 @@ span.inline-person{border-radius:2px}
 .online-sources ul{margin:0;padding-inline-start:18px}
 .online-sources li{margin:6px 0;font-size:13.5px}
 .online-sources a{display:inline-block;padding:3px 0}
+
+/* Non-clickable family children pills use the same dashed border style */
+span.fam-kid{cursor:default;border-style:dashed;background:transparent}
+.modal.sheet.person-sheet span.fam-kid{background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--border))}

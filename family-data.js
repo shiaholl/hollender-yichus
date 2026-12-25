@@ -1183,8 +1183,8 @@
         "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184)"
       },
       "story": {
-        "yi": "ר' חיים זאפיר (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
-        "en": "R' Chaim Zafir (son of R' Ephraim Tzvi & Henya) lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah (daughter of R' Eliezer Zev & Chana Feiga). A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
+        "yi": "ר' חיים זאפיר האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה. א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
+        "en": "R' Chaim Zafir lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah. A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
       },
       "image": {
         "src": "./photos/chaim-zafir.jpg",
@@ -1225,7 +1225,7 @@
       },
       "story": {
         "yi": "באבא חיה שרה זאפיר (גראס), בת ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק), און די ווייב פון ר' חיים זאפיר ז\"ל. זי האט איבערגעלעבט דעם חורבן, און ר' חיים האט מיט איר מיט גבורה איבערגעבויט זיין משפחה נאכדעם וואס ער האט פארלוירן זיין ערשטע משפחה. זי ליגט אין קרית יואל (#784).",
-        "en": "Baba Chaya Sarah Zafir (Gross), daughter of R' Eliezer Zev (Gross) & Chana Feiga (Pasternak), and the wife of R' Chaim Zafir z\"l. She survived the Holocaust, and R' Chaim courageously rebuilt his family with her after losing his first family. She is buried in Kiryas Yoel (#784)."
+        "en": "Baba Chaya Sarah Zafir (Gross), the wife of R' Chaim Zafir z\"l. She survived the Holocaust, and R' Chaim courageously rebuilt his family with her after losing his first family. She is buried in Kiryas Yoel (#784)."
       },
       "image": {
         "src": "./photos/chaim-zafir.jpg",
@@ -1267,7 +1267,7 @@
       },
       "story": {
         "yi": "ר' יהושע איימער ז\"ל, דער מאן פון אסתר יענטא (שטיינבערגער) ע\"ה. זיינע עלטערן ר' צבי איימער בן ר' נפתלי (י\"ב/י\"ג אייר תש\"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ\"ח אייר תש\"ד) מיט 9 קינדער זענען אומגעקומען ע\"ק השם.",
-        "en": "R' Shia Eimer z\"l, the husband of Esther Yenta (Steinberger) a\"h. His parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust together with 9 of their children."
+        "en": "R' Shia Eimer z\"l, the husband of Esther Yenta (Steinberger) a\"h. He survived the Holocaust while his parents and 9 of his siblings perished הי\"ד."
       }
     },
     {
@@ -1300,8 +1300,8 @@
         "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
       },
       "story": {
-        "yi": "אסתר יענטא איימער (שטיינבערגער) ע\"ה, די ווייב פון ר' יהושע איימער ז\"ל. אירע עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.",
-        "en": "Esther Yenta Eimer (Steinberger) a\"h, the wife of R' Shia Eimer z\"l. Her parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד."
+        "yi": "אסתר יענטא איימער (שטיינבערגער) ע\"ה, די ווייב פון ר' יהושע איימער ז\"ל. אירע עלטערן זענען אומגעקומען הי\"ד אין חורבן אייראפע.",
+        "en": "Esther Yenta Eimer (Steinberger) a\"h, the wife of R' Shia Eimer z\"l. Her parents perished הי\"ד in the Holocaust."
       },
       "image": {
         "src": "./photos/esther-yenta-eimer-portrait.jpg",
