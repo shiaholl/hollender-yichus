@@ -141,8 +141,8 @@
           "en": "Mordechai Hollender"
         },
         "caption": {
-          "yi": "מרדכי האללענדער, יושע'ס ברודער",
-          "en": "Mordechai Hollender, Shia's brother"
+          "yi": "מרדכי האללענדער",
+          "en": "Mordechai Hollender"
         }
       },
       "parent": false
@@ -162,8 +162,8 @@
           "en": "Yisroel Yosef Hollender"
         },
         "caption": {
-          "yi": "ישראל יוסף האללענדער, יושע'ס ברודער",
-          "en": "Yisroel Yosef Hollender, Shia's brother"
+          "yi": "ישראל יוסף האללענדער",
+          "en": "Yisroel Yosef Hollender"
         }
       },
       "parent": false
@@ -187,8 +187,8 @@
           "en": "Esther Yenta Hollender"
         },
         "caption": {
-          "yi": "אסתר יענטא האללענדער, יושע'ס שוועסטער",
-          "en": "Esther Yenta Hollender, Shia's sister"
+          "yi": "אסתר יענטא האללענדער",
+          "en": "Esther Yenta Hollender"
         }
       },
       "parent": false
@@ -212,8 +212,8 @@
           "en": "Chaim Zanvil Hollender"
         },
         "caption": {
-          "yi": "חיים זאנוויל האללענדער, יושע'ס ברודער",
-          "en": "Chaim Zanvil Hollender, Shia's brother"
+          "yi": "חיים זאנוויל האללענדער",
+          "en": "Chaim Zanvil Hollender"
         }
       },
       "parent": false
@@ -237,8 +237,8 @@
           "en": "Moshe Hollender"
         },
         "caption": {
-          "yi": "משה האללענדער, יושע'ס ברודער",
-          "en": "Moshe Hollender, Shia's brother"
+          "yi": "משה האללענדער",
+          "en": "Moshe Hollender"
         }
       },
       "parent": false
@@ -455,8 +455,8 @@
           "en": "Mordechai Hollender"
         },
         "caption": {
-          "yi": "מרדכי האללענדער, יושע'ס ברודער",
-          "en": "Mordechai Hollender, Shia's brother"
+          "yi": "מרדכי האללענדער",
+          "en": "Mordechai Hollender"
         }
       },
       "parent": false
@@ -476,8 +476,8 @@
           "en": "Yisroel Yosef Hollender"
         },
         "caption": {
-          "yi": "ישראל יוסף האללענדער, יושע'ס ברודער",
-          "en": "Yisroel Yosef Hollender, Shia's brother"
+          "yi": "ישראל יוסף האללענדער",
+          "en": "Yisroel Yosef Hollender"
         }
       },
       "parent": false
@@ -501,8 +501,8 @@
           "en": "Esther Yenta Hollender"
         },
         "caption": {
-          "yi": "אסתר יענטא האללענדער, יושע'ס שוועסטער",
-          "en": "Esther Yenta Hollender, Shia's sister"
+          "yi": "אסתר יענטא האללענדער",
+          "en": "Esther Yenta Hollender"
         }
       },
       "parent": false
@@ -526,8 +526,8 @@
           "en": "Chaim Zanvil Hollender"
         },
         "caption": {
-          "yi": "חיים זאנוויל האללענדער, יושע'ס ברודער",
-          "en": "Chaim Zanvil Hollender, Shia's brother"
+          "yi": "חיים זאנוויל האללענדער",
+          "en": "Chaim Zanvil Hollender"
         }
       },
       "parent": false
@@ -551,8 +551,8 @@
           "en": "Moshe Hollender"
         },
         "caption": {
-          "yi": "משה האללענדער, יושע'ס ברודער",
-          "en": "Moshe Hollender, Shia's brother"
+          "yi": "משה האללענדער",
+          "en": "Moshe Hollender"
         }
       },
       "parent": false
@@ -747,8 +747,8 @@
         "en": ""
       },
       "highlight": {
-        "yi": " · יושע'ס טאטע",
-        "en": " · Shia's father"
+        "yi": "",
+        "en": ""
       }
     },
     "zafir": {
@@ -770,8 +770,8 @@
         "en": ""
       },
       "highlight": {
-        "yi": " · יושע'ס מאמע",
-        "en": " · Shia's mother"
+        "yi": "",
+        "en": ""
       }
     }
   },
