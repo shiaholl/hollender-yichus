@@ -877,8 +877,8 @@
         "en": "Williamsburg, NY"
       },
       "namesake": {
-        "yi": "זיידע ר' יעקב זלמן הייסט נאך זיין אייגענעם זיידן ר' יעקב זלמן האללענדער פון ראחאוו!",
-        "en": "Zeide R' Yaakov Zalman is named after his own grandfather R' Yaakov Zalman Hollender of Rahov!"
+        "yi": "זיידע ר' יעקב זלמן הייסט נאך זיין אייגענעם זיידן ר' יעקב זלמן פריעד פון ראחאוו!",
+        "en": "Zeide R' Yaakov Zalman is named after his own grandfather R' Yaakov Zalman Fried of Rahov!"
       },
       "siblings": [
         {
@@ -1109,8 +1109,8 @@
         "en": "His great-grandson Elyakim Tzvi (Hershy) Hollender is named after him"
       },
       "story": {
-        "yi": "די מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו און צוויי פריערדיגע דורות ביז ר' יעקב זלמן האללענדער!",
-        "en": "His Kiryas Yoel matzeiva (#1732) showed us the Hollender hometown of Rahov and two earlier generations back to R' Yaakov Zalman Hollender!"
+        "yi": "די מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו און צוויי פריערדיגע דורות ביז ר' יעקב זלמן פריעד!",
+        "en": "His Kiryas Yoel matzeiva (#1732) showed us the Hollender hometown of Rahov and two earlier generations back to R' Yaakov Zalman Fried!"
       }
     },
     {
@@ -1341,8 +1341,8 @@
         "en": "Rahov, Maramureș"
       },
       "story": {
-        "yi": "ר' ישראל משה בן ר' יעקב זלמן האללענדער הי\"ד און זיין פרוי אלטא מענצא גאלדא בת ר' אברהם משה הי\"ד, וועלכע איז אומגעקומען מיט אירע קינדער כ\"ה אייר תש\"ד. זייער זון ר' געציל האט איבערגעלעבט און געבויט א דור ישרים. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, א זון פון יעקב זלמן פריד. אלטא מענצא גאלדא איז געבוירן געווארן שפינדל, א טאכטער פון אברהם משה שפינדל און חיה דבורה.",
-        "en": "R' Yisrael Moshe ben R' Yaakov Zalman Hollender הי\"ד and Alta Mentza Golda bas R' Avraham Moshe הי\"ד (murdered with her children 25 Iyar 5704). Their son R' Getzil survived and rebuilt. Family records list R' Yisrael Moshe as born Fried, a son of Jacob Zalman Fried. Alta Mentza Golda was born Schpindel, a daughter of Avraham Moshe Schpindel and Chaya Devorah."
+        "yi": "ר' ישראל משה בן ר' יעקב זלמן פריעד הי\"ד און זיין פרוי אלטא מענצא גאלדא בת ר' אברהם משה הי\"ד, וועלכע איז אומגעקומען מיט אירע קינדער כ\"ה אייר תש\"ד. זייער זון ר' געציל האט איבערגעלעבט און געבויט א דור ישרים. לויט די משפחה רעקארדס אויף Geni איז ר' ישראל משה געבוירן געווארן פריעד, א זון פון יעקב זלמן פריעד. אין דער משפחה געדענקט מען אז דער משפחה נאמען איז פון אנפאנג געווען פריעד, און אז ארום די מלחמה האט מען עס געטוישט אויף האללענדער. אלטא מענצא גאלדא איז געבוירן געווארן שפינדל, א טאכטער פון אברהם משה שפינדל און חיה דבורה.",
+        "en": "R' Yisrael Moshe ben R' Yaakov Zalman Fried הי\"ד and Alta Mentza Golda bas R' Avraham Moshe הי\"ד (murdered with her children 25 Iyar 5704). Their son R' Getzil survived and rebuilt. Family records on Geni list R' Yisrael Moshe as born Fried, a son of Jacob Zalman Fried. The family remembers that the name was originally Fried and was changed to Hollender around the time of the war. Alta Mentza Golda was born Schpindel, a daughter of Avraham Moshe Schpindel and Chaya Devorah."
       }
     },
     {
@@ -1431,8 +1431,8 @@
         "en": "Zeide R' Yaakov Zalman Hollender"
       },
       "after": {
-        "yi": "ר' יעקב זלמן האללענדער פון ראחאוו",
-        "en": "R' Yaakov Zalman Hollender of Rahov"
+        "yi": "ר' יעקב זלמן פריעד פון ראחאוו",
+        "en": "R' Yaakov Zalman Fried of Rahov"
       },
       "branch": "hollender",
       "note": {
@@ -2119,8 +2119,8 @@
                   {
                     "key": "h_yz0",
                     "name": {
-                      "yi": "ר' יעקב זלמן האללענדער ז\"ל",
-                      "en": "R' Yaakov Zalman Hollender z\"l"
+                      "yi": "ר' יעקב זלמן פריעד ז\"ל",
+                      "en": "R' Yaakov Zalman Fried z\"l"
                     },
                     "tag": {
                       "yi": "ראחאוו · דור 5",
@@ -2136,8 +2136,8 @@
                         "en": "Rahov (Rakhiv), Maramures"
                       },
                       "story": {
-                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס איז ר' ישראל משה געבוירן געווארן פריד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריד.",
-                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried."
+                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס אויף Geni איז ר' ישראל משה געבוירן געווארן פריעד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריעד. אין דער משפחה געדענקט מען אז דער משפחה נאמען איז פון אנפאנג געווען פריעד, און אז ארום די מלחמה האט מען עס געטוישט אויף האללענדער.",
+                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records on Geni list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried. The family remembers that the name was originally Fried and was changed to Hollender around the time of the war."
                       }
                     }
                   },
