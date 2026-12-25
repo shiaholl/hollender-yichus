@@ -54,10 +54,6 @@
       "yi": "איימער · בני ברק",
       "en": "Eimer · Bnei Brak"
     },
-    "getzil-sarah-hollender": {
-      "yi": "ראחאוו · פריעדמאן",
-      "en": "Rahov · Friedman"
-    },
     "getzil-hollender": {
       "yi": "ראחאוו · קרית יואל",
       "en": "Rahov · Kiryas Yoel"
@@ -69,10 +65,6 @@
     "chaim-zafir": {
       "yi": "בדחן · בני ברק",
       "en": "Badchan · Bnei Brak"
-    },
-    "yehoshua-esther-eimer": {
-      "yi": "בני ברק",
-      "en": "Bnei Brak"
     },
     "yisrael-moshe-hollender": {
       "yi": "ראחאוו · תש\"ה",
@@ -89,6 +81,22 @@
     "buczacz-rav": {
       "yi": "לאקס קייט",
       "en": "Laks chain"
+    },
+    "breindel-leah-weiss": {
+      "yi": "גוטמאן · קרית יואל",
+      "en": "Guttman · Kiryas Yoel"
+    },
+    "chaya-sarah-zafir": {
+      "yi": "גראס · קרית יואל",
+      "en": "Gross · Kiryas Yoel"
+    },
+    "shia-eimer": {
+      "yi": "בני ברק",
+      "en": "Bnei Brak"
+    },
+    "esther-yenta-eimer": {
+      "yi": "שטיינבערגער · בני ברק",
+      "en": "Steinberger · Bnei Brak"
     }
   },
   "SIBLINGS": [
@@ -935,28 +943,61 @@
       "branch": "weiss",
       "gen": 3,
       "name": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה ווייס (גוטמאן) ע\"ה",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l & Breindel (Brandel) Leah Weiss (Guttman) a\"h"
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"
       },
       "role": {
-        "yi": "עלטער-זיידע און באבע (ווייס)",
-        "en": "Great-grandparents (Weiss)"
+        "yi": "עלטער-זיידע (ווייס)",
+        "en": "Great-grandfather (Weiss)"
       },
       "dates": {
-        "yi": "ר' מרדכי צבי: געבוירן ח' ניסן תר\"ע (17 אפריל 1910), נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995), 85 יאר אלט · בריינדל לאה (גוטמאן, סערענא): געבוירן 2 סעפטעמבער 1918 (לויט איר אימיגראציע פערמיט), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
-        "en": "R' Mordechai Tzvi: born Apr 17, 1910 (8 Nisan 5670), niftar 11 Tishrei 5756 (Oct 5, 1995), age 85 · Breindel Leah (Guttman, civil name Serena): born Sept 2, 1918 (per 1966 INS permit), niftar 11 Sivan 5758 (June 5, 1998)"
+        "yi": "געבוירן ח' ניסן תר\"ע (17 אפריל 1910), נפטר י\"א תשרי תשנ\"ו (5 אקטאבער 1995), 85 יאר אלט",
+        "en": "Born Apr 17, 1910 (8 Nisan 5670), niftar 11 Tishrei 5756 (Oct 5, 1995), age 85"
       },
       "yahrzeit": {
-        "yi": "ר' מרדכי צבי: י\"א תשרי · בריינדל לאה: י\"א סיון",
-        "en": "R' Mordechai Tzvi: 11 Tishrei · Breindel Leah: 11 Sivan"
+        "yi": "י\"א תשרי",
+        "en": "11 Tishrei"
       },
       "towns": {
-        "yi": "סאטמאר, וויליאמסבורג (119 ראטלעדזש סט.), קרית יואל (ר' מרדכי צבי: ב 12 - 41 · בריינדל לאה: א 30 - 40)",
-        "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (R' Mordechai Tzvi: ב 12 - 41 · Breindel Leah: א 30 - 40)"
+        "yi": "סאטמאר, וויליאמסבורג (119 ראטלעדזש סט.), קרית יואל (ב 12 - 41)",
+        "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (ב 12 - 41)"
       },
       "story": {
         "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, זון פון ר' יוסף חיים הכהן ווייס און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל און פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף אכט יאר, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
         "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, son of R' Yosef Chaim HaKohen Weiss and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was a talmid of the Keren L'Dovid zt\"l and of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for eight years and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman."
+      }
+    },
+    {
+      "id": "breindel-leah-weiss",
+      "branch": "weiss",
+      "gen": 3,
+      "name": {
+        "yi": "בריינדל לאה ווייס (גוטמאן) ע\"ה",
+        "en": "Breindel Leah Weiss (Guttman) a\"h"
+      },
+      "role": {
+        "yi": "עלטער-באבע (גוטמאן)",
+        "en": "Great-grandmother (Guttman)"
+      },
+      "dates": {
+        "yi": "געבוירן 2 סעפטעמבער 1918 (לויט איר אימיגראציע פערמיט), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
+        "en": "Born Sept 2, 1918 (per 1966 INS permit), niftar 11 Sivan 5758 (June 5, 1998)"
+      },
+      "yahrzeit": {
+        "yi": "י\"א סיון",
+        "en": "11 Sivan"
+      },
+      "towns": {
+        "yi": "וויליאמסבורג (119 ראטלעדזש סט.), קרית יואל (א 30 - 40)",
+        "en": "Williamsburg (119 Rutledge St.), Kiryas Yoel (א 30 - 40)"
+      },
+      "namesake": {
+        "yi": "זייער טאכטער פרומעט הייסט נאך איר מאמע פרומעט גוטמאן",
+        "en": "Her daughter Frimet is named after her mother Frimet Guttman"
+      },
+      "story": {
+        "yi": "בריינדל לאה ווייס (גוטמאן), מיטן ציווילן נאמען סערענא, די ווייב פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל, איז געווען א טאכטער פון ר' יצחק גוטמאן, און איר מאמע האט געהייסן פרומעט. זי איז געבוירן דעם 2טן סעפטעמבער 1918, לויט איר אמעריקאנער אימיגראציע פערמיט פון 1966. זי האט זיך באזעצט מיט איר מאן אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. זי איז נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998), און ליגט אין קרית יואל (א 30 - 40). אויף איר מצבה שטייט בת ר' יצחק גוטמאן, שם אמה פרומעט.",
+        "en": "Breindel Leah Weiss (Guttman), civil name Serena, the wife of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l, was a daughter of R' Yitzchok Guttman, and her mother's name was Frimet. She was born Sept 2, 1918, according to her 1966 U.S. immigration permit. She settled with her husband at 119 Rutledge St. in Williamsburg. She was niftar 11 Sivan 5758 (June 5, 1998) and is buried in Kiryas Yoel (א 30 - 40). Her matzeiva reads: daughter of R' Yitzchok Guttman, mother's name Frimet."
       }
     },
     {
@@ -1036,35 +1077,6 @@
           "en": "Mordechai (Israel)"
         }
       ]
-    },
-    {
-      "id": "getzil-sarah-hollender",
-      "branch": "hollender",
-      "gen": 3,
-      "name": {
-        "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
-        "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
-      },
-      "role": {
-        "yi": "עלטער-זיידע און עלטער-באבע (האללענדער / פריעדמאן)",
-        "en": "Great-grandparents (Hollender / Friedman)"
-      },
-      "dates": {
-        "yi": "ר' געציל: ארום תרפ\"ח (~1928), נפ' כ\"א כסלו תשנ\"ז (1997) · שרה: געבוירן י\"ד שבט תרפ\"ט (25 יאנואר 1929), נפ' כ\"ו ניסן תשע\"ה (15 אפריל 2015)",
-        "en": "R' Getzil: ~1928, d. 21 Kislev 5757 (1997) · Sarah: b. Jan 25, 1929, d. 26 Nissan 5775 (Apr 15, 2015)"
-      },
-      "yahrzeit": {
-        "yi": "ר' געציל: כ\"א כסלו · שרה: כ\"ו ניסן",
-        "en": "R' Getzil: 21 Kislev · Sarah: 26 Nissan"
-      },
-      "towns": {
-        "yi": "ראחאוו (מאראמאראש), קרית יואל (#1732, #1211)",
-        "en": "Rahov (Maramures), Kiryas Yoel (#1732, #1211)"
-      },
-      "story": {
-        "yi": "ר' אליקים צבי (געציל) האללענדער פון ראחאוו און שרה (פריעדמאן). זיין מצבה אין קרית יואל (#1732) האט אנטפלעקט אונזער האללענדער-שטעטל ראחאוו, און דורך באבע שרה (#1211) קומט די האללענדער-משפחה צו ר' אברהם דוד לאקס הי\"ד און דעם בוטשאטשער רב! זייער אייניקל ר' מתתיהו דוב האללענדער הייסט נאך באבע שרה'ס ברודער הי\"ד וואס איז אומגעקומען אינעם קריג. זייער אור-אייניקל שרה האללענדער, טאכטער פון ר' מתתיהו דוב, הייסט נאך באבע שרה.",
-        "en": "R' Elyakim Tzvi (Getzil) Hollender of Rahov and Sarah (Friedman). His Kiryas Yoel matzeiva (#1732) revealed the Hollender hometown of Rahov, and through Bubby Sarah (#1211) the Hollender family traces back to R' Avraham David Laks Hy\"d and the Buczacz Rav! Their grandson R' Matisyahu Dov Hollender is named after Bubby Sarah's brother, who was killed in the Holocaust הי\"ד. Their great-granddaughter Sarah Hollender, daughter of R' Matisyahu Dov, is named after Bubby Sarah."
-      }
     },
     {
       "id": "getzil-hollender",
@@ -1149,28 +1161,28 @@
       "branch": "zafir",
       "gen": 3,
       "name": {
-        "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
-        "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
+        "yi": "ר' חיים זאפיר ז\"ל",
+        "en": "R' Chaim Zafir z\"l"
       },
       "role": {
-        "yi": "עלטער-זיידע און באבע (זאפיר)",
-        "en": "Great-grandparents (Zafir)"
+        "yi": "עלטער-זיידע (זאפיר)",
+        "en": "Great-grandfather (Zafir)"
       },
       "dates": {
-        "yi": "ר' חיים: געבוירן ט\"ו אלול תרע\"ד (6 סעפטעמבער 1914), נפ' כ\"א סיון תשס\"ד (10 יוני 2004, 90) · חיה שרה: געבוירן כ\"ו אב תרפ\"ב (20 אויגוסט 1922), נפ' כ\"ח כסלו תשס\"ב (13 דעצעמבער 2001, 80)",
-        "en": "R' Chaim: b. Sep 6, 1914, d. 21 Sivan 5764 (Jun 10, 2004, age 90) · Chaya Sarah: b. Aug 20, 1922, d. 28 Kislev 5762 (Dec 13, 2001, age 80)"
+        "yi": "געבוירן ט\"ו אלול תרע\"ד (6 סעפטעמבער 1914), נפ' כ\"א סיון תשס\"ד (10 יוני 2004, 90)",
+        "en": "b. Sep 6, 1914 (15 Elul 5674), d. 21 Sivan 5764 (Jun 10, 2004, age 90)"
       },
       "yahrzeit": {
-        "yi": "ר' חיים: כ\"א סיון · חיה שרה: כ\"ח כסלו",
-        "en": "R' Chaim: 21 Sivan · Chaya Sarah: 28 Kislev"
+        "yi": "כ\"א סיון",
+        "en": "21 Sivan"
       },
       "towns": {
-        "yi": "רומעניע (געבורט), בני ברק, ברוקלין, סאטמאר בית החיים, קרית יואל (#184, #784)",
-        "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184, #784)"
+        "yi": "רומעניע (געבורט), בני ברק, ברוקלין, סאטמאר בית החיים, קרית יואל (#184)",
+        "en": "Romania (birth), Bnei Brak, Brooklyn, Satmar Cemetery, Kiryas Yoel (#184)"
       },
       "story": {
-        "yi": "ר' חיים (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
-        "en": "R' Chaim (son of R' Ephraim Tzvi & Henya) lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah (daughter of R' Eliezer Zev & Chana Feiga). A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
+        "yi": "ר' חיים זאפיר (בן ר' אפרים צבי און העניא) האט פארלוירן זיין ערשטע משפחה אין חורבן אייראפע און מיט גבורה איבערגעבויט מיט באבא חיה שרה (בת ר' אליעזר זאב און חנה פייגא). א באליבטער בדחן און זינגער, דערמאנט אין 'שערים' (1958) אין בני ברק!",
+        "en": "R' Chaim Zafir (son of R' Ephraim Tzvi & Henya) lost his first family in the Holocaust and courageously rebuilt with survivor Baba Chaya Sarah (daughter of R' Eliezer Zev & Chana Feiga). A beloved badchan & wedding singer cited in the 1958 She'arim newspaper in Bnei Brak!"
       },
       "image": {
         "src": "./photos/chaim-zafir.jpg",
@@ -1186,36 +1198,106 @@
       }
     },
     {
-      "id": "yehoshua-esther-eimer",
+      "id": "chaya-sarah-zafir",
+      "branch": "zafir",
+      "gen": 3,
+      "name": {
+        "yi": "באבא חיה שרה זאפיר (גראס) ע\"ה",
+        "en": "Baba Chaya Sarah Zafir (Gross) a\"h"
+      },
+      "role": {
+        "yi": "עלטער-באבע (גראס)",
+        "en": "Great-grandmother (Gross)"
+      },
+      "dates": {
+        "yi": "געבוירן כ\"ו אב תרפ\"ב (20 אויגוסט 1922), נפ' כ\"ח כסלו תשס\"ב (13 דעצעמבער 2001, 80)",
+        "en": "b. Aug 20, 1922 (26 Av 5682), d. 28 Kislev 5762 (Dec 13, 2001, age 80)"
+      },
+      "yahrzeit": {
+        "yi": "כ\"ח כסלו",
+        "en": "28 Kislev"
+      },
+      "towns": {
+        "yi": "קרית יואל (#784)",
+        "en": "Kiryas Yoel (#784)"
+      },
+      "story": {
+        "yi": "באבא חיה שרה זאפיר (גראס), בת ר' אליעזר זאב (גראס) און חנה פייגא (פאסטערנאק), און די ווייב פון ר' חיים זאפיר ז\"ל. זי האט איבערגעלעבט דעם חורבן, און ר' חיים האט מיט איר מיט גבורה איבערגעבויט זיין משפחה נאכדעם וואס ער האט פארלוירן זיין ערשטע משפחה. זי ליגט אין קרית יואל (#784).",
+        "en": "Baba Chaya Sarah Zafir (Gross), daughter of R' Eliezer Zev (Gross) & Chana Feiga (Pasternak), and the wife of R' Chaim Zafir z\"l. She survived the Holocaust, and R' Chaim courageously rebuilt his family with her after losing his first family. She is buried in Kiryas Yoel (#784)."
+      },
+      "image": {
+        "src": "./photos/chaim-zafir.jpg",
+        "ratio": "1100/825",
+        "alt": {
+          "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
+          "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
+        },
+        "caption": {
+          "yi": "ר' חיים און באבא חיה שרה זאפיר (רעסטארירט בילד)",
+          "en": "R' Chaim & Baba Chaya Sarah Zafir (restored portrait)"
+        }
+      }
+    },
+    {
+      "id": "shia-eimer",
       "branch": "eimer",
       "gen": 3,
       "name": {
-        "yi": "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה",
-        "en": "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h"
+        "yi": "ר' יהושע איימער ז\"ל",
+        "en": "R' Shia Eimer z\"l"
       },
       "role": {
-        "yi": "עלטער-זיידע און באבע (איימער)",
-        "en": "Great-grandparents (Eimer)"
+        "yi": "עלטער-זיידע (איימער)",
+        "en": "Great-grandfather (Eimer)"
       },
       "dates": {
-        "yi": "ר' יהושע: געבוירן 15 אויגוסט 1912 (אונגארן), נפ' י\"ז טבת תשנ\"ב (24 דעצעמבער 1991) · אסתר יענטא: געבוירן נירבאטאר, אונגארן, נפ' י' ניסן תשמ\"א (14 אפריל 1981) · ביידע באערדיגט אין בני ברק",
-        "en": "R' Shia: b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak · Esther Yenta: born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak"
+        "yi": "געבוירן 15 אויגוסט 1912 (אונגארן), נפ' י\"ז טבת תשנ\"ב (24 דעצעמבער 1991), באערדיגט אין בני ברק",
+        "en": "b. Aug 15, 1912 (Hungary), d. Dec 24, 1991 (17 Tevet 5752), buried Bnei Brak"
       },
       "yahrzeit": {
-        "yi": "ר' יהושע: י\"ז טבת · אסתר יענטא: י' ניסן",
-        "en": "R' Shia: 17 Tevet · Esther Yenta: 10 Nissan"
+        "yi": "י\"ז טבת",
+        "en": "17 Tevet"
       },
       "towns": {
-        "yi": "אונגארן (אסתר יענטא געבוירן אין נירבאטאר), בני ברק",
-        "en": "Hungary (Esther Yenta born in Nyírbátor), Bnei Brak"
+        "yi": "אונגארן, בני ברק",
+        "en": "Hungary, Bnei Brak"
+      },
+      "story": {
+        "yi": "ר' יהושע איימער ז\"ל, דער מאן פון אסתר יענטא (שטיינבערגער) ע\"ה. זיינע עלטערן ר' צבי איימער בן ר' נפתלי (י\"ב/י\"ג אייר תש\"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ\"ח אייר תש\"ד) מיט 9 קינדער זענען אומגעקומען ע\"ק השם.",
+        "en": "R' Shia Eimer z\"l, the husband of Esther Yenta (Steinberger) a\"h. His parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust together with 9 of their children."
+      }
+    },
+    {
+      "id": "esther-yenta-eimer",
+      "branch": "eimer",
+      "gen": 3,
+      "name": {
+        "yi": "אסתר יענטא איימער (שטיינבערגער) ע\"ה",
+        "en": "Esther Yenta Eimer (Steinberger) a\"h"
+      },
+      "role": {
+        "yi": "עלטער-באבע (שטיינבערגער)",
+        "en": "Great-grandmother (Steinberger)"
+      },
+      "dates": {
+        "yi": "געבוירן נירבאטאר, אונגארן, נפ' י' ניסן תשמ\"א (14 אפריל 1981), באערדיגט אין בני ברק",
+        "en": "Born in Nyírbátor, Hungary, d. Apr 14, 1981 (10 Nissan 5741), buried Bnei Brak"
+      },
+      "yahrzeit": {
+        "yi": "י' ניסן",
+        "en": "10 Nissan"
+      },
+      "towns": {
+        "yi": "נירבאטאר, אונגארן (געבורט), בני ברק",
+        "en": "Nyírbátor, Hungary (birth), Bnei Brak"
       },
       "namesake": {
         "yi": "אסתר יענטא האללענדער, טאכטער פון חנה פייגא, הייסט נאך אסתר יענטא איימער ע\"ה",
         "en": "Esther Yenta Hollender, daughter of Chana Faiga, is named after Esther Yenta Eimer a\"h"
       },
       "story": {
-        "yi": "ר' יהושע'ס עלטערן ר' צבי איימער בן ר' נפתלי (י\"ב/י\"ג אייר תש\"ד) און פייגא (גונצלער) בת ר' יצחק אייזיק (כ\"ח אייר תש\"ד) מיט 9 קינדער זענען אומגעקומען ע\"ק השם. אסתר יענטא'ס עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.",
-        "en": "R' Shia's parents R' Tzvi Eimer ben R' Naftali (12/13 Iyar 5704) & Feiga (Gunczler) bas R' Yitzchak Isaac (28 Iyar 5704) perished in the Holocaust together with 9 of their children. Esther Yenta's parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד."
+        "yi": "אסתר יענטא איימער (שטיינבערגער) ע\"ה, די ווייב פון ר' יהושע איימער ז\"ל. אירע עלטערן: ר' אברהם צבי שטיינבערגער בן ר' ישראל משה (ג' סיון) און רבקה (שווארץ) בת ר' זאב דוב הי\"ד.",
+        "en": "Esther Yenta Eimer (Steinberger) a\"h, the wife of R' Shia Eimer z\"l. Her parents: R' Avraham Tzvi Steinberger ben R' Yisrael Moshe (3 Sivan) & Rivkah (Schwartz) bas R' Zev Dov הי\"ד."
       },
       "image": {
         "src": "./photos/esther-yenta-eimer-portrait.jpg",
@@ -1832,7 +1914,7 @@
       "src": "./photos/matzeiva-breindel-leah-weiss.jpg",
       "ratio": "2507/4873",
       "people": [
-        "mordechai-hersh-weiss"
+        "breindel-leah-weiss"
       ],
       "title": {
         "yi": "מצבה: בריינדל לאה ווייס (גוטמאן) ע\"ה",
@@ -1997,23 +2079,23 @@
           }
         },
         {
-          "node": {
-            "key": "h3",
-            "person": "getzil-sarah-hollender",
-            "name": {
-              "yi": "ר' אליקים צבי (געציל) ז\"ל און שרה (פריעדמאן) האללענדער ע\"ה",
-              "en": "R' Elyakim Tzvi (Getzil) z\"l & Sarah (Friedman) Hollender a\"h"
-            },
-            "tag": {
-              "yi": "ראחאוו · פריעדמאן",
-              "en": "Rahov · Friedman"
-            }
-          }
-        },
-        {
           "beside": true,
           "tracks": [
             [
+              {
+                "node": {
+                  "key": "h3",
+                  "person": "getzil-hollender",
+                  "name": {
+                    "yi": "ר' אליקים צבי (געציל) האללענדער ז\"ל",
+                    "en": "R' Elyakim Tzvi (Getzil) Hollender z\"l"
+                  },
+                  "tag": {
+                    "yi": "ראחאוו · קרית יואל",
+                    "en": "Rahov · Kiryas Yoel"
+                  }
+                }
+              },
               {
                 "node": {
                   "key": "h_ym",
@@ -2080,6 +2162,20 @@
               }
             ],
             [
+              {
+                "node": {
+                  "key": "h3s",
+                  "person": "sarah-hollender",
+                  "name": {
+                    "yi": "שרה האללענדער (פריעדמאן) ע\"ה",
+                    "en": "Sarah Hollender (Friedman) a\"h"
+                  },
+                  "tag": {
+                    "yi": "פריעדמאן · לאקס",
+                    "en": "Friedman · Laks"
+                  }
+                }
+              },
               {
                 "node": {
                   "key": "h4",
@@ -2392,71 +2488,90 @@
           }
         },
         {
-          "node": {
-            "key": "h3b",
-            "person": "mordechai-hersh-weiss",
-            "name": {
-              "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל און בריינדל לאה (גוטמאן) ע\"ה",
-              "en": "R' Mordechai Tzvi (Hersh) Weiss z\"l & Breindel Leah (Guttman) a\"h"
-            }
-          }
-        },
-        {
-          "pair": [
-            {
-              "key": "h4b",
-              "name": {
-                "yi": "ר' יוסף חיים הכהן ווייס ז\"ל",
-                "en": "R' Yosef Chaim HaKohen Weiss z\"l"
+          "beside": true,
+          "tracks": [
+            [
+              {
+                "node": {
+                  "key": "h3b",
+                  "person": "mordechai-hersh-weiss",
+                  "name": {
+                    "yi": "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל",
+                    "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l"
+                  }
+                }
               },
-              "detail": {
-                "role": {
-                  "yi": "2x עלטער-זיידע (ווייס)",
-                  "en": "2x Great-grandfather (Weiss)"
-                },
-                "story": {
-                  "yi": "טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר, און איידעם פון ר' אליעזר בערבשטער ז\"ל. זיידע פון פרומעט האללענדער (ווייס).",
-                  "en": "Father of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar, and son-in-law of R' Eliezer Berbeshter z\"l. Grandfather of Frimet Hollender (Weiss)."
+              {
+                "node": {
+                  "key": "h4b",
+                  "name": {
+                    "yi": "ר' יוסף חיים הכהן ווייס ז\"ל",
+                    "en": "R' Yosef Chaim HaKohen Weiss z\"l"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "2x עלטער-זיידע (ווייס)",
+                      "en": "2x Great-grandfather (Weiss)"
+                    },
+                    "story": {
+                      "yi": "טאטע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר, און איידעם פון ר' אליעזר בערבשטער ז\"ל. זיידע פון פרומעט האללענדער (ווייס).",
+                      "en": "Father of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar, and son-in-law of R' Eliezer Berbeshter z\"l. Grandfather of Frimet Hollender (Weiss)."
+                    }
+                  }
+                }
+              },
+              {
+                "node": {
+                  "key": "h5b-eb",
+                  "name": {
+                    "yi": "ר' אליעזר בערבשטער ז\"ל",
+                    "en": "R' Eliezer Berbeshter z\"l"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
+                      "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
+                    },
+                    "story": {
+                      "yi": "שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
+                      "en": "Father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+                    }
+                  }
                 }
               }
-            },
-            {
-              "key": "h4b-g",
-              "name": {
-                "yi": "ר' יצחק ז\"ל און פרומעט גוטמאן ע\"ה",
-                "en": "R' Yitzchok z\"l & Frimet Guttman a\"h"
+            ],
+            [
+              {
+                "node": {
+                  "key": "h3b-bl",
+                  "person": "breindel-leah-weiss",
+                  "name": {
+                    "yi": "בריינדל לאה ווייס (גוטמאן) ע\"ה",
+                    "en": "Breindel Leah Weiss (Guttman) a\"h"
+                  }
+                }
               },
-              "detail": {
-                "role": {
-                  "yi": "2x עלטער-זיידע און באבע (גוטמאן)",
-                  "en": "2x Great-grandparents (Guttman)"
-                },
-                "story": {
-                  "yi": "זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
-                  "en": "Grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+              {
+                "node": {
+                  "key": "h4b-g",
+                  "name": {
+                    "yi": "ר' יצחק ז\"ל און פרומעט גוטמאן ע\"ה",
+                    "en": "R' Yitzchok z\"l & Frimet Guttman a\"h"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "2x עלטער-זיידע און באבע (גוטמאן)",
+                      "en": "2x Great-grandparents (Guttman)"
+                    },
+                    "story": {
+                      "yi": "זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
+                      "en": "Grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+                    }
+                  }
                 }
               }
-            }
+            ]
           ]
-        },
-        {
-          "node": {
-            "key": "h5b-eb",
-            "name": {
-              "yi": "ר' אליעזר בערבשטער ז\"ל",
-              "en": "R' Eliezer Berbeshter z\"l"
-            },
-            "detail": {
-              "role": {
-                "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
-                "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
-              },
-              "story": {
-                "yi": "שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
-                "en": "Father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
-              }
-            }
-          }
         }
       ]
     },
@@ -2482,51 +2597,70 @@
           }
         },
         {
-          "node": {
-            "key": "z3a",
-            "person": "chaim-zafir",
-            "name": {
-              "yi": "ר' חיים ז\"ל און באבא חיה שרה (גראס) זאפיר ע\"ה",
-              "en": "R' Chaim z\"l & Baba Chaya Sarah (Gross) Zafir a\"h"
-            }
-          }
-        },
-        {
-          "pair": [
-            {
-              "key": "z4a",
-              "name": {
-                "yi": "ר' אפרים צבי ז\"ל און העניא זאפיר ע\"ה",
-                "en": "R' Ephraim Tzvi z\"l & Henya Zafir a\"h"
+          "beside": true,
+          "tracks": [
+            [
+              {
+                "node": {
+                  "key": "z3a",
+                  "person": "chaim-zafir",
+                  "name": {
+                    "yi": "ר' חיים זאפיר ז\"ל",
+                    "en": "R' Chaim Zafir z\"l"
+                  }
+                }
               },
-              "detail": {
-                "role": {
-                  "yi": "עלטערן פון ר' חיים זאפיר",
-                  "en": "Parents of R' Chaim Zafir"
-                },
-                "story": {
-                  "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען. לויט די משפחה רעקארדס האט ר' אפרים צבי פריער געהייסן זאפרין, און איז נפטר געווארן אין 1929. העניא (בערקאוויטש) איז נפטר געווארן אין 1940.",
-                  "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name. Family records show R' Ephraim Tzvi was born Zafrin, and he passed away in 1929. Henya (Berkovitz) passed away in 1940."
+              {
+                "node": {
+                  "key": "z4a",
+                  "name": {
+                    "yi": "ר' אפרים צבי ז\"ל און העניא זאפיר ע\"ה",
+                    "en": "R' Ephraim Tzvi z\"l & Henya Zafir a\"h"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "עלטערן פון ר' חיים זאפיר",
+                      "en": "Parents of R' Chaim Zafir"
+                    },
+                    "story": {
+                      "yi": "ר' אפרים צבי זאפיר און זיין ווייב העניא, די עלטערן פון ר' חיים זאפיר (פון דער מצבה אין קרית יואל #184). ר' דוד דוב זאפיר'ס בכור אפרים צבי טראגט זיין נאמען. לויט די משפחה רעקארדס האט ר' אפרים צבי פריער געהייסן זאפרין, און איז נפטר געווארן אין 1929. העניא (בערקאוויטש) איז נפטר געווארן אין 1940.",
+                      "en": "R' Ephraim Tzvi Zafir and his wife Henya, parents of R' Chaim Zafir (confirmed on Kiryas Yoel matzeiva #184). R' Dovid Dov Zafir's eldest son Ephraim Tzvi carries his name. Family records show R' Ephraim Tzvi was born Zafrin, and he passed away in 1929. Henya (Berkovitz) passed away in 1940."
+                    }
+                  }
                 }
               }
-            },
-            {
-              "key": "z4b",
-              "name": {
-                "yi": "ר' אליעזר זאב (גראס) ז\"ל און חנה פייגא (פאסטערנאק) ע\"ה",
-                "en": "R' Eliezer Zev (Gross) z\"l & Chana Feiga (Pasternak) a\"h"
+            ],
+            [
+              {
+                "node": {
+                  "key": "z3a-cs",
+                  "person": "chaya-sarah-zafir",
+                  "name": {
+                    "yi": "באבא חיה שרה זאפיר (גראס) ע\"ה",
+                    "en": "Baba Chaya Sarah Zafir (Gross) a\"h"
+                  }
+                }
               },
-              "detail": {
-                "role": {
-                  "yi": "עלטערן פון באבא חיה שרה זאפיר",
-                  "en": "Parents of Baba Chaya Sarah Zafir"
-                },
-                "story": {
-                  "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבא חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען. לויט די משפחה רעקארדס איז ר' אליעזר זאב (לאזער) געווען א גראס, און חנה פייגא איז געבוירן געווארן פאסטערנאק.",
-                  "en": "R' Eliezer Zev and Chana Feiga, parents of Baba Chaya Sarah Zafir a\"h (Kiryas Yoel matzeiva #784). Chana Faiga Hollender carries her name. Family records give R' Eliezer Zev (Lazer) the surname Gross, and Chana Feiga's family name as Pasternak."
+              {
+                "node": {
+                  "key": "z4b",
+                  "name": {
+                    "yi": "ר' אליעזר זאב (גראס) ז\"ל און חנה פייגא (פאסטערנאק) ע\"ה",
+                    "en": "R' Eliezer Zev (Gross) z\"l & Chana Feiga (Pasternak) a\"h"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "עלטערן פון באבא חיה שרה זאפיר",
+                      "en": "Parents of Baba Chaya Sarah Zafir"
+                    },
+                    "story": {
+                      "yi": "ר' אליעזר זאב און חנה פייגא, די עלטערן פון באבא חיה שרה זאפיר ע\"ה (פון דער מצבה אין קרית יואל #784). חנה פייגא האללענדער טראגט איר נאמען. לויט די משפחה רעקארדס איז ר' אליעזר זאב (לאזער) געווען א גראס, און חנה פייגא איז געבוירן געווארן פאסטערנאק.",
+                      "en": "R' Eliezer Zev and Chana Feiga, parents of Baba Chaya Sarah Zafir a\"h (Kiryas Yoel matzeiva #784). Chana Faiga Hollender carries her name. Family records give R' Eliezer Zev (Lazer) the surname Gross, and Chana Feiga's family name as Pasternak."
+                    }
+                  }
                 }
               }
-            }
+            ]
           ]
         }
       ]
@@ -2553,155 +2687,178 @@
           }
         },
         {
-          "node": {
-            "key": "z3b",
-            "person": "yehoshua-esther-eimer",
-            "name": {
-              "yi": "ר' יהושע ז\"ל און אסתר יענטא (שטיינבערגער) איימער ע\"ה",
-              "en": "R' Shia z\"l & Esther Yenta (Steinberger) Eimer a\"h"
-            }
-          }
-        },
-        {
-          "pair": [
-            {
-              "key": "z5a",
-              "name": {
-                "yi": "ר' צבי און פייגא איימער הי\"ד",
-                "en": "R' Tzvi & Feiga Eimer הי\"ד"
-              },
-              "tag": {
-                "yi": "אייר תש\"ד · 1944",
-                "en": "May 1944"
-              },
-              "detail": {
-                "role": {
-                  "yi": "עלטערן פון ר' יהושע איימער",
-                  "en": "Parents of R' Shia Eimer"
-                },
-                "dates": {
-                  "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
-                  "en": "Murdered in the Holocaust, May 1944"
-                },
-                "story": {
-                  "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
-                  "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+          "beside": true,
+          "tracks": [
+            [
+              {
+                "node": {
+                  "key": "z3b",
+                  "person": "shia-eimer",
+                  "name": {
+                    "yi": "ר' יהושע איימער ז\"ל",
+                    "en": "R' Shia Eimer z\"l"
+                  }
                 }
-              }
-            },
-            {
-              "key": "z5b",
-              "name": {
-                "yi": "ר' אברהם צבי און רבקה הי\"ד",
-                "en": "R' Avraham Tzvi & Rivkah הי\"ד"
               },
-              "tag": {
-                "yi": "אייר תש\"ד · 1944",
-                "en": "May 1944"
-              },
-              "detail": {
-                "role": {
-                  "yi": "עלטערן פון אסתר יענטא איימער",
-                  "en": "Parents of Esther Yenta Eimer"
-                },
-                "dates": {
-                  "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
-                  "en": "Murdered in the Holocaust, May 1944"
-                },
-                "story": {
-                  "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
-                  "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name."
+              {
+                "node": {
+                  "key": "z5a",
+                  "name": {
+                    "yi": "ר' צבי און פייגא איימער הי\"ד",
+                    "en": "R' Tzvi & Feiga Eimer הי\"ד"
+                  },
+                  "tag": {
+                    "yi": "אייר תש\"ד · 1944",
+                    "en": "May 1944"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "עלטערן פון ר' יהושע איימער",
+                      "en": "Parents of R' Shia Eimer"
+                    },
+                    "dates": {
+                      "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                      "en": "Murdered in the Holocaust, May 1944"
+                    },
+                    "story": {
+                      "yi": "ר' צבי בן ר' נפתלי איימער הי\"ד און זיין ווייב פייגא (גונצלער) בת ר' יצחק אייזיק הי\"ד, עלטערן פון ר' יהושע איימער. ביידע זענען אומגעקומען על קידוש השם אין אייר תש\"ד (1944), פארשריבן אויף די בני ברק איימער מצבות.",
+                      "en": "R' Tzvi ben R' Naftali Eimer הי\"ד and his wife Feiga (Gunczler) bas R' Yitzchak Isaac הי\"ד, parents of R' Shia Eimer. Both perished al kiddush Hashem in May 1944, recorded on the Bnei Brak Eimer matzeivos."
+                    }
+                  }
                 }
+              },
+              {
+                "pair": [
+                  {
+                    "key": "z6a",
+                    "name": {
+                      "yi": "ר' נפתלי איימער ז\"ל",
+                      "en": "R' Naftali Eimer z\"l"
+                    },
+                    "tag": {
+                      "yi": "דור 5 · בני ברק מצבה",
+                      "en": "Gen 5 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון ר' צבי איימער הי\"ד",
+                        "en": "Father of R' Tzvi Eimer הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע חיה רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Chaya Rivkah's son Naftali carries his name."
+                      }
+                    }
+                  },
+                  {
+                    "key": "z6a2",
+                    "name": {
+                      "yi": "ר' יצחק אייזיק ז\"ל",
+                      "en": "R' Yitzchak Isaac z\"l"
+                    },
+                    "tag": {
+                      "yi": "דור 5 · בני ברק מצבה",
+                      "en": "Gen 5 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון פייגא איימער הי\"ד",
+                        "en": "Father of Feiga Eimer הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע חיה רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
+                        "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Chaya Rivkah's son Yitzchak Isaac carries his name."
+                      }
+                    }
+                  }
+                ]
               }
-            }
-          ]
-        },
-        {
-          "pair": [
-            {
-              "key": "z6a",
-              "name": {
-                "yi": "ר' נפתלי איימער ז\"ל",
-                "en": "R' Naftali Eimer z\"l"
-              },
-              "tag": {
-                "yi": "דור 5 · בני ברק מצבה",
-                "en": "Gen 5 · Bnei Brak stone"
-              },
-              "detail": {
-                "role": {
-                  "yi": "טאטע פון ר' צבי איימער הי\"ד",
-                  "en": "Father of R' Tzvi Eimer הי\"ד"
-                },
-                "story": {
-                  "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: ר' צבי בן ר' נפתלי איימער. באבע חיה רבקה זאפיר'ס זון נפתלי טראגט זיין נאמען.",
-                  "en": "Recorded on the Bnei Brak Eimer matzeivos: R' Tzvi ben R' Naftali Eimer. Bubby Chaya Rivkah's son Naftali carries his name."
+            ],
+            [
+              {
+                "node": {
+                  "key": "z3b-ey",
+                  "person": "esther-yenta-eimer",
+                  "name": {
+                    "yi": "אסתר יענטא איימער (שטיינבערגער) ע\"ה",
+                    "en": "Esther Yenta Eimer (Steinberger) a\"h"
+                  }
                 }
-              }
-            },
-            {
-              "key": "z6a2",
-              "name": {
-                "yi": "ר' יצחק אייזיק ז\"ל",
-                "en": "R' Yitzchak Isaac z\"l"
               },
-              "tag": {
-                "yi": "דור 5 · בני ברק מצבה",
-                "en": "Gen 5 · Bnei Brak stone"
-              },
-              "detail": {
-                "role": {
-                  "yi": "טאטע פון פייגא איימער הי\"ד",
-                  "en": "Father of Feiga Eimer הי\"ד"
-                },
-                "story": {
-                  "yi": "פארשריבן אויף די איימער מצבות אין בני ברק: פייגא בת ר' יצחק אייזיק. באבע חיה רבקה זאפיר'ס זון יצחק אייזיק טראגט זיין נאמען.",
-                  "en": "Recorded on the Bnei Brak Eimer matzeivos: Feiga bas R' Yitzchak Isaac. Bubby Chaya Rivkah's son Yitzchak Isaac carries his name."
+              {
+                "node": {
+                  "key": "z5b",
+                  "name": {
+                    "yi": "ר' אברהם צבי און רבקה הי\"ד",
+                    "en": "R' Avraham Tzvi & Rivkah הי\"ד"
+                  },
+                  "tag": {
+                    "yi": "אייר תש\"ד · 1944",
+                    "en": "May 1944"
+                  },
+                  "detail": {
+                    "role": {
+                      "yi": "עלטערן פון אסתר יענטא איימער",
+                      "en": "Parents of Esther Yenta Eimer"
+                    },
+                    "dates": {
+                      "yi": "נהרגו עקדה אייר תש\"ד (מאי 1944)",
+                      "en": "Murdered in the Holocaust, May 1944"
+                    },
+                    "story": {
+                      "yi": "ר' אברהם צבי שטיינבערגער בן ר' ישראל משה הי\"ד און זיין ווייב רבקה (שווארץ) בת ר' זאב דוב הי\"ד, עלטערן פון אסתר יענטא איימער ע\"ה. ביידע אומגעקומען אין אייר תש\"ד (1944). באבע רבקה זאפיר טראגט איר נאמען.",
+                      "en": "R' Avraham Tzvi Steinberger ben R' Yisrael Moshe הי\"ד and his wife Rivkah (Schwartz) bas R' Zev Dov הי\"ד, parents of Esther Yenta Eimer a\"h. Both perished in May 1944. Bubby Chaya Rivkah Zafir carries her name."
+                    }
+                  }
                 }
+              },
+              {
+                "pair": [
+                  {
+                    "key": "z6b",
+                    "name": {
+                      "yi": "ר' ישראל משה ז\"ל",
+                      "en": "R' Yisrael Moshe z\"l"
+                    },
+                    "tag": {
+                      "yi": "דור 5 · בני ברק מצבה",
+                      "en": "Gen 5 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון ר' אברהם צבי הי\"ד",
+                        "en": "Father of R' Avraham Tzvi הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe."
+                      }
+                    }
+                  },
+                  {
+                    "key": "z6b2",
+                    "name": {
+                      "yi": "ר' זאב דוב ז\"ל",
+                      "en": "R' Zev Dov z\"l"
+                    },
+                    "tag": {
+                      "yi": "דור 5 · בני ברק מצבה",
+                      "en": "Gen 5 · Bnei Brak stone"
+                    },
+                    "detail": {
+                      "role": {
+                        "yi": "טאטע פון רבקה הי\"ד",
+                        "en": "Father of Rivkah הי\"ד"
+                      },
+                      "story": {
+                        "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב.",
+                        "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov."
+                      }
+                    }
+                  }
+                ]
               }
-            },
-            {
-              "key": "z6b",
-              "name": {
-                "yi": "ר' ישראל משה ז\"ל",
-                "en": "R' Yisrael Moshe z\"l"
-              },
-              "tag": {
-                "yi": "דור 5 · בני ברק מצבה",
-                "en": "Gen 5 · Bnei Brak stone"
-              },
-              "detail": {
-                "role": {
-                  "yi": "טאטע פון ר' אברהם צבי הי\"ד",
-                  "en": "Father of R' Avraham Tzvi הי\"ד"
-                },
-                "story": {
-                  "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: ר' אברהם צבי בן ר' ישראל משה.",
-                  "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: R' Avraham Tzvi ben R' Yisrael Moshe."
-                }
-              }
-            },
-            {
-              "key": "z6b2",
-              "name": {
-                "yi": "ר' זאב דוב ז\"ל",
-                "en": "R' Zev Dov z\"l"
-              },
-              "tag": {
-                "yi": "דור 5 · בני ברק מצבה",
-                "en": "Gen 5 · Bnei Brak stone"
-              },
-              "detail": {
-                "role": {
-                  "yi": "טאטע פון רבקה הי\"ד",
-                  "en": "Father of Rivkah הי\"ד"
-                },
-                "story": {
-                  "yi": "פארשריבן אויף אסתר יענטא איימער'ס מצבה אין בני ברק: רבקה בת ר' זאב דוב.",
-                  "en": "Recorded on Esther Yenta Eimer's Bnei Brak matzeiva: Rivkah bas R' Zev Dov."
-                }
-              }
-            }
+            ]
           ]
         }
       ]
