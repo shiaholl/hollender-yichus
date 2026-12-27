@@ -2229,6 +2229,7 @@
     "h_yz0>yisrael-moshe-hollender": { en: "R' Yisrael Moshe Hollender הי\"ד", yi: "ר' ישראל משה האללענדער הי\"ד" },
     "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender הי\"ד", yi: "אלטא מענצא גאלדא האללענדער הי\"ד" },
     "avraham-david-laks>h4": { en: "Gittel (Laks)", yi: "גיטל (לאקס)" },
+    "h5b>avraham-david-laks": { en: "Mekubal R' Avraham David Laks הי\"ד", yi: "המקובל ר' אברהם דוד לאקס הי\"ד" },
     "h4b>h5b-eb": { en: "R' Eliezer Berbeshter z\"l (R' Yosef Chaim's father-in-law)", yi: "ר' אליעזר בערבשטער ז\"ל (ר' יוסף חיים'ס שווער)" },
     "h5b-eb>h4b": { en: "R' Yosef Chaim HaKohen Weiss's wife (daughter)", yi: "ר' יוסף חיים הכהן ווייס'ס ווייב (טאכטער)" },
     "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) Weiss z\"l", yi: "ר' מרדכי צבי (הערש) ווייס ז\"ל" },
