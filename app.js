@@ -1090,7 +1090,7 @@
     var f = FAMILIES[id]; if (!f) return "";
     function thumb(o) { return o && o.img ? '<img class="fam-thumb" src="' + esc(o.img) + '" alt="" loading="lazy" decoding="async">' : ""; }
     function zl(o) { return (yi() ? "פארגרעסערן בילד פון " : "Enlarge photo of ") + t(o); }
-    function openTag(o, cls) { if (o.open) return '<button type="button" class="' + cls + ' fam-open" data-open="' + esc(o.open) + '">'; return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.full || o.img) + '" data-cap="' + esc(o.cap ? t(o.cap) : t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
+    function openTag(o, cls) { if (o.open) return '<button type="button" class="' + cls + ' fam-open" data-walk="' + esc(o.open) + '">'; return o.img ? '<button type="button" class="' + cls + ' fam-zoom" data-zoom="' + esc(o.full || o.img) + '" data-cap="' + esc(o.cap ? t(o.cap) : t(o)) + '" aria-label="' + esc(zl(o)) + '">' : '<span class="' + cls + '">'; }
     function closeTag(o) { return (o.open || o.img) ? "</button>" : "</span>"; }
     var h = "";
     if (f.spouse) {
@@ -2060,6 +2060,52 @@
   }
   var SEARCH_INDEX = null;
   function norm(s) { return String(s || "").toLowerCase().replace(/[֑-ׇ]/g, "").replace(/["'’‘”“()★.,]/g, " ").replace(/\s+/g, " ").trim(); }
+  // Spouses of the brothers and sisters (Shia on the Eisdorfer site, Yides on the Hollender site, and the in-laws)
+  // get their own small card, opened from the Spouse pill, showing their husband or wife and their children.
+  (function () {
+    var INLAW_CARDS = [
+      {
+        "sib": "sib-shia",
+        "card": "inl-yides",
+        "female": true,
+        "branch": "shared",
+        "role": {
+          "en": "Wife of Shia Hollender",
+          "yi": "ווייב פון יושע האללענדער"
+        }
+      },
+      {
+        "sib": "sib-elyakim",
+        "card": "inl-henny",
+        "female": true,
+        "branch": "shared",
+        "role": {
+          "en": "Wife of Elyakim Tzvi (Hershy) Hollender",
+          "yi": "ווייב פון אליקים צבי (הערשי) האללענדער"
+        }
+      }
+    ];
+    INLAW_CARDS.forEach(function (c) {
+      var f = FAMILIES[c.sib]; if (!f || !f.spouse) return;
+      var sp = f.spouse;
+      f.spouse = Object.assign({}, sp, { open: c.card });
+      EXTRA_PEOPLE[c.card] = { id: c.card, branch: c.branch, name: { yi: sp.yi, en: sp.en }, role: c.role };
+      if (sp.img && !AVATARS[c.card]) AVATARS[c.card] = { src: sp.img, alt: { yi: sp.yi, en: sp.en }, caption: { yi: sp.yi, en: sp.en } };
+      if (c.female && FEMALE_IDS.indexOf(c.card) < 0) FEMALE_IDS.push(c.card);
+      var sx = sibling(c.sib);
+      var back = { yi: "", en: "" };
+      if (sx) {
+        var info = D.SIDE_INFO[sx.side] || { surname: { yi: "", en: "" } };
+        back = { yi: sx.name.yi + (info.surname && info.surname.yi ? " " + info.surname.yi : ""), en: (EN_EVERYDAY[c.sib] || sx.name.en) + (info.surname && info.surname.en ? " " + info.surname.en : "") };
+      }
+      back.open = c.sib;
+      if (AVATARS[c.sib]) back.img = AVATARS[c.sib].src;
+      var own = { spouse: back };
+      if (f.children && f.children.length) own.children = f.children;
+      FAMILIES[c.card] = own;
+    });
+    Object.keys(AVATARS).forEach(function (k) { var src = AVATARS[k].src; if (!AVATAR_OWNER[src] || EN_EVERYDAY[k]) AVATAR_OWNER[src] = k; });
+  })();
   function searchIndex() {
     if (SEARCH_INDEX) return SEARCH_INDEX;
     var items = [], seen = {};
@@ -2450,7 +2496,7 @@
     if (cpExtra.length > 1 && (!img || cpExtra.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
       cpExtra.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
       h += '<div class="m-couple">' + cpExtra.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + linkPeople(avCap(a, t(a.caption)), d.id, "span") + "</figcaption></figure>"; }).join("") + "</div>";
-    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
+    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || /^inl-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
       
       shownSrc[normSrc(img.src)] = true;
       h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + linkPeople(avCap(img, t(img.caption)), d.id, "span") + "</div></div>";
