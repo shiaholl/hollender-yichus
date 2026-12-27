@@ -2339,8 +2339,7 @@
                   },
                   "tzadik": true,
                   "gold": true
-                },
-                "bridge": true
+                }
               },
               {
                 "node": {
