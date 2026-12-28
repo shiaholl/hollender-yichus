@@ -973,8 +973,8 @@
         "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (ב 12 - 41)"
       },
       "story": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל, אב\"ד סאטמאר, און פון דעם בעל שם אליעזר זי\"ע, און ער איז אויך געווען פון די מבאי ביתו פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. דער הספד אין דער אידישער צייטונג שרייבט אז אין תשכ\"ג איז ער בחסדי ד' ארויסגעקומען אויף דער פרייער וועלט, געקומען קיין ניו יארק, און זיך באזעצט אין וויליאמסבורג. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף יד ושם און אויף דער סאטמארער מארטירער ליסטע ווערט אילאנקא ליבע פריעדמאן (ווייס), 28 יאר אלט, פון בערקו לעבן סאטמאר, די ווייב פון זלמן יחזקאל פריעדמאן, וואס איז אומגעקומען אין אוישוויץ אין מאי 1944 צוזאמען מיט אירע פיר קליינע קינדער אגי, יענעווקע, זשוזשיקא, און יאזשיקא, פארשריבן אלס א טאכטער פון יוסף חיים ווייס. מסתמא איז זי געווען איינע פון די זעקס שוועסטער וואס זענען אומגעקומען הי\"ד אין אוישוויץ.",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l, the av beis din of Satmar, and of the Shem Eliezer zy\"a, and he was also a frequent visitor in the home of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for a year and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. The Yiddish newspaper obituary writes that in 5723 (תשכ\"ג) he came out to the free world, came to New York, and settled in Williamsburg. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman. Yad Vashem and the Satu Mare Martyrs List record Ilonka Libe Friedmann (Weisz), age 28, of Bercu near Satu Mare, married to Zoltan Jehezkel Friedmann, who was murdered at Auschwitz in May 1944 together with her four young children Agi, Jenoke, Zsuzsika, and Jozsika, as a daughter of Jozsef Haym Weisz. She was likely one of the six sisters who perished הי\"ד in Auschwitz."
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל, אב\"ד סאטמאר, און פון דעם בעל שם אליעזר זי\"ע, און ער איז אויך געווען פון די מבאי ביתו פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. דער הספד אין דער אידישער צייטונג שרייבט אז אין תשכ\"ג איז ער בחסדי ד' ארויסגעקומען אויף דער פרייער וועלט, געקומען קיין ניו יארק, און זיך באזעצט אין וויליאמסבורג. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף יד ושם און אויף דער סאטמארער מארטירער ליסטע ווערט אילאנקא ליבע פריעדמאן (ווייס), 28 יאר אלט, פון בערקו לעבן סאטמאר, די ווייב פון זלמן יחזקאל פריעדמאן, וואס איז אומגעקומען אין אוישוויץ אין מאי 1944 צוזאמען מיט אירע פיר קליינע קינדער אגי, יענעווקע, זשוזשיקא, און יאזשיקא, פארשריבן אלס א טאכטער פון יוסף חיים ווייס. מסתמא איז זי געווען איינע פון די זעקס שוועסטער וואס זענען אומגעקומען הי\"ד אין אוישוויץ. אויף Geni שטייט אויך נאך א ווייב, סורי ווייס, און א זון בנימין ווייס, א האלבער ברודער פון פרומעט.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l, the av beis din of Satmar, and of the Shem Eliezer zy\"a, and he was also a frequent visitor in the home of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for a year and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. The Yiddish newspaper obituary writes that in 5723 (תשכ\"ג) he came out to the free world, came to New York, and settled in Williamsburg. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman. Yad Vashem and the Satu Mare Martyrs List record Ilonka Libe Friedmann (Weisz), age 28, of Bercu near Satu Mare, married to Zoltan Jehezkel Friedmann, who was murdered at Auschwitz in May 1944 together with her four young children Agi, Jenoke, Zsuzsika, and Jozsika, as a daughter of Jozsef Haym Weisz. She was likely one of the six sisters who perished הי\"ד in Auschwitz. Geni also lists another wife, Suri Weisz, and a son Benjamin Weisz, a half-brother of Frimet."
       }
     },
     {
@@ -1008,7 +1008,17 @@
       "story": {
         "yi": "בריינדל לאה ווייס (גוטמאן), מיטן ציווילן נאמען סערענא, די ווייב פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל, איז געווען א טאכטער פון ר' יצחק גוטמאן, און איר מאמע האט געהייסן פרומעט. זי איז געבוירן דעם 2טן סעפטעמבער 1918, לויט איר אמעריקאנער אימיגראציע פערמיט פון 1966. זי האט זיך באזעצט מיט איר מאן אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. זי איז נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998), און ליגט אין קרית יואל (א 30 - 40). אויף איר מצבה שטייט בת ר' יצחק גוטמאן, שם אמה פרומעט.",
         "en": "Breindel Leah Weiss (Guttman), civil name Serena, the wife of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l, was a daughter of R' Yitzchok Guttman, and her mother's name was Frimet. She was born Sept 2, 1918, according to her 1966 U.S. immigration permit. She settled with her husband at 119 Rutledge St. in Williamsburg. She was niftar 11 Sivan 5758 (June 5, 1998) and is buried in Kiryas Yoel (א 30 - 40). Her matzeiva reads: daughter of R' Yitzchok Guttman, mother's name Frimet."
-      }
+      },
+      "siblings": [
+        {
+          "yi": "יצחק ליפא פריעדמאן (גוטמאן)",
+          "en": "Isaac Lipa Friedman (Guttman)"
+        },
+        {
+          "yi": "רבקה גוטמאן",
+          "en": "Rivka Gutman"
+        }
+      ]
     },
     {
       "id": "dovid-dov-zafir",
@@ -1164,7 +1174,36 @@
           "yi": "מצבה אין קרית יואל (#1211), מרת שרה בת ר' מרדכי פריעדמאן",
           "en": "Kiryas Yoel matzeiva (#1211), Sarah bas R' Mordechai Friedman"
         }
-      }
+      },
+      "siblings": [
+        {
+          "yi": "פרומעט ראזענפעלד",
+          "en": "Frimet Rosenfeld"
+        }
+      ],
+      "siblingGroups": [
+        {
+          "title": {
+            "yi": "האלבע געשוויסטער פון שרה (קינדער פון ר' מרדכי פריעדמאן און זיין צווייטע ווייב פרומע אבראמאוויטש)",
+            "en": "Half-siblings of Sarah (children of R' Mordechai Friedman and his second wife Fruma Abramowitz)"
+          },
+          "siblings": [
+            {
+              "yi": "משה פריעדמאן",
+              "en": "Moshe Friedman"
+            },
+            {
+              "yi": "צפורה בלום",
+              "en": "Tzipora Blum"
+            },
+            {
+              "yi": "אסתר גראהמאן",
+              "en": "Esther Grohman"
+            }
+          ],
+          "forParent": "__none__"
+        }
+      ]
     },
     {
       "id": "chaim-zafir",
@@ -2161,8 +2200,8 @@
                   {
                     "key": "h_yz0",
                     "name": {
-                      "yi": "ר' יעקב זלמן פריעד ז\"ל",
-                      "en": "R' Yaakov Zalman Fried z\"l"
+                      "yi": "ר' יעקב זלמן און רבקה פריעד ז\"ל",
+                      "en": "R' Yaakov Zalman & Rivka Fried z\"l"
                     },
                     "tag": {
                       "yi": "ראחאוו · דור 5",
@@ -2170,16 +2209,16 @@
                     },
                     "detail": {
                       "role": {
-                        "yi": "טאטע פון ר' ישראל משה האללענדער הי\"ד",
-                        "en": "Father of R' Yisrael Moshe Hollender הי\"ד"
+                        "yi": "טאטע און מאמע פון ר' ישראל משה האללענדער הי\"ד",
+                        "en": "Parents of R' Yisrael Moshe Hollender הי\"ד"
                       },
                       "town": {
                         "yi": "ראחאוו, מאראמאראש",
                         "en": "Rahov (Rakhiv), Maramures"
                       },
                       "story": {
-                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס אויף Geni איז ר' ישראל משה געבוירן געווארן פריעד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריעד. אין דער משפחה געדענקט מען אז דער משפחה נאמען איז פון אנפאנג געווען פריעד, און אז ארום די מלחמה האט מען עס געטוישט אויף האללענדער.",
-                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records on Geni list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried. The family remembers that the name was originally Fried and was changed to Hollender around the time of the war."
+                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אביו ר' ישראל משה בן ר' יעקב זלמן. דער נאמען יעקב זלמן גייט צוריק צוויי דורות פריער אין ראחאוו. לויט די משפחה רעקארדס אויף Geni איז ר' ישראל משה געבוירן געווארן פריעד, און ר' יעקב זלמן איז פארשריבן אלס יעקב זלמן פריעד. אין דער משפחה געדענקט מען אז דער משפחה נאמען איז פון אנפאנג געווען פריעד, און אז ארום די מלחמה האט מען עס געטוישט אויף האללענדער. אויף Geni שטייט אויך זיין ווייב רבקה פריעד, די מאמע פון ר' ישראל משה, און א האלבער ברודער פון ר' ישראל משה מיטן נאמען עקיבא פריעד.",
+                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his father was R' Yisrael Moshe ben R' Yaakov Zalman. The name Yaakov Zalman goes back two generations earlier in Rahov. Family records on Geni list R' Yisrael Moshe as born Fried, with R' Yaakov Zalman recorded as Jacob Zalman Fried. The family remembers that the name was originally Fried and was changed to Hollender around the time of the war. Geni also lists his wife, Rivka Fried (רבקה פריד), the mother of R' Yisrael Moshe, and a half-brother of R' Yisrael Moshe named Akiva Fried."
                       }
                     }
                   },
@@ -2199,8 +2238,8 @@
                         "en": "Father of Alta Mentza Golda Hollender הי\"ד"
                       },
                       "story": {
-                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אמו אלטא מענצא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה.",
-                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Mentza Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah."
+                        "yi": "אויף ר' געציל האללענדער'ס מצבה אין קרית יואל שטייט קלאר: אמו אלטא מענצא גאלדא בת ר' אברהם משה. לויט די משפחה רעקארדס איז ר' אברהם משה געווען א שפינדל, און זיין ווייב האט געהייסן חיה דבורה. אויף Geni שטייט אז ר' אברהם משה שפינדל איז נפטר געווארן אין 1943, א זון פון יחיאל מיכל שפינדל.",
+                        "en": "Confirmed directly on R' Getzil Hollender's Kiryas Yoel matzeiva: his mother was Alta Mentza Golda bas R' Avraham Moshe. Family records list R' Avraham Moshe as a Schpindel, and his wife was Chaya Devorah. Geni lists R' Avraham Moshe Schpindel as passing away in 1943, a son of Yichal Machil Schpindel."
                       }
                     }
                   }
@@ -2239,296 +2278,324 @@
                       "en": "Parents of Sarah Hollender"
                     },
                     "story": {
-                      "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל (לאקס). זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים).",
-                      "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks). His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum)."
+                      "yi": "ר' מרדכי פריעדמאן, דער שוחט, און זיין ווייב גיטל (לאקס). זיין אור-אור-אייניקל מרדכי האללענדער, זון פון ר' מתתיהו דוב, הייסט נאך אים. גיטל איז געווען א טאכטער פון המקובל ר' אברהם דוד לאקס הי\"ד, און אזוי פארבינדט זיך די האללענדער משפחה צו די לאקס און צום בוטשאטשער רב. ר' מרדכי פריעדמאן האט געלעבט ארום 1902 ביז 2002 אין ניו יארק. גיטל (אויך פארשריבן גיטי, לאקס) איז געווען א טאכטער פון ר' אברהם דוד ווארמאן-לאקס הי\"ד און חיה רחל (קירשנבוים). זייערע קינדער זענען געווען שרה האללענדער (פריעדמאן) און פרומעט ראזענפעלד. אויף Geni שטייט אויך א צווייטע ווייב פון ר' מרדכי, פרומע אבראמאוויטש, און זייערע קינדער משה פריעדמאן, צפורה בלום און אסתר גראהמאן, האלבע געשוויסטער פון שרה.",
+                      "en": "R' Mordechai Friedman, the shochet, and his wife Gittel (Laks). His great-great-grandson Mordechai Hollender, son of R' Matisyahu Dov, is named after him. Gittel was a daughter of Mekubal R' Avraham David Laks הי\"ד, which connects the Hollender family to the Laks and the Buczacz Rav. R' Mordechai Friedman lived from about 1902 to 2002 in New York. Gittel (also recorded as Gitty, Laks) was a daughter of R' Avraham Dovid Wahrman-Lax הי\"ד and Chaya Ruchel (Kirshenbaum). Their children were Sarah Hollender (Friedman) and Frimet Rosenfeld. Geni also lists a second wife of R' Mordechai, Fruma Abramowitz, and their children Moshe Friedman, Tzipora Blum, and Esther Grohman, half-siblings of Sarah."
                     }
                   }
                 }
               },
               {
-                "node": {
-                  "key": "h5",
-                  "person": "avraham-david-laks",
-                  "name": {
-                    "yi": "★ המקובל ר' אברהם דוד לאקס הי\"ד",
-                    "en": "★ Mekubal R' Avraham David Laks הי\"ד"
-                  },
-                  "tzadik": true
-                }
-              },
-              {
-                "node": {
-                  "key": "h5b",
-                  "name": {
-                    "yi": "ר' מרדכי צבי לאקס ז\"ל",
-                    "en": "R' Mordechai Tzvi Laks z\"l"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "טאטע פון ר' אברהם דוד לאקס",
-                      "en": "Father of R' Avraham David Laks"
-                    },
-                    "story": {
-                      "yi": "פארשריבן אויפן שלשלת היחוסין בלאט פון ר' יהוסף לאקס.",
-                      "en": "Recorded on R' Yehosef Laks's lineage sheet."
+                "beside": true,
+                "tracks": [
+                  [
+                    {
+                      "node": {
+                        "key": "h5f",
+                        "name": {
+                          "yi": "יעקב זיצערמאן און מלכה פריעדמאן",
+                          "en": "Jacob Ziecerman & Malka Friedman"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון ר' מרדכי פריעדמאן",
+                            "en": "Parents of R' Mordechai Friedman"
+                          },
+                          "story": {
+                            "yi": "לויט Geni זענען די עלטערן פון ר' מרדכי פריעדמאן ז\"ל געווען יעקב זיצערמאן און מלכה פריעדמאן. מלכה איז געווען א טאכטער פון דוד אריה און לאה ראזענטאל.",
+                            "en": "According to Geni, the parents of R' Mordechai Friedman z\"l were Jacob Ziecerman and Malka Friedman. Malka was a daughter of David Arye and Leah Rosental."
+                          }
+                        }
+                      }
                     }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h6",
-                  "person": "yisrael-dov-laks",
-                  "name": {
-                    "yi": "ר' ישראל דוב לאקס ז\"ל",
-                    "en": "R' Yisrael Dov Laks z\"l"
-                  },
-                  "tag": {
-                    "yi": "לאקס קייט",
-                    "en": "Laks chain"
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h6b",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' אברהם דוד וואהרמאן",
-                    "en": "★ R' Avraham David Wahrmann"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "זון פון ר' ישראל ליב און איידעם פון ר' יעקב יצחק מפאלטישאן",
-                      "en": "Son of R' Yisrael Leib & son-in-law of R' Yaakov Yitzchak of Falticeni"
+                  ],
+                  [
+                    {
+                      "node": {
+                        "key": "h5",
+                        "person": "avraham-david-laks",
+                        "name": {
+                          "yi": "★ המקובל ר' אברהם דוד לאקס הי\"ד",
+                          "en": "★ Mekubal R' Avraham David Laks הי\"ד"
+                        },
+                        "tzadik": true
+                      }
                     },
-                    "story": {
-                      "yi": "ר' אברהם דוד, זון פון ר' ישראל ליב (זון פונעם בוטשאטשער רב) און טאטע פון ר' ישראל דוב לאקס. ער איז אויך געווען אן איידעם ביי ר' יעקב יצחק מפאלטישאן (זון פון ר' יוסף יהושע בן הבוטשאטשער רב), וואס פארבינדט די משפחה צו פרעמישלאן און וואלאטשיסק.",
-                      "en": "R' Avraham David, son of R' Yisrael Leib (son of the Buczacz Rav) and father of R' Yisrael Dov Laks. He was also son-in-law of R' Yaakov Yitzchak of Falticeni (son of R' Yosef Yehoshua ben Buczacz Rav), linking the family to the Premishlan and Volochysk dynasties."
+                    {
+                      "node": {
+                        "key": "h5b",
+                        "name": {
+                          "yi": "ר' מרדכי צבי לאקס ז\"ל",
+                          "en": "R' Mordechai Tzvi Laks z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פון ר' אברהם דוד לאקס",
+                            "en": "Father of R' Avraham David Laks"
+                          },
+                          "story": {
+                            "yi": "פארשריבן אויפן שלשלת היחוסין בלאט פון ר' יהוסף לאקס.",
+                            "en": "Recorded on R' Yehosef Laks's lineage sheet."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h6",
+                        "person": "yisrael-dov-laks",
+                        "name": {
+                          "yi": "ר' ישראל דוב לאקס ז\"ל",
+                          "en": "R' Yisrael Dov Laks z\"l"
+                        },
+                        "tag": {
+                          "yi": "לאקס קייט",
+                          "en": "Laks chain"
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h6b",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' אברהם דוד וואהרמאן",
+                          "en": "★ R' Avraham David Wahrmann"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "זון פון ר' ישראל ליב און איידעם פון ר' יעקב יצחק מפאלטישאן",
+                            "en": "Son of R' Yisrael Leib & son-in-law of R' Yaakov Yitzchak of Falticeni"
+                          },
+                          "story": {
+                            "yi": "ר' אברהם דוד, זון פון ר' ישראל ליב (זון פונעם בוטשאטשער רב) און טאטע פון ר' ישראל דוב לאקס. ער איז אויך געווען אן איידעם ביי ר' יעקב יצחק מפאלטישאן (זון פון ר' יוסף יהושע בן הבוטשאטשער רב), וואס פארבינדט די משפחה צו פרעמישלאן און וואלאטשיסק.",
+                            "en": "R' Avraham David, son of R' Yisrael Leib (son of the Buczacz Rav) and father of R' Yisrael Dov Laks. He was also son-in-law of R' Yaakov Yitzchak of Falticeni (son of R' Yosef Yehoshua ben Buczacz Rav), linking the family to the Premishlan and Volochysk dynasties."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h6c",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' ישראל ליב וואהרמאן",
+                          "en": "★ R' Yisrael Leib Wahrmann"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "זון פונעם בוטשאטשער רב זי\"ע",
+                            "en": "Son of the Buczacz Rav zt\"l"
+                          },
+                          "story": {
+                            "yi": "הגה\"צ ר' ישראל ליב זצ\"ל, זון פונעם בוטשאטשער רב זי\"ע. אויפן לאקס יחוס-בלאט איז ער אויך פארבונדן מיטן זבארוזער (יושר דברי אמת), נזירות שמשון, און דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ צום מגיד מזלאטשאוו.",
+                            "en": "R' Yisrael Leib zt\"l, son of the Buczacz Rav zt\"l. On the Laks lineage sheet, his line also connects to R' Shimshon (Neziros Shimshon), R' Meshulam Feivish of Zbarazh (Yosher Divrei Emes), and through R' Yeshayahu Shor and R' Yoske of Lashkovitz to the Zlotchover Maggid."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h7",
+                        "person": "buczacz-rav",
+                        "name": {
+                          "yi": "★ הרה\"ק מבוטשאטש",
+                          "en": "★ The Buczacz Rav"
+                        },
+                        "tzadik": true,
+                        "gold": true
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h7b",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' אשר אנשיל ז\"ל",
+                          "en": "★ R' Asher Anschel z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "טאטע פונעם בוטשאטשער רב זי\"ע",
+                            "en": "Father of the Buczacz Rav zt\"l"
+                          },
+                          "town": {
+                            "yi": "בוטשאטש",
+                            "en": "Buczacz"
+                          },
+                          "story": {
+                            "yi": "ר' אשר אנשיל ז\"ל, טאטע פונעם הייליגן בוטשאטשער רב (הרה\"ק ר' אברהם דוד מבוטשאטש זי\"ע) און זון פון הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
+                            "en": "R' Asher Anschel z\"l, father of the Buczacz Rav (R' Avraham David of Buczacz zt\"l) and son of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h7c",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' נתן נטע קרא מבוטשאטש (נטע שעשועים)",
+                          "en": "★ R' Nosson Nota Kara of Buczacz (Neta Sha'ashuim)"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "זיידע פונעם בוטשאטשער רב זי\"ע",
+                            "en": "Grandfather of the Buczacz Rav zt\"l"
+                          },
+                          "town": {
+                            "yi": "בוטשאטש",
+                            "en": "Buczacz"
+                          },
+                          "story": {
+                            "yi": "הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים, טאטע פון ר' אשר אנשיל און זיידע פונעם הייליגן בוטשאטשער רב זי\"ע.",
+                            "en": "R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim, father of R' Asher Anschel and grandfather of the Buczacz Rav zt\"l."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h8a",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' שמשון (נזירות שמשון), ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
+                          "en": "★ R' Shimshon (Neziros Shimshon), ★ R' Meshulam Feivish of Zbarazh"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "זבארוזער צדיקים אויפן לאקס יחוס-בלאט",
+                            "en": "Zbarazh Tzadikim on the Laks lineage sheet"
+                          },
+                          "dates": {
+                            "yi": "ת\"ק-תקנ\"ה (1742-1794)",
+                            "en": "1742-1794"
+                          },
+                          "town": {
+                            "yi": "זבארוז און אזשיראן, גאליציע",
+                            "en": "Zbarazh & Oziran, Galicia"
+                          },
+                          "story": {
+                            "yi": "הרה\"ק ר' משולם פייבוש העלער מזבארוז זי\"ע, תלמיד פונעם מעזריטשער מגיד און מחבר פון יושר דברי אמת, און זיין זון הרה\"ק ר' שמשון מאזשיראן, בעל קונטרס נזירות שמשון. דער יחוס גייט ווייטער בן אחר בן צום תוספות יום טוב און ר' יהודה החסיד.",
+                            "en": "R' Meshulam Feivish Heller of Zbarazh zt\"l (1742-1794), disciple of the Maggid of Mezeritch and author of Yosher Divrei Emes, and his son R' Shimshon of Oziran, author of Neziros Shimshon. Their paternal line continues directly to the Tosafos Yom Tov and R' Yehuda HeChasid."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h8b",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ בעל תוספות יום טוב, ★ ר' יהודה החסיד",
+                          "en": "★ Tosafos Yom Tov, ★ R' Yehuda HeChasid"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "גדולי הראשונים והאחרונים",
+                            "en": "Great Sages of Ashkenaz & Prague"
+                          },
+                          "dates": {
+                            "yi": "1150-1654",
+                            "en": "1150-1654"
+                          },
+                          "town": {
+                            "yi": "פראג, וויען, קראקא און רעגענסבורג",
+                            "en": "Prague, Vienna, Krakow & Regensburg"
+                          },
+                          "story": {
+                            "yi": "רבינו יום טוב ליפמאן העלער (1579-1654), בעל תוספות יום טוב אויף משניות (געזען דא דער ערשטער דרוק פון פראג שע\"ה / 1615), בן אחר בן ביז רבינו יהודה החסיד (1150-1217), מחבר פון ספר חסידים.",
+                            "en": "R' Yom-Tov Lipmann Heller (1579-1654), author of the Tosafos Yom Tov commentary on Mishnayos (1615 Prague first edition pictured), direct paternal descendant of R' Yehuda HeChasid (1150-1217), author of Sefer Chasidim."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h8c",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' מרדכי מקרעמניץ, ★ המגיד מזלאטשאוו",
+                          "en": "★ R' Mordechai of Kremnitz, ★ The Zlotchover Maggid"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "זלאטשאווער חסידות קייט",
+                            "en": "Zlotchov Chassidic lineage"
+                          },
+                          "dates": {
+                            "yi": "1726-1820",
+                            "en": "1726-1820"
+                          },
+                          "town": {
+                            "yi": "קרעמניץ און זלאטשאוו",
+                            "en": "Kremenets & Zolochiv"
+                          },
+                          "story": {
+                            "yi": "דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ קומט דער לאקס יחוס צו הרה\"ק ר' מרדכי מקרעמניץ זי\"ע, זון פונעם הייליגן מגיד מזלאטשאוו, הרה\"ק ר' יחיאל מיכל מזלאטשאוו זי\"ע (1726-1786).",
+                            "en": "Through R' Yeshayahu Shor and R' Yoske of Lashkovitz, the Laks lineage reaches R' Mordechai of Kremnitz zt\"l, son of the Zlotchover Maggid, R' Yechiel Michel of Zlotchov zt\"l (1726-1786)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h8d",
+                        "tzadik": true,
+                        "name": {
+                          "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן, ★ סמ\"ק",
+                          "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan, ★ Semak"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "פרעמישלאנער רבי'ס ביזן סמ\"ק",
+                            "en": "Premishlan Rebbes back to the Semak"
+                          },
+                          "dates": {
+                            "yi": "1200s-1850",
+                            "en": "1200s-1850"
+                          },
+                          "town": {
+                            "yi": "פרעמישלאן און קורביל",
+                            "en": "Peremyshliany & Corbeil"
+                          },
+                          "story": {
+                            "yi": "דורך ר' יעקב יצחק מפאלטישאן און ר' יוסף יוסקה מלאשקוביץ קומט דער יחוס צו הרה\"ק ר' מאיר מפרעמישלאן (1783-1850), זון פון ר' אהרן לייב מפרעמישלאן, זון פון ר' מאיר הגדול מפרעמישלאן, אן אייניקל פון רבינו יצחק מקורביל (בעל הסמ\"ק, מבעלי התוספות).",
+                            "en": "Through R' Yaakov Yitzchak of Falticeni and R' Yosef Yoske of Lashkovitz, the line reaches R' Meir of Premishlan (1783-1850), son of R' Aharon Leib, son of R' Meir HaGadol of Premishlan, descending from R' Yitzchak of Corbeil (author of the Semak, of the Ba'alei HaTosafos)."
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "key": "h8e",
+                        "tzadik": true,
+                        "gold": true,
+                        "name": {
+                          "yi": "★ נודע ביהודה · ★ ר' צבי הירש מרימנוב · ★ ש\"ך",
+                          "en": "★ Noda BiYehuda · ★ R' Tzvi Hirsh of Rimanov · ★ Shach"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "גדולי ישראל אויפן לאקס יחוס",
+                            "en": "Great Sages on the Laks lineage"
+                          },
+                          "dates": {
+                            "yi": "1621-1846",
+                            "en": "1621-1846"
+                          },
+                          "town": {
+                            "yi": "פראג, רימנוב און האלעשוי",
+                            "en": "Prague, Rymanow & Holesov"
+                          },
+                          "story": {
+                            "yi": "דאס לאקס יחוס-בלאט צייכענט אן דעם יחוס צום נודע ביהודה (ר' יחזקאל לנדא, 1713-1793, אב\"ד פראג), הרה\"ק ר' צבי הירש מרימנוב (1778-1846), און דעם הייליגן ש\"ך (ר' שבתי הכהן, 1621-1662).",
+                            "en": "The Laks lineage sheet records descent from the Noda BiYehuda (R' Yechezkel Landau, 1713-1793, Chief Rabbi of Prague, 18th-century engraving shown), R' Tzvi Hirsh of Rimanov (1778-1846), and the Shach (R' Shabsai HaKohen, 1621-1662)."
+                          }
+                        }
+                      }
                     }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h6c",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' ישראל ליב וואהרמאן",
-                    "en": "★ R' Yisrael Leib Wahrmann"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "זון פונעם בוטשאטשער רב זי\"ע",
-                      "en": "Son of the Buczacz Rav zt\"l"
-                    },
-                    "story": {
-                      "yi": "הגה\"צ ר' ישראל ליב זצ\"ל, זון פונעם בוטשאטשער רב זי\"ע. אויפן לאקס יחוס-בלאט איז ער אויך פארבונדן מיטן זבארוזער (יושר דברי אמת), נזירות שמשון, און דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ צום מגיד מזלאטשאוו.",
-                      "en": "R' Yisrael Leib zt\"l, son of the Buczacz Rav zt\"l. On the Laks lineage sheet, his line also connects to R' Shimshon (Neziros Shimshon), R' Meshulam Feivish of Zbarazh (Yosher Divrei Emes), and through R' Yeshayahu Shor and R' Yoske of Lashkovitz to the Zlotchover Maggid."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h7",
-                  "person": "buczacz-rav",
-                  "name": {
-                    "yi": "★ הרה\"ק מבוטשאטש",
-                    "en": "★ The Buczacz Rav"
-                  },
-                  "tzadik": true,
-                  "gold": true
-                }
-              },
-              {
-                "node": {
-                  "key": "h7b",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' אשר אנשיל ז\"ל",
-                    "en": "★ R' Asher Anschel z\"l"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "טאטע פונעם בוטשאטשער רב זי\"ע",
-                      "en": "Father of the Buczacz Rav zt\"l"
-                    },
-                    "town": {
-                      "yi": "בוטשאטש",
-                      "en": "Buczacz"
-                    },
-                    "story": {
-                      "yi": "ר' אשר אנשיל ז\"ל, טאטע פונעם הייליגן בוטשאטשער רב (הרה\"ק ר' אברהם דוד מבוטשאטש זי\"ע) און זון פון הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים.",
-                      "en": "R' Asher Anschel z\"l, father of the Buczacz Rav (R' Avraham David of Buczacz zt\"l) and son of R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h7c",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' נתן נטע קרא מבוטשאטש (נטע שעשועים)",
-                    "en": "★ R' Nosson Nota Kara of Buczacz (Neta Sha'ashuim)"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "זיידע פונעם בוטשאטשער רב זי\"ע",
-                      "en": "Grandfather of the Buczacz Rav zt\"l"
-                    },
-                    "town": {
-                      "yi": "בוטשאטש",
-                      "en": "Buczacz"
-                    },
-                    "story": {
-                      "yi": "הגה\"ק ר' נתן נטע קרא מבוטשאטש, בעל ספר נטע שעשועים, טאטע פון ר' אשר אנשיל און זיידע פונעם הייליגן בוטשאטשער רב זי\"ע.",
-                      "en": "R' Nosson Nota Kara of Buczacz, author of Neta Sha'ashuim, father of R' Asher Anschel and grandfather of the Buczacz Rav zt\"l."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h8a",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' שמשון (נזירות שמשון), ★ ר' משולם פייבוש מזבארוז (יושר דברי אמת)",
-                    "en": "★ R' Shimshon (Neziros Shimshon), ★ R' Meshulam Feivish of Zbarazh"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "זבארוזער צדיקים אויפן לאקס יחוס-בלאט",
-                      "en": "Zbarazh Tzadikim on the Laks lineage sheet"
-                    },
-                    "dates": {
-                      "yi": "ת\"ק-תקנ\"ה (1742-1794)",
-                      "en": "1742-1794"
-                    },
-                    "town": {
-                      "yi": "זבארוז און אזשיראן, גאליציע",
-                      "en": "Zbarazh & Oziran, Galicia"
-                    },
-                    "story": {
-                      "yi": "הרה\"ק ר' משולם פייבוש העלער מזבארוז זי\"ע, תלמיד פונעם מעזריטשער מגיד און מחבר פון יושר דברי אמת, און זיין זון הרה\"ק ר' שמשון מאזשיראן, בעל קונטרס נזירות שמשון. דער יחוס גייט ווייטער בן אחר בן צום תוספות יום טוב און ר' יהודה החסיד.",
-                      "en": "R' Meshulam Feivish Heller of Zbarazh zt\"l (1742-1794), disciple of the Maggid of Mezeritch and author of Yosher Divrei Emes, and his son R' Shimshon of Oziran, author of Neziros Shimshon. Their paternal line continues directly to the Tosafos Yom Tov and R' Yehuda HeChasid."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h8b",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ בעל תוספות יום טוב, ★ ר' יהודה החסיד",
-                    "en": "★ Tosafos Yom Tov, ★ R' Yehuda HeChasid"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "גדולי הראשונים והאחרונים",
-                      "en": "Great Sages of Ashkenaz & Prague"
-                    },
-                    "dates": {
-                      "yi": "1150-1654",
-                      "en": "1150-1654"
-                    },
-                    "town": {
-                      "yi": "פראג, וויען, קראקא און רעגענסבורג",
-                      "en": "Prague, Vienna, Krakow & Regensburg"
-                    },
-                    "story": {
-                      "yi": "רבינו יום טוב ליפמאן העלער (1579-1654), בעל תוספות יום טוב אויף משניות (געזען דא דער ערשטער דרוק פון פראג שע\"ה / 1615), בן אחר בן ביז רבינו יהודה החסיד (1150-1217), מחבר פון ספר חסידים.",
-                      "en": "R' Yom-Tov Lipmann Heller (1579-1654), author of the Tosafos Yom Tov commentary on Mishnayos (1615 Prague first edition pictured), direct paternal descendant of R' Yehuda HeChasid (1150-1217), author of Sefer Chasidim."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h8c",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' מרדכי מקרעמניץ, ★ המגיד מזלאטשאוו",
-                    "en": "★ R' Mordechai of Kremnitz, ★ The Zlotchover Maggid"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "זלאטשאווער חסידות קייט",
-                      "en": "Zlotchov Chassidic lineage"
-                    },
-                    "dates": {
-                      "yi": "1726-1820",
-                      "en": "1726-1820"
-                    },
-                    "town": {
-                      "yi": "קרעמניץ און זלאטשאוו",
-                      "en": "Kremenets & Zolochiv"
-                    },
-                    "story": {
-                      "yi": "דורך ר' ישעיהו שור און ר' יוסקה מלאשקוביץ קומט דער לאקס יחוס צו הרה\"ק ר' מרדכי מקרעמניץ זי\"ע, זון פונעם הייליגן מגיד מזלאטשאוו, הרה\"ק ר' יחיאל מיכל מזלאטשאוו זי\"ע (1726-1786).",
-                      "en": "Through R' Yeshayahu Shor and R' Yoske of Lashkovitz, the Laks lineage reaches R' Mordechai of Kremnitz zt\"l, son of the Zlotchover Maggid, R' Yechiel Michel of Zlotchov zt\"l (1726-1786)."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h8d",
-                  "tzadik": true,
-                  "name": {
-                    "yi": "★ ר' מאיר, ר' אהרן לייב און ר' מאיר הגדול מפרעמישלאן, ★ סמ\"ק",
-                    "en": "★ R' Meir, R' Aharon Leib & R' Meir HaGadol of Premishlan, ★ Semak"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "פרעמישלאנער רבי'ס ביזן סמ\"ק",
-                      "en": "Premishlan Rebbes back to the Semak"
-                    },
-                    "dates": {
-                      "yi": "1200s-1850",
-                      "en": "1200s-1850"
-                    },
-                    "town": {
-                      "yi": "פרעמישלאן און קורביל",
-                      "en": "Peremyshliany & Corbeil"
-                    },
-                    "story": {
-                      "yi": "דורך ר' יעקב יצחק מפאלטישאן און ר' יוסף יוסקה מלאשקוביץ קומט דער יחוס צו הרה\"ק ר' מאיר מפרעמישלאן (1783-1850), זון פון ר' אהרן לייב מפרעמישלאן, זון פון ר' מאיר הגדול מפרעמישלאן, אן אייניקל פון רבינו יצחק מקורביל (בעל הסמ\"ק, מבעלי התוספות).",
-                      "en": "Through R' Yaakov Yitzchak of Falticeni and R' Yosef Yoske of Lashkovitz, the line reaches R' Meir of Premishlan (1783-1850), son of R' Aharon Leib, son of R' Meir HaGadol of Premishlan, descending from R' Yitzchak of Corbeil (author of the Semak, of the Ba'alei HaTosafos)."
-                    }
-                  }
-                }
-              },
-              {
-                "node": {
-                  "key": "h8e",
-                  "tzadik": true,
-                  "gold": true,
-                  "name": {
-                    "yi": "★ נודע ביהודה · ★ ר' צבי הירש מרימנוב · ★ ש\"ך",
-                    "en": "★ Noda BiYehuda · ★ R' Tzvi Hirsh of Rimanov · ★ Shach"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "גדולי ישראל אויפן לאקס יחוס",
-                      "en": "Great Sages on the Laks lineage"
-                    },
-                    "dates": {
-                      "yi": "1621-1846",
-                      "en": "1621-1846"
-                    },
-                    "town": {
-                      "yi": "פראג, רימנוב און האלעשוי",
-                      "en": "Prague, Rymanow & Holesov"
-                    },
-                    "story": {
-                      "yi": "דאס לאקס יחוס-בלאט צייכענט אן דעם יחוס צום נודע ביהודה (ר' יחזקאל לנדא, 1713-1793, אב\"ד פראג), הרה\"ק ר' צבי הירש מרימנוב (1778-1846), און דעם הייליגן ש\"ך (ר' שבתי הכהן, 1621-1662).",
-                      "en": "The Laks lineage sheet records descent from the Noda BiYehuda (R' Yechezkel Landau, 1713-1793, Chief Rabbi of Prague, 18th-century engraving shown), R' Tzvi Hirsh of Rimanov (1778-1846), and the Shach (R' Shabsai HaKohen, 1621-1662)."
-                    }
-                  }
-                }
+                  ]
+                ]
               }
             ]
           ]
@@ -2583,30 +2650,85 @@
                       "en": "2x Great-grandparents (Weiss)"
                     },
                     "story": {
-                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס). אין דעם הספד אין דער אידישער צייטונג אויף זייער זון ר' מרדכי הערש ווערט זיין טאטע ר' יוסף חיים ז\"ל אנגערופן \"דער ארויסגעבער פון דעם קובץ 'מגד ירחים' אין סאטמאר\".",
-                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss). The Yiddish newspaper obituary for their son R' Mordechai Hersh calls his father R' Yosef Chaim z\"l \"the publisher of the journal 'מגד ירחים' in Satmar\"."
-                    }
+                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס). אין דעם הספד אין דער אידישער צייטונג אויף זייער זון ר' מרדכי הערש ווערט זיין טאטע ר' יוסף חיים ז\"ל אנגערופן \"דער ארויסגעבער פון דעם קובץ 'מגד ירחים' אין סאטמאר\". אויף Geni שטייט אז ר' יוסף חיים איז געבוירן געווארן דעם 16טן יולי 1874 (ב' אב תרל\"ד) אין ראהאד, און זיינע געשוויסטער זענען צבי הערש, מנחם מענדל, יצחק יודא און פערל. אויף Geni שטייט אויך דעם 20סטן מערץ 1904 (ד' ניסן תרס\"ד) אלס דער טאג פון זייער חתונה.",
+                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss). The Yiddish newspaper obituary for their son R' Mordechai Hersh calls his father R' Yosef Chaim z\"l \"the publisher of the journal 'מגד ירחים' in Satmar\". Geni lists R' Yosef Chaim as born July 16, 1874 (2 Av 5634) in Rohod, and lists his siblings as Zvi Hersch, Menachem Mendel, Yitzchuk Yida, and Perl. Geni also gives March 20, 1904 (4 Nisan 5664) as the date of their wedding."
+                    },
+                    "siblingGroups": [
+                      {
+                        "title": {
+                          "yi": "געשוויסטער פון ר' יוסף חיים הכהן ווייס",
+                          "en": "Siblings of R' Yosef Chaim HaKohen Weiss"
+                        },
+                        "siblings": [
+                          {
+                            "yi": "צבי הערש",
+                            "en": "Zvi Hersch"
+                          },
+                          {
+                            "yi": "מנחם מענדל",
+                            "en": "Menachem Mendel"
+                          },
+                          {
+                            "yi": "יצחק יודא",
+                            "en": "Yitzchuk Yida"
+                          },
+                          {
+                            "yi": "פערל",
+                            "en": "Perl"
+                          }
+                        ],
+                        "forParent": "h5b-mw"
+                      }
+                    ]
                   }
                 }
               },
               {
-                "node": {
-                  "key": "h5b-eb",
-                  "name": {
-                    "yi": "ר' אליעזר בערבשטער ז\"ל",
-                    "en": "R' Eliezer Berbeshter z\"l"
-                  },
-                  "detail": {
-                    "role": {
-                      "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
-                      "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
-                    },
-                    "story": {
-                      "yi": "טאטע פון פייגא (בערבשטער) ווייס ע\"ה, שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
-                      "en": "Father of Faiga (Berbeshter) Weiss a\"h, father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+                "beside": true,
+                "tracks": [
+                  [
+                    {
+                      "node": {
+                        "key": "h5b-mw",
+                        "name": {
+                          "yi": "ר' מרדכי און שיינדל ווייס ז\"ל",
+                          "en": "R' Mordechai & Shindel Weisz z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון ר' יוסף חיים הכהן ווייס",
+                            "en": "Parents of R' Yosef Chaim HaKohen Weiss"
+                          },
+                          "story": {
+                            "yi": "ר' מרדכי און שיינדל ווייס, די עלטערן פון ר' יוסף חיים הכהן ווייס ז\"ל, לויט Geni. ר' מרדכי איז געווען א זון פון א פריערדיגן יוסף חיים ווייס, און שיינדל איז געווען א טאכטער פון מנחם. שיינדל איז נפטר געווארן דעם 11טן יאנואר 1905 (ה' שבט תרס\"ה).",
+                            "en": "R' Mordechai and Shindel Weisz, the parents of R' Yosef Chaim HaKohen Weiss z\"l, according to Geni. R' Mordechai was a son of an earlier Yosef Chaim Weisz, and Shindel was a daughter of Menachem. Shindel passed away January 11, 1905 (5 Shevat 5665)."
+                          }
+                        }
+                      }
                     }
-                  }
-                }
+                  ],
+                  [
+                    {
+                      "node": {
+                        "key": "h5b-eb",
+                        "name": {
+                          "yi": "ר' אליעזר בערבשטער ז\"ל",
+                          "en": "R' Eliezer Berbeshter z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
+                            "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
+                          },
+                          "story": {
+                            "yi": "טאטע פון פייגא (בערבשטער) ווייס ע\"ה, שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
+                            "en": "Father of Faiga (Berbeshter) Weiss a\"h, father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+                          }
+                        }
+                      }
+                    }
+                  ]
+                ]
               }
             ],
             [
@@ -2633,11 +2755,58 @@
                       "en": "2x Great-grandparents (Guttman)"
                     },
                     "story": {
-                      "yi": "זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן.",
-                      "en": "Grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman."
+                      "yi": "זיידע און באבע פון פרומעט האללענדער (ווייס). פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף Geni שטייט אז ר' יצחק גוטמאן איז געבוירן געווארן דעם 15טן יולי 1889 (ט\"ז תמוז תרמ\"ט) אין נאפקאר, נעבן נאדיקאלא, און אז ר' יצחק און פרומעט זענען ביידע נפטר געווארן אין 1944.",
+                      "en": "Grandparents of Frimet Hollender (Weiss). Frimet is named after her grandmother Frimet Guttman. Geni lists R' Yitzchok Guttman as born July 15, 1889 (16 Tamuz 5649) in Napkor, near Nagykallo, and says both R' Yitzchok and Frimet died in 1944."
                     }
                   }
                 }
+              },
+              {
+                "beside": true,
+                "tracks": [
+                  [
+                    {
+                      "node": {
+                        "key": "h5b-gp",
+                        "name": {
+                          "yi": "ר' אליקים געצל (איגנאץ) און אסתר גוטמאן ז\"ל",
+                          "en": "R' Elyakim Getzel (Ignaz) & Esther Guttman z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון ר' יצחק גוטמאן",
+                            "en": "Parents of R' Yitzchok Guttman"
+                          },
+                          "story": {
+                            "yi": "די עלטערן פון ר' יצחק גוטמאן ז\"ל, לויט Geni, וואו ר' אליקים געצל שטייט אלס איגנאץ. אור-זיידע און באבע פון בריינדל לאה ווייס (גוטמאן) ע\"ה.",
+                            "en": "The parents of R' Yitzchok Guttman z\"l, according to Geni, where R' Elyakim Getzel is recorded as Ignaz. Great-grandparents of Breindel Leah Weiss (Guttman) a\"h."
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  [
+                    {
+                      "node": {
+                        "key": "h5b-kl",
+                        "name": {
+                          "yi": "ר' מרדכי און פראדל קליין ז\"ל",
+                          "en": "R' Mordechai & Fradel Klein z\"l"
+                        },
+                        "detail": {
+                          "role": {
+                            "yi": "עלטערן פון פרומעט גוטמאן (קליין)",
+                            "en": "Parents of Frimet Guttman (Klein)"
+                          },
+                          "story": {
+                            "yi": "די עלטערן פון פרומעט גוטמאן (קליין) ע\"ה, לויט Geni. אור-זיידע און באבע פון בריינדל לאה ווייס (גוטמאן) ע\"ה.",
+                            "en": "The parents of Frimet Guttman (Klein) a\"h, according to Geni. Great-grandparents of Breindel Leah Weiss (Guttman) a\"h."
+                          }
+                        }
+                      }
+                    }
+                  ]
+                ]
               }
             ]
           ]
