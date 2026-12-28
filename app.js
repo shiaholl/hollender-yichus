@@ -2278,6 +2278,11 @@
     return r;
   }
   var REL_CHIP = {
+    // parents' cards: the Child chip names their own child
+    "h5f>h4": { en: "R' Mordechai Friedman z\"l", yi: "ר' מרדכי פריעדמאן ז\"ל" },
+    "h5b-mw>h4b": { en: "R' Yosef Chaim HaKohen Weiss z\"l", yi: "ר' יוסף חיים הכהן ווייס ז\"ל" },
+    "h5b-gp>h4b-g": { en: "R' Yitzchok Guttman z\"l", yi: "ר' יצחק גוטמאן ז\"ל" },
+    "h5b-kl>h4b-g": { en: "Frimet Guttman (Klein) a\"h", yi: "פרומעט גוטמאן (קליין) ע\"ה" },
     "h_yz0>yisrael-moshe-hollender": { en: "R' Yisrael Moshe Hollender הי\"ד", yi: "ר' ישראל משה האללענדער הי\"ד" },
     "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender הי\"ד", yi: "אלטא מענצא גאלדא האללענדער הי\"ד" },
     "avraham-david-laks>h4": { en: "Gittel (Laks)", yi: "גיטל (לאקס)" },
