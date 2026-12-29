@@ -1020,3 +1020,18 @@ span.inline-person{border-radius:2px}
 /* Non-clickable family children pills use the same dashed border style */
 span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 .modal.sheet.person-sheet span.fam-kid{background:transparent;border-style:dashed;border-color:color-mix(in srgb,var(--muted) 45%,var(--border))}
+
+/* ASS95: Weiss side-by-side parent tracks (h5b-hn -> Honig | Schenker, h5b-gp -> Guttmann/Zupnick | Tischler) */
+.tracks.beside.w12, .tpz-board .tracks.two.w12{grid-template-columns:1fr 2fr!important}
+.tracks.beside.w21, .tpz-board .tracks.two.w21{grid-template-columns:2fr 1fr!important}
+.tracks.beside .tracks.beside{gap:4px!important}
+.tracks.beside .tracks.beside .card{padding-inline:3px!important}
+@media screen and (min-width:768px){
+  #tree:has(> .treebody.br-all){overflow-x:auto;overflow-y:hidden;padding-bottom:6px}
+  .treebody.br-all{width:1540px!important;max-width:none!important;margin-inline:auto}
+  .treebody.br-all .sides{grid-template-columns:1.4fr 1fr!important}
+  .treebody.br-all .sides > .side:first-child > .cols2{grid-template-columns:1fr 1.35fr!important}
+}
+.tpz-stage > .treebody.tpz-board.br-all{width:1600px!important}
+.tpz-board.br-all .sides{grid-template-columns:1.4fr 1fr!important}
+.tpz-board.br-all .sides > .side:first-child > .cols2{grid-template-columns:1fr 1.35fr!important}

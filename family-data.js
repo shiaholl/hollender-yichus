@@ -2786,103 +2786,113 @@
                       }
                     },
                     {
-                      "node": {
-                        "key": "h6b-mh",
-                        "name": {
-                          "yi": "ר' משה ז\"ל און עטל (גראסמאן) האניג ע\"ה",
-                          "en": "R' Moshe z\"l & Ettel (Grossman) Honig a\"h"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון ר' אלכסנדר אריה הכהן האניג",
-                            "en": "Parents of R' Alexander Aryeh Honig HaCohen"
+                      "beside": true,
+                      "tracks": [
+                        [
+                          {
+                            "node": {
+                              "key": "h6b-mh",
+                              "name": {
+                                "yi": "ר' משה ז\"ל און עטל (גראסמאן) האניג ע\"ה",
+                                "en": "R' Moshe z\"l & Ettel (Grossman) Honig a\"h"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "עלטערן פון ר' אלכסנדר אריה הכהן האניג",
+                                  "en": "Parents of R' Alexander Aryeh Honig HaCohen"
+                                },
+                                "dates": {
+                                  "yi": "ר' משה: 1807-1904 · עטל: 1821-1898",
+                                  "en": "R' Moshe: 1807-1904 · Ettel: 1821-1898"
+                                },
+                                "town": {
+                                  "yi": "ברוסניצא (סלאוואקיי) און ראהאד (אונגארן)",
+                                  "en": "Brusnica, Slovakia & Rohod, Hungary"
+                                },
+                                "story": {
+                                  "yi": "עלטערן פון ר' אלכסנדר אריה הכהן האניג ז\"ל, לויט Geni. ר' משה האניג איז געבוירן געווארן אין 1807 אין ברוסניצא, סלאוואקיי, און איז נפטר געווארן דעם 13טן דעצעמבער 1904 (ה' טבת תרס\"ה) אין ראהאד, אונגארן. עטל האניג (גראסמאן) איז געבוירן געווארן אין 1821 און איז נפטר געווארן דעם 27סטן סעפטעמבער 1898 (י\"א תשרי תרנ\"ט) אין ראהאד. אירע עלטערן זענען געווען ר' מאיר גראסמאן און צפורה גראסמאן.",
+                                  "en": "Parents of R' Alexander Aryeh Honig HaCohen z\"l, according to Geni. R' Moshe Honig was born in 1807 in Brusnica, Slovakia and passed away on December 13, 1904 (5 Tevet 5665) in Rohod, Hungary. Ettel Honig (Grossman) was born in 1821 and passed away on September 27, 1898 (11 Tishrei 5659) in Rohod. Her parents were R' Mayer Grossman and Tzipora Grossman."
+                                }
+                              }
+                            }
                           },
-                          "dates": {
-                            "yi": "ר' משה: 1807-1904 · עטל: 1821-1898",
-                            "en": "R' Moshe: 1807-1904 · Ettel: 1821-1898"
+                          {
+                            "node": {
+                              "key": "h7b-yth",
+                              "name": {
+                                "yi": "ר' יצחק צבי און מאריא אנא (שוואטקען) האניג",
+                                "en": "R' Yitzchak Tzvi (Herman) & Maria Anna (Schwatken) Honig"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "עלטערן פון ר' משה האניג",
+                                  "en": "Parents of R' Moshe Honig"
+                                },
+                                "dates": {
+                                  "yi": "ר' יצחק צבי: 1780-1850",
+                                  "en": "R' Yitzchak Tzvi: 1780-1850"
+                                },
+                                "town": {
+                                  "yi": "ברוסניצא, סלאוואקיי",
+                                  "en": "Brusnica, Slovakia"
+                                },
+                                "story": {
+                                  "yi": "עלטערן פון ר' משה האניג ז\"ל, לויט Geni. ר' יצחק צבי (הערמאן) האניג איז געבוירן געווארן אין 1780 אין ברוסניצא, סלאוואקיי, און איז נפטר געווארן דארט אין 1850. זיין ווייב איז געווען מאריא אנא האניג (שוואטקען).",
+                                  "en": "Parents of R' Moshe Honig z\"l, according to Geni. R' Yitzchak Tzvi (Herman) Honig was born in 1780 in Brusnica, Slovakia and passed away there in 1850. His wife was Maria Anna Honig (Schwatken)."
+                                }
+                              }
+                            }
                           },
-                          "town": {
-                            "yi": "ברוסניצא (סלאוואקיי) און ראהאד (אונגארן)",
-                            "en": "Brusnica, Slovakia & Rohod, Hungary"
-                          },
-                          "story": {
-                            "yi": "עלטערן פון ר' אלכסנדר אריה הכהן האניג ז\"ל, לויט Geni. ר' משה האניג איז געבוירן געווארן אין 1807 אין ברוסניצא, סלאוואקיי, און איז נפטר געווארן דעם 13טן דעצעמבער 1904 (ה' טבת תרס\"ה) אין ראהאד, אונגארן. עטל האניג (גראסמאן) איז געבוירן געווארן אין 1821 און איז נפטר געווארן דעם 27סטן סעפטעמבער 1898 (י\"א תשרי תרנ\"ט) אין ראהאד. אירע עלטערן זענען געווען ר' מאיר גראסמאן און צפורה גראסמאן.",
-                            "en": "Parents of R' Alexander Aryeh Honig HaCohen z\"l, according to Geni. R' Moshe Honig was born in 1807 in Brusnica, Slovakia and passed away on December 13, 1904 (5 Tevet 5665) in Rohod, Hungary. Ettel Honig (Grossman) was born in 1821 and passed away on September 27, 1898 (11 Tishrei 5659) in Rohod. Her parents were R' Mayer Grossman and Tzipora Grossman."
+                          {
+                            "node": {
+                              "key": "h8b-mgh",
+                              "name": {
+                                "yi": "ר' מרדכי גימפל האניג ז\"ל",
+                                "en": "R' Mordechai Gimpel Honig z\"l"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "טאטע פון ר' יצחק צבי האניג",
+                                  "en": "Father of R' Yitzchak Tzvi Honig"
+                                },
+                                "story": {
+                                  "yi": "דער עלטסטער פארצייכנטער זיידע אויף דער האניג זייט אויף Geni; טאטע פון ר' יצחק צבי (הערמאן) האניג פון ברוסניצא.",
+                                  "en": "Earliest recorded ancestor on the Honig line on Geni; father of R' Yitzchak Tzvi (Herman) Honig of Brusnica."
+                                }
+                              }
+                            }
                           }
-                        }
-                      }
-                    },
-                    {
-                      "node": {
-                        "key": "h7b-yth",
-                        "name": {
-                          "yi": "ר' יצחק צבי און מאריא אנא (שוואטקען) האניג",
-                          "en": "R' Yitzchak Tzvi (Herman) & Maria Anna (Schwatken) Honig"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון ר' משה האניג",
-                            "en": "Parents of R' Moshe Honig"
-                          },
-                          "dates": {
-                            "yi": "ר' יצחק צבי: 1780-1850",
-                            "en": "R' Yitzchak Tzvi: 1780-1850"
-                          },
-                          "town": {
-                            "yi": "ברוסניצא, סלאוואקיי",
-                            "en": "Brusnica, Slovakia"
-                          },
-                          "story": {
-                            "yi": "עלטערן פון ר' משה האניג ז\"ל, לויט Geni. ר' יצחק צבי (הערמאן) האניג איז געבוירן געווארן אין 1780 אין ברוסניצא, סלאוואקיי, און איז נפטר געווארן דארט אין 1850. זיין ווייב איז געווען מאריא אנא האניג (שוואטקען).",
-                            "en": "Parents of R' Moshe Honig z\"l, according to Geni. R' Yitzchak Tzvi (Herman) Honig was born in 1780 in Brusnica, Slovakia and passed away there in 1850. His wife was Maria Anna Honig (Schwatken)."
+                        ],
+                        [
+                          {
+                            "node": {
+                              "key": "h6b-sc",
+                              "name": {
+                                "yi": "ר' יעקב יצחק און פערל (ווייס) שענקער",
+                                "en": "R' Yaakov Yitzchak (Jeno) & Perl (Pepi, Weisz) Schenker"
+                              },
+                              "tag": {
+                                "yi": "עלטערן פון איידא איידל (שענקער)",
+                                "en": "Parents of Ida Idel (Schenker)"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "עלטערן פון איידא איידל האניג (שענקער)",
+                                  "en": "Parents of Ida Idel Honig (Schenker)"
+                                },
+                                "story": {
+                                  "yi": "די עלטערן פון איידא איידל האניג (שענקער) ע\"ה, לויט Geni: ר' יעקב יצחק (יענא) שענקער און פערל (פעפי) שענקער (ווייס).",
+                                  "en": "The parents of Ida Idel Honig (Schenker) a\"h, according to Geni: R' Yaakov Yitzchak (Jeno) Schenker and Perl (Pepi) Schenker (Weisz)."
+                                }
+                              }
+                            }
                           }
-                        }
-                      }
-                    },
-                    {
-                      "node": {
-                        "key": "h8b-mgh",
-                        "name": {
-                          "yi": "ר' מרדכי גימפל האניג ז\"ל",
-                          "en": "R' Mordechai Gimpel Honig z\"l"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "טאטע פון ר' יצחק צבי האניג",
-                            "en": "Father of R' Yitzchak Tzvi Honig"
-                          },
-                          "story": {
-                            "yi": "דער עלטסטער פארצייכנטער זיידע אויף דער האניג זייט אויף Geni; טאטע פון ר' יצחק צבי (הערמאן) האניג פון ברוסניצא.",
-                            "en": "Earliest recorded ancestor on the Honig line on Geni; father of R' Yitzchak Tzvi (Herman) Honig of Brusnica."
-                          }
-                        }
-                      }
-                    },
-                    {
-                      "node": {
-                        "key": "h6b-sc",
-                        "name": {
-                          "yi": "ר' יעקב יצחק און פערל (ווייס) שענקער",
-                          "en": "R' Yaakov Yitzchak (Jeno) & Perl (Pepi, Weisz) Schenker"
-                        },
-                        "tag": {
-                          "yi": "עלטערן פון איידא איידל (שענקער)",
-                          "en": "Parents of Ida Idel (Schenker)"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון איידא איידל האניג (שענקער)",
-                            "en": "Parents of Ida Idel Honig (Schenker)"
-                          },
-                          "story": {
-                            "yi": "די עלטערן פון איידא איידל האניג (שענקער) ע\"ה, לויט Geni: ר' יעקב יצחק (יענא) שענקער און פערל (פעפי) שענקער (ווייס).",
-                            "en": "The parents of Ida Idel Honig (Schenker) a\"h, according to Geni: R' Yaakov Yitzchak (Jeno) Schenker and Perl (Pepi) Schenker (Weisz)."
-                          }
-                        }
-                      }
+                        ]
+                      ]
                     }
                   ]
-                ]
+                ],
+                "colsClass": "w12"
               }
             ],
             [
@@ -2947,90 +2957,99 @@
                       }
                     },
                     {
-                      "node": {
-                        "key": "h6b-yg",
-                        "name": {
-                          "yi": "ר' יצחק און שרה גוטמאן ז\"ל",
-                          "en": "R' Yitzchak (Ignatz) & Sarah Guttmann z\"l"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון ר' אליקים געציל גוטמאן",
-                            "en": "Parents of R' Elyakim Getzel Guttmann"
+                      "beside": true,
+                      "tracks": [
+                        [
+                          {
+                            "node": {
+                              "key": "h6b-yg",
+                              "name": {
+                                "yi": "ר' יצחק און שרה גוטמאן ז\"ל",
+                                "en": "R' Yitzchak (Ignatz) & Sarah Guttmann z\"l"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "עלטערן פון ר' אליקים געציל גוטמאן",
+                                  "en": "Parents of R' Elyakim Getzel Guttmann"
+                                },
+                                "dates": {
+                                  "yi": "ר' יצחק: 1837-1886 · שרה: ארום 1840-1916",
+                                  "en": "R' Yitzchak: 1837-1886 · Sarah: c. 1840-1916"
+                                },
+                                "town": {
+                                  "yi": "אונגוואר, קאלוב און ניראדאני, אונגארן",
+                                  "en": "Uzhhorod, Nagykálló & Nyíradony, Hungary"
+                                },
+                                "story": {
+                                  "yi": "עלטערן פון ר' אליקים געציל גוטמאן ז\"ל, לויט Geni. ר' יצחק (איגנאץ) גוטמאן איז געבוירן געווארן אין 1837 אין אונגוואר און איז נפטר געווארן דעם 20סטן אקטאבער 1886 (כ\"א תשרי תרמ\"ז) אין קאלוב, וואו ער ליגט באערדיגט. ער איז געווען א זון פון ר' יוסף לייב (יהודה) זופניק און אנא (בוים). שרה (ראזאליא / זאלי) גוטמאן איז געבוירן געווארן ארום 1840 און איז נפטר געווארן דעם 4טן מערץ 1916 (כ\"ט אדר א' תרע\"ו) אין ניראדאני, אונגארן; אירע עלטערן זענען געווען שמואל גוטמאן און לעני (פריעדמאן).",
+                                  "en": "Parents of R' Elyakim Getzel Guttmann z\"l, according to Geni. R' Yitzchak (Ignatz) Guttmann was born in 1837 in Uzhhorod and passed away on October 20, 1886 (21 Tishrei 5647) in Nagykálló, where he is buried. He was a son of R' Yosef Leib (Yehuda) Zupnick and Anna (Baum). Sarah (Rosalia / Záli) Guttmann was born around 1840 and passed away on March 4, 1916 (29 Adar I 5676) in Nyíradony, Hungary; her parents were Sámuel Guttmann and Leni (Friedmann)."
+                                }
+                              }
+                            }
                           },
-                          "dates": {
-                            "yi": "ר' יצחק: 1837-1886 · שרה: ארום 1840-1916",
-                            "en": "R' Yitzchak: 1837-1886 · Sarah: c. 1840-1916"
-                          },
-                          "town": {
-                            "yi": "אונגוואר, קאלוב און ניראדאני, אונגארן",
-                            "en": "Uzhhorod, Nagykálló & Nyíradony, Hungary"
-                          },
-                          "story": {
-                            "yi": "עלטערן פון ר' אליקים געציל גוטמאן ז\"ל, לויט Geni. ר' יצחק (איגנאץ) גוטמאן איז געבוירן געווארן אין 1837 אין אונגוואר און איז נפטר געווארן דעם 20סטן אקטאבער 1886 (כ\"א תשרי תרמ\"ז) אין קאלוב, וואו ער ליגט באערדיגט. ער איז געווען א זון פון ר' יוסף לייב (יהודה) זופניק און אנא (בוים). שרה (ראזאליא / זאלי) גוטמאן איז געבוירן געווארן ארום 1840 און איז נפטר געווארן דעם 4טן מערץ 1916 (כ\"ט אדר א' תרע\"ו) אין ניראדאני, אונגארן; אירע עלטערן זענען געווען שמואל גוטמאן און לעני (פריעדמאן).",
-                            "en": "Parents of R' Elyakim Getzel Guttmann z\"l, according to Geni. R' Yitzchak (Ignatz) Guttmann was born in 1837 in Uzhhorod and passed away on October 20, 1886 (21 Tishrei 5647) in Nagykálló, where he is buried. He was a son of R' Yosef Leib (Yehuda) Zupnick and Anna (Baum). Sarah (Rosalia / Záli) Guttmann was born around 1840 and passed away on March 4, 1916 (29 Adar I 5676) in Nyíradony, Hungary; her parents were Sámuel Guttmann and Leni (Friedmann)."
+                          {
+                            "node": {
+                              "key": "h7b-zup",
+                              "tzadik": true,
+                              "name": {
+                                "yi": "★ הרב ר' אליקים געציל זופניק זצ\"ל (אב\"ד סטרופקוב) און בוים מסווידניק",
+                                "en": "★ Rabbi Elyakim Getzel Zupnick zt\"l (Av Beis Din of Stropkov) & Baum of Svidnik"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "יחוס קייט פון סטרופקוב און בוים מסווידניק",
+                                  "en": "Stropkov rabbinic & Baum of Svidnik lineage"
+                                },
+                                "dates": {
+                                  "yi": "ארום 1750-1853",
+                                  "en": "c. 1750-1853"
+                                },
+                                "town": {
+                                  "yi": "סטרופקוב און סווידניק, סלאוואקיי",
+                                  "en": "Stropkov & Svidnik, Slovakia"
+                                },
+                                "story": {
+                                  "yi": "זופניק רבנישע קייט: ר' יצחק גוטמאן (1837-1886) איז געווען א זון פון ר' יוסף לייב (יהודה) זופניק (ארום 1805 - י\"ד ניסן תרי\"ג / 22סטן אפריל 1853, סטרופקוב) און אנא (פעסל?) זופניק (בוים) (געבוירן 1804). ר' יוסף לייב איז געווען א זון פון הרב ר' אליקים געציל זופניק זצ\"ל (ארום 1780, מעסטיסקא - 1844, אב\"ד סטרופקוב) און דבורה זופניק, און אן אייניקל פון ר' יחיאל זופניק (ארום 1750). בוים מסווידניק קייט: אנא (פעסל?) זופניק (בוים) איז געווען א טאכטער פון ר' דוד לייב בוים מסווידניק (געבוירן 1781, סווערזאוו, סלאוואקיי) און שיינדל בוים (גאלד) (געבוירן 1782, לאדאמיראווא), און אן אייניקל פון ר' שמואל בוים מסווידניק. דער זון פון ר' דוד לייב בוים, שעיה העשיל בוים, איז א זיידע פון ר' יענקעלע, דער פשעווארסקער רבי, און זיין אנדערער זון איז געווען הרב אברהם יעקב בוים מסווידניק. (די עלטערן פון שרה גוטמאן זענען געווען שמואל גוטמאן און לעני (פריעדמאן).)",
+                                  "en": "Zupnick rabbinic line: R' Yitzchak Guttmann (1837-1886) was the son of R' Yosef Leib (Yehuda) Zupnick (c. 1805 - April 22, 1853 / 14 Nissan 5613, Stropkov) and Anna (Pessel?) Zupnick (Baum) (b. 1804). R' Yosef Leib was the son of Rabbi Elyakim Getzel Zupnick zt\"l (c. 1780, Mestisko - 1844, Av Beis Din of Stropkov) and Devorah Zupnick, and grandson of R' Yechiel Zupnik (c. 1750). Baum of Svidnik line: Anna (Pessel?) Zupnick (Baum) was the daughter of R' Dovid Leib Baum of Svidnik (b. 1781, Sveržov, Slovakia) and Scheindel Baum (Gold) (b. 1782, Ladomirová), and granddaughter of R' Shmuel Baum of Svidnik. R' Dovid Leib Baum's son Shia Heshil Baum is an ancestor of Reb Yankele, the Pshevorsker Rebbe, and his other son was Rabbi Abraham Yakov Baum of Svidnik. (Sarah Guttmann's parents were Sámuel Guttmann and Leni (Friedmann).)"
+                                }
+                              }
+                            }
                           }
-                        }
-                      }
-                    },
-                    {
-                      "node": {
-                        "key": "h7b-zup",
-                        "tzadik": true,
-                        "name": {
-                          "yi": "★ הרב ר' אליקים געציל זופניק זצ\"ל (אב\"ד סטרופקוב) און בוים מסווידניק",
-                          "en": "★ Rabbi Elyakim Getzel Zupnick zt\"l (Av Beis Din of Stropkov) & Baum of Svidnik"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "יחוס קייט פון סטרופקוב און בוים מסווידניק",
-                            "en": "Stropkov rabbinic & Baum of Svidnik lineage"
-                          },
-                          "dates": {
-                            "yi": "ארום 1750-1853",
-                            "en": "c. 1750-1853"
-                          },
-                          "town": {
-                            "yi": "סטרופקוב און סווידניק, סלאוואקיי",
-                            "en": "Stropkov & Svidnik, Slovakia"
-                          },
-                          "story": {
-                            "yi": "זופניק רבנישע קייט: ר' יחיאל זופניק (ארום 1750) -> הרב ר' אליקים געציל זופניק זצ\"ל (ארום 1780, מעסטיסקא - 1844, אב\"ד סטרופקוב) און דבורה זופניק -> ר' יוסף לייב (יהודה) זופניק (ארום 1805 - י\"ד ניסן תרי\"ג / 22סטן אפריל 1853, סטרופקוב) און אנא (פעסל?) זופניק (בוים) (געבוירן 1804) -> ר' יצחק גוטמאן (1837-1886). בוים מסווידניק קייט: ר' שמואל בוים מסווידניק -> ר' דוד לייב בוים מסווידניק (געבוירן 1781, סווערזאוו, סלאוואקיי) און שיינדל בוים (גאלד) (געבוירן 1782, לאדאמיראווא) -> אנא (פעסל?) זופניק (בוים). דער זון פון ר' דוד לייב בוים, שעיה העשיל בוים, איז א זיידע פון ר' יענקעלע, דער פשעווארסקער רבי, און זיין אנדערער זון איז געווען הרב אברהם יעקב בוים מסווידניק. (די עלטערן פון שרה גוטמאן זענען געווען שמואל גוטמאן און לעני (פריעדמאן).)",
-                            "en": "Zupnick rabbinic line: R' Yechiel Zupnik (c. 1750) -> Rabbi Elyakim Getzel Zupnick zt\"l (c. 1780, Mestisko - 1844, Av Beis Din of Stropkov) & Devorah Zupnick -> R' Yosef Leib (Yehuda) Zupnick (c. 1805 - April 22, 1853 / 14 Nissan 5613, Stropkov) & Anna (Pessel?) Zupnick (Baum) (b. 1804) -> R' Yitzchak Guttmann (1837-1886). Baum of Svidnik line: R' Shmuel Baum of Svidnik -> R' Dovid Leib Baum of Svidnik (b. 1781, Sveržov, Slovakia) & Scheindel Baum (Gold) (b. 1782, Ladomirová) -> Anna (Pessel?) Zupnick (Baum). R' Dovid Leib Baum's son Shia Heshil Baum is an ancestor of Reb Yankele, the Pshevorsker Rebbe, and his other son was Rabbi Abraham Yakov Baum of Svidnik. (Sarah Guttmann's parents were Sámuel Guttmann & Leni (Friedmann).)"
+                        ],
+                        [
+                          {
+                            "node": {
+                              "key": "h6b-st",
+                              "name": {
+                                "yi": "ר' שמואל און פאני (קופפערשטיין) טישלער ז\"ל",
+                                "en": "R' Shmuel & Fani (Kupferstein) Tischler z\"l"
+                              },
+                              "tag": {
+                                "yi": "עלטערן פון אסתר (טישלער)",
+                                "en": "Parents of Esther (Tischler)"
+                              },
+                              "detail": {
+                                "role": {
+                                  "yi": "עלטערן פון אסתר גוטמאן (טישלער)",
+                                  "en": "Parents of Esther Guttmann (Tischler)"
+                                },
+                                "dates": {
+                                  "yi": "ר' שמואל: 1820-1892 · פאני: 1822-1895",
+                                  "en": "R' Shmuel: 1820-1892 · Fani: 1822-1895"
+                                },
+                                "town": {
+                                  "yi": "ווערטעש, ראץ-פערט, נאפקאר און קאלוב, אונגארן",
+                                  "en": "Vértes, Újfehértó, Napkor & Nagykálló, Hungary"
+                                },
+                                "story": {
+                                  "yi": "עלטערן פון אסתר גוטמאן (טישלער) ע\"ה, לויט Geni. ר' שמואל טישלער איז געבוירן געווארן אין 1820 אין ווערטעש, אונגארן, איז נפטר געווארן דעם 8טן יאנואר 1892 (ח' טבת תרנ\"ב) אין נאפקאר, און ליגט באערדיגט אין קאלוב. פאני טישלער (קופפערשטיין) איז געבוירן געווארן אין 1822 אין ראץ-פערט (Újfehértó), אונגארן, און איז נפטר געווארן דעם 19טן מאי 1895 (כ\"ה אייר תרנ\"ה) אין נאפקאר.",
+                                  "en": "Parents of Esther Guttmann (Tischler) a\"h, according to Geni. R' Shmuel Tischler was born in 1820 in Vértes, Hungary, passed away on January 8, 1892 (8 Tevet 5652) in Napkor, and is buried in Nagykálló. Fani Tischler (Kupferstein) was born in 1822 in Újfehértó, Hungary and passed away on May 19, 1895 (25 Iyar 5655) in Napkor."
+                                }
+                              }
+                            }
                           }
-                        }
-                      }
-                    },
-                    {
-                      "node": {
-                        "key": "h6b-st",
-                        "name": {
-                          "yi": "ר' שמואל און פאני (קופפערשטיין) טישלער ז\"ל",
-                          "en": "R' Shmuel & Fani (Kupferstein) Tischler z\"l"
-                        },
-                        "tag": {
-                          "yi": "עלטערן פון אסתר (טישלער)",
-                          "en": "Parents of Esther (Tischler)"
-                        },
-                        "detail": {
-                          "role": {
-                            "yi": "עלטערן פון אסתר גוטמאן (טישלער)",
-                            "en": "Parents of Esther Guttmann (Tischler)"
-                          },
-                          "dates": {
-                            "yi": "ר' שמואל: 1820-1892 · פאני: 1822-1895",
-                            "en": "R' Shmuel: 1820-1892 · Fani: 1822-1895"
-                          },
-                          "town": {
-                            "yi": "ווערטעש, ראץ-פערט, נאפקאר און קאלוב, אונגארן",
-                            "en": "Vértes, Újfehértó, Napkor & Nagykálló, Hungary"
-                          },
-                          "story": {
-                            "yi": "עלטערן פון אסתר גוטמאן (טישלער) ע\"ה, לויט Geni. ר' שמואל טישלער איז געבוירן געווארן אין 1820 אין ווערטעש, אונגארן, איז נפטר געווארן דעם 8טן יאנואר 1892 (ח' טבת תרנ\"ב) אין נאפקאר, און ליגט באערדיגט אין קאלוב. פאני טישלער (קופפערשטיין) איז געבוירן געווארן אין 1822 אין ראץ-פערט (Újfehértó), אונגארן, און איז נפטר געווארן דעם 19טן מאי 1895 (כ\"ה אייר תרנ\"ה) אין נאפקאר.",
-                            "en": "Parents of Esther Guttmann (Tischler) a\"h, according to Geni. R' Shmuel Tischler was born in 1820 in Vértes, Hungary, passed away on January 8, 1892 (8 Tevet 5652) in Napkor, and is buried in Nagykálló. Fani Tischler (Kupferstein) was born in 1822 in Újfehértó, Hungary and passed away on May 19, 1895 (25 Iyar 5655) in Napkor."
-                          }
-                        }
-                      }
+                        ]
+                      ]
                     }
                   ],
                   [
@@ -3054,7 +3073,8 @@
                       }
                     }
                   ]
-                ]
+                ],
+                "colsClass": "w21"
               }
             ]
           ]

@@ -220,7 +220,7 @@
       if (it.pair) h += '<div class="pair">' + it.pair.map(chainCard).join("") + "</div>";
       if (it.tracks) {
         var two = split && (single || it.beside);
-        h += '<div class="tracks' + (two ? " two" : "") + (it.beside ? " beside" : "") + (it.gpSplit ? " gp-tracks" : "") + (it.stackNarrow ? " stack-narrow" : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
+        h += '<div class="tracks' + (two ? " two" : "") + (it.beside ? " beside" : "") + (it.gpSplit ? " gp-tracks" : "") + (it.stackNarrow ? " stack-narrow" : "") + (it.colsClass ? " " + it.colsClass : "") + '" ' + (two ? 'style="display:grid;grid-template-columns:1fr 1fr;align-items:start"' : "") + ">" + it.tracks.map(function (tr) {
           return '<div class="track' + (split && !it.gpSplit ? " split" : "") + '">' + chainItems(tr, single) + "</div>";
         }).join("") + "</div>";
       }
