@@ -25,10 +25,10 @@
     { id: "x27", kind: "matzeivos", src: "./photos/eimer-bnei-brak-matzeivos.jpg", people: ["shia-eimer", "esther-yenta-eimer", "z5a", "z5b", "z6a", "z6a2", "z6b", "z6b2"], title: { yi: "מצבות אין בני ברק: ר' יהושע און אסתר יענטא איימער", en: "Bnei Brak Matzeivos: R' Shia & Esther Yenta Eimer" }, caption: { yi: "זכרון יעקב (פאנעוועזש) בית החיים, בני ברק", en: "Zichron Yaakov (Ponevezh) Cemetery, Bnei Brak" }, branch: { yi: "איימער", en: "Eimer" } },
     { id: "x49", kind: "portraits", src: "./photos/mordechai-hersh-weiss-portrait.jpg", ratio: "912/792", people: ["mordechai-hersh-weiss"], title: { yi: "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l" }, caption: { yi: "עלטער-זיידע (ווייס), אין זיין שטריימל", en: "Great-grandfather (Weiss), wearing his shtreimel" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x53", kind: "portraits", src: "./photos/mordechai-breindel-weiss-family-vintage.jpg", ratio: "1200/845", people: ["mordechai-hersh-weiss", "breindel-leah-weiss"], title: { yi: "ר' מרדכי הערש ז\"ל און בריינדל לאה ווייס ע\"ה מיט זייערע קינדער", en: "R' Mordechai Hersh z\"l & Breindel Leah Weiss a\"h with Their Children" }, caption: { yi: "אלטע פאמיליע בילד מיט דריי פון זייערע קליינע קינדער", en: "Vintage family photograph with three of their young children" }, branch: { yi: "ווייס", en: "Weiss" } },
-    { id: "x54", kind: "portraits", src: "./photos/yosef-chaim-faiga-weiss-passport-family.jpg", ratio: "1410/1080", people: ["h4b", "h5b-eb", "mordechai-hersh-weiss"], title: { yi: "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער", en: "Pre-war Passport Photo: The Family of Faiga Berbeshter" }, caption: { yi: "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער", en: "From the old family notebook, captioned: the family of Faiga Berbeshter" }, branch: { yi: "ווייס", en: "Weiss" } },
+    { id: "x54", kind: "portraits", src: "./photos/yosef-chaim-faiga-weiss-passport-family.jpg", ratio: "1410/1080", people: ["h4b", "h5b-hn", "mordechai-hersh-weiss"], title: { yi: "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא ווייס (האניג)", en: "Pre-war Passport Photo: The Family of Faiga Weiss (Honig)" }, caption: { yi: "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה בילד פונעם פאספארט", en: "From the old family notebook, captioned: the family picture from the passport" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x50", kind: "portraits", src: "./photos/mordechai-weiss-shabbos-table.jpg", ratio: "864/648", people: ["mordechai-hersh-weiss"], title: { yi: "ר' מרדכי הערש ווייס ז\"ל ביים שבת טיש", en: "R' Mordechai Hersh Weiss z\"l at the Shabbos Table" }, caption: { yi: "ר' מרדכי הערש ווייס ז\"ל אין שטריימל ביים שבת טיש מיט א קליינעם אייניקל", en: "R' Mordechai Hersh Weiss z\"l in his shtreimel at the Shabbos table with a young grandchild" }, branch: { yi: "ווייס", en: "Weiss" } },
     { id: "x51", kind: "documents", src: "./photos/doc-mordechai-weiss-romania-1962.jpg", ratio: "737/921", people: ["mordechai-hersh-weiss"], title: { yi: "רומענישער רייזע-דאקומענט (1962): ר' מרדכי הערש ווייס", en: "Romanian Travel Certificate (1962): R' Mordechai Hersh Weiss" }, caption: { yi: "Certificat de Calatorie פאר Weisz Maximilian, געבוירן 17 אפריל 1910, ארויסגעגעבן 24 אפריל 1962 אין סאטמאר צו פארן קיין בעלגיע", en: "Certificat de Calatorie for Weisz Maximilian, born April 17, 1910, issued April 24, 1962 in Satu Mare for travel to Belgium" }, branch: { yi: "ווייס", en: "Weiss" } },
-    { id: "x52", kind: "documents", src: "./photos/doc-breindel-leah-weiss-permit-1966.jpg", ratio: "768/860", people: ["breindel-leah-weiss"], title: { yi: "אמעריקאנער אימיגראציע פערמיט (1966): בריינדל לאה (סערענא) ווייס", en: "U.S. INS Re-entry Permit (1966): Breindel Leah (Serena) Weiss" }, caption: { yi: "ארויסגעגעבן 23 מאי 1966 אין ניו יארק פאר Serena Weisz, 119 Rutledge St., Brooklyn, געבוירן 2 סעפטעמבער 1918", en: "Issued May 23, 1966 in NYC for Serena Weisz, 119 Rutledge St., Brooklyn, born Sept 2, 1918" }, branch: { yi: "ווייס", en: "Weiss" } },
+    { id: "x52", kind: "documents", src: "./photos/doc-breindel-leah-weiss-permit-1966.jpg", ratio: "768/860", people: ["breindel-leah-weiss"], title: { yi: "אמעריקאנער אימיגראציע פערמיט (1966): בריינדל לאה (סערענא) ווייס", en: "U.S. INS Re-entry Permit (1966): Breindel Leah (Serena) Weiss" }, caption: { yi: "ארויסגעגעבן 23 מאי 1966 אין ניו יארק פאר Serena Weisz, 119 Rutledge St., Brooklyn (געבורטס דאטום אויפן פערמיט: 2 סעפטעמבער 1918)", en: "Issued May 23, 1966 in NYC for Serena Weisz, 119 Rutledge St., Brooklyn (permit birth date: Sept 2, 1918)" }, branch: { yi: "ווייס", en: "Weiss" } },
     // Yiddish newspaper hesped and Yad Vashem scans
     {"id": "x53", "kind": "documents", "src": "./photos/doc-obit-mordechai-hersh-weiss-1.jpg", "ratio": "1556/656", "people": ["mordechai-hersh-weiss", "h4b"], "title": {"yi": "הספד אין דער אידישער צייטונג: ר' מרדכי הערש ווייס ז\"ל (אנהייב)", "en": "Yiddish Newspaper Hesped: R' Mordechai Hersh Weiss z\"l (beginning)"}, "caption": {"yi": "דער אנהייב פונעם הספד, מיטן קעפל \"הרה\"ח ר' מרדכי הערש ווייס ז\"ל\"", "en": "The beginning of the hesped, with the headline \"הרה\"ח ר' מרדכי הערש ווייס ז\"ל\""}, "branch": {"yi": "ווייס", "en": "Weiss"}},
     {"id": "x54", "kind": "documents", "src": "./photos/doc-obit-mordechai-hersh-weiss-2.jpg", "ratio": "1112/1800", "people": ["mordechai-hersh-weiss", "h4b"], "title": {"yi": "הספד אין דער אידישער צייטונג: ר' מרדכי הערש ווייס ז\"ל (המשך)", "en": "Yiddish Newspaper Hesped: R' Mordechai Hersh Weiss z\"l (continued)"}, "caption": {"yi": "דער המשך פונעם הספד, מיטן קעפל \"הרה\"ח ר' מרדכי הערש ווייס ז\"ל\"", "en": "The continuation of the hesped, with the headline \"הרה\"ח ר' מרדכי הערש ווייס ז\"ל\""}, "branch": {"yi": "ווייס", "en": "Weiss"}},
@@ -1110,12 +1110,12 @@
     {
       "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
       "title": {
-        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
-        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא ווייס (האניג)",
+        "en": "Pre-war Passport Photo: The Family of Faiga Weiss (Honig)"
       },
       "sub": {
-        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
-        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה בילד פונעם פאספארט",
+        "en": "From the old family notebook, captioned: the family picture from the passport"
       }
     }
   ],
@@ -1134,12 +1134,12 @@
     {
       "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
       "title": {
-        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
-        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא ווייס (האניג)",
+        "en": "Pre-war Passport Photo: The Family of Faiga Weiss (Honig)"
       },
       "sub": {
-        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
-        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה בילד פונעם פאספארט",
+        "en": "From the old family notebook, captioned: the family picture from the passport"
       }
     },
     {
@@ -1191,12 +1191,12 @@
     {
       "src": "./photos/yosef-chaim-faiga-weiss-passport-family.jpg",
       "title": {
-        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא בערבשטער",
-        "en": "Pre-war Passport Photo: The Family of Faiga Berbeshter"
+        "yi": "פארמלחמה'דיגע פאספארט בילד: די משפחה פון פייגא ווייס (האניג)",
+        "en": "Pre-war Passport Photo: The Family of Faiga Weiss (Honig)"
       },
       "sub": {
-        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה פון פייגא בערבשטער",
-        "en": "From the old family notebook, captioned: the family of Faiga Berbeshter"
+        "yi": "פון דעם אלטן משפחה ביכל, אונטערגעשריבן: די משפחה בילד פונעם פאספארט",
+        "en": "From the old family notebook, captioned: the family picture from the passport"
       }
     },
     {
@@ -1206,8 +1206,8 @@
         "en": "U.S. INS Re-entry Permit (1966): Serena Weisz"
       },
       "sub": {
-        "yi": "בריינדל לאה ווייס (גוטמאן), 119 Rutledge St., Brooklyn, געבוירן 2 סעפטעמבער 1918",
-        "en": "Breindel Leah Weiss (Guttman), 119 Rutledge St., Brooklyn, born Sept 2, 1918"
+        "yi": "בריינדל לאה ווייס (גוטמאן), 119 Rutledge St., Brooklyn (געבורטס דאטום אויפן פערמיט: 2 סעפטעמבער 1918)",
+        "en": "Breindel Leah Weiss (Guttman), 119 Rutledge St., Brooklyn (permit birth date: Sept 2, 1918)"
       }
     },
     {
@@ -2023,6 +2023,7 @@
   // Satu Mare martyrs list on R' Chaim Zafir's card
   // Geni family record showing the Hollender family as Fried
   (function(){ var x = {"yi": "Geni: גאלדי שפינדל, ווייב פון ישראל משה פריעד, טאכטער פון משה שפינדל און דבורה", "en": "Geni: Goldi Spindel, wife of Yisrael Moshe Fried, daughter of Moshe Spindel and Devorah", "url": "https://www.geni.com/people/%D7%92%D7%90%D7%9C%D7%93%D7%99-%D7%A9%D7%A4%D7%99%D7%A0%D7%93%D7%9C/6000000180639968931"}; ["h_yz0", "yisrael-moshe-hollender", "h_am"].forEach(function (id) { var cur = POPUP_SOURCES[id] || []; if (!cur.some(function (y) { return y.url === x.url; })) cur.push(x); POPUP_SOURCES[id] = cur; }); })();
+  (function(){ var x = {"yi":"Geni: פייגא ווייס (האניג)","en":"Geni: Faiga Weiss (Honig)","url":"https://www.geni.com/people/Faigy-Weisz-Fani-Honig/6000000020316698943"}; ["h4b", "h5b-hn"].forEach(function (id) { var cur = POPUP_SOURCES[id] || []; if (!cur.some(function (y) { return y.url === x.url; })) cur.push(x); POPUP_SOURCES[id] = cur; }); })();
   ["chaim-zafir", "dovid-dov-zafir"].forEach(function (id) { var cur = POPUP_SOURCES[id] || []; var x = { yi: "סאטמארער קדושים ליסטע (szatmar.us)", en: "Satu Mare Martyrs List (szatmar.us)", url: "https://szatmar.us/db/Martirok.html" }; if (!cur.some(function (y) { return y.url === x.url; })) cur.push(x); POPUP_SOURCES[id] = cur; });
   var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שווארץ", "en": "Steinberger & Schwartz"}, "items": [{"yi": "יד ושם: אברהם צבי (אדאלף) שטיינבערגער הי\"ד, דף עד", "en": "Yad Vashem: Avraham Tzvi (Adolf) Steinberger הי\"ד, Page of Testimony", "url": "https://collections.yadvashem.org/en/names/498404"}, {"yi": "יד ושם: ר' אברהם צבי שטיינבערגער הי\"ד, א זכרון זייט אין א ספר", "en": "Yad Vashem: R' Avraham Tzvi Steinberger הי\"ד, memorial page in a sefer", "url": "https://collections.yadvashem.org/en/names/14308142"}, {"yi": "יד ושם: רבקה (שווארץ) שטיינבערגער הי\"ד, דף עד", "en": "Yad Vashem: Rivka (Schwartz) Steinberger הי\"ד, Page of Testimony", "url": "https://collections.yadvashem.org/en/names/566537"}, {"yi": "יד ושם: רבקה (שווארץ) שטיינבערגער הי\"ד, צווייטער דף עד", "en": "Yad Vashem: Rivka (Schwartz) Steinberger הי\"ד, second Page of Testimony", "url": "https://collections.yadvashem.org/en/names/566538"}, {"yi": "יד ושם: ישראל משה שטיינבערגער, דער זון וואס האט איינגעגעבן דעם דף עד", "en": "Yad Vashem: Yisrael Moshe Steinberger, the son who submitted the Page of Testimony", "url": "https://collections.yadvashem.org/en/names/16695518"}, {"yi": "יד ושם: זאב (וואלף) שטיינבערגער הי\"ד", "en": "Yad Vashem: Wolf Zeev Steinberger הי\"ד", "url": "https://collections.yadvashem.org/en/names/1679552"}, {"yi": "יד ושם: שלמה שטיינבערגער הי\"ד", "en": "Yad Vashem: Schlomo Steinberger הי\"ד", "url": "https://collections.yadvashem.org/en/names/1426056"}, {"yi": "יד ושם: בן ציון שטיינבערגער הי\"ד", "en": "Yad Vashem: Bencijon Steinberger הי\"ד", "url": "https://collections.yadvashem.org/en/names/13817054"}, {"yi": "יד ושם: שמואל צבי (שאמו) שווארץ הי\"ד", "en": "Yad Vashem: Samu Shmuel Tzvi Schwarz הי\"ד", "url": "https://collections.yadvashem.org/en/names/711817"}, {"yi": "יד ושם: סערענא שווארץ הי\"ד, די ווייב פון שמואל", "en": "Yad Vashem: Serena Schwarz הי\"ד, wife of Samuel", "url": "https://collections.yadvashem.org/en/names/491944"}, {"yi": "יד ושם: חיים שווארץ הי\"ד", "en": "Yad Vashem: Chaim Schwarz הי\"ד", "url": "https://collections.yadvashem.org/en/names/3581685"}, {"yi": "יד ושם: אייזיק לייב שווארץ הי\"ד", "en": "Yad Vashem: Aizik Leib Schwarz הי\"ד", "url": "https://collections.yadvashem.org/en/names/1982467"}, {"yi": "יד ושם: ליפא שווארץ הי\"ד", "en": "Yad Vashem: Lipa Schwarz הי\"ד", "url": "https://collections.yadvashem.org/en/names/634925"}, {"yi": "יד ושם: פרידא שווארץ הי\"ד", "en": "Yad Vashem: Frieda Schwarz הי\"ד", "url": "https://collections.yadvashem.org/en/names/496731"}]}, {"title": {"yi": "איימער", "en": "Eimer"}, "items": [{"yi": "יד ושם: נפתלי (נאנדאר) איימער הי\"ד, דף עד", "en": "Yad Vashem: Naftali (Nandor) Eimer הי\"ד, Page of Testimony", "url": "https://collections.yadvashem.org/en/names/13540774"}, {"yi": "יד ושם: צבי איימער הי\"ד, א זכרון זייט אין א ספר", "en": "Yad Vashem: Tzvi Eimer הי\"ד, memorial page in a sefer", "url": "https://collections.yadvashem.org/en/names/10202766"}, {"yi": "יד ושם: אסתר (גינצלער) איימער הי\"ד, א זכרון זייט אין א ספר", "en": "Yad Vashem: Ester (Gintzler) Eimer הי\"ד, memorial page in a sefer", "url": "https://collections.yadvashem.org/en/names/10202755"}]}, {"title": {"yi": "זאפיר", "en": "Zafir"}, "items": [{"yi": "יד ושם: אפרים צבי זאפיר (קארעי, רומעניע), טאטע: דוד דוב, ווייב: העניא; איבערגעגעבן דורך אליעזר זאב זאפיר", "en": "Yad Vashem: Efraim Tzvi Zafir (Carei, Romania), father David Dov, wife Henia; submitted by Eliezer Zeev Zafir", "url": "https://collections.yadvashem.org/en/names/13231448"}, {"yi": "סאטמארער קדושים ליסטע (szatmar.us)", "en": "Satu Mare Martyrs List (szatmar.us)", "url": "https://szatmar.us/db/Martirok.html"}]}, {"title": {"yi": "ווייס", "en": "Weiss"}, "items": [{"yi": "יד ושם: אילאנקא ליבע פריעדמאן (ווייס) הי\"ד, דף עד", "en": "Yad Vashem: Ilonka Libe Friedmann (Weisz) הי\"ד, Page of Testimony", "url": "https://collections.yadvashem.org/en/names/15315924"}, {"yi": "יד ושם: אגי פריעדמאן הי\"ד, טאכטער פון אילאנקא ליבע", "en": "Yad Vashem: Agi Friedmann הי\"ד, daughter of Ilonka Libe", "url": "https://collections.yadvashem.org/en/names/15315925"}, {"yi": "יד ושם: יענאקע פריעדמאן הי\"ד, זון פון אילאנקא ליבע", "en": "Yad Vashem: Jenoke Friedmann הי\"ד, son of Ilonka Libe", "url": "https://collections.yadvashem.org/en/names/15315926"}, {"yi": "יד ושם: זשוזשיקא פריעדמאן הי\"ד, טאכטער פון אילאנקא ליבע", "en": "Yad Vashem: Zsuzsika Friedmann הי\"ד, daughter of Ilonka Libe", "url": "https://collections.yadvashem.org/en/names/15315928"}, {"yi": "יד ושם: יאזשיקא פריעדמאן הי\"ד, זון פון אילאנקא ליבע", "en": "Yad Vashem: Jozsika Friedmann הי\"ד, son of Ilonka Libe", "url": "https://collections.yadvashem.org/en/names/15315930"}, {"yi": "סאטמארער קדושים ליסטע (szatmar.us)", "en": "Satu Mare Martyrs List (szatmar.us)", "url": "https://szatmar.us/db/Martirok.html"}]}, {"title": {"yi": "האללענדער (פריעד)", "en": "Hollender (Fried)"}, "items": [{"yi": "Geni: גאלדי שפינדל, ווייב פון ישראל משה פריעד, טאכטער פון משה שפינדל און דבורה", "en": "Geni: Goldi Spindel, wife of Yisrael Moshe Fried, daughter of Moshe Spindel and Devorah", "url": "https://www.geni.com/people/%D7%92%D7%90%D7%9C%D7%93%D7%99-%D7%A9%D7%A4%D7%99%D7%A0%D7%93%D7%9C/6000000180639968931"}]}];
   function onlineSourcesHtml() {
@@ -2199,8 +2200,8 @@
     "frimet-hollender": { parents: ["mordechai-hersh-weiss", "breindel-leah-weiss"], spouse: ["yaakov-zalman-hollender"] },
     "mordechai-hersh-weiss": { parents: ["h4b"], spouse: ["breindel-leah-weiss"], children: ["frimet-hollender"] },
     "breindel-leah-weiss": { parents: ["h4b-g"], spouse: ["mordechai-hersh-weiss"], children: ["frimet-hollender"] },
-    "h4b": { parents: ["h5b-mw", "h5b-eb"], children: ["mordechai-hersh-weiss"] },
-    "h5b-eb": { children: ["h4b"] },
+    "h4b": { parents: ["h5b-mw", "h5b-hn"], children: ["mordechai-hersh-weiss"] },
+    "h5b-hn": { children: ["h4b"] },
     "h5b-mw": { children: ["h4b"] },
     "h4b-g": { parents: ["h5b-gp", "h5b-kl"], children: ["breindel-leah-weiss"] },
     "h5b-gp": { children: ["h4b-g"] },
@@ -2287,8 +2288,8 @@
     "h_am>yisrael-moshe-hollender": { en: "Alta Mentza Golda Hollender הי\"ד", yi: "אלטא מענצא גאלדא האללענדער הי\"ד" },
     "avraham-david-laks>h4": { en: "Gittel (Laks)", yi: "גיטל (לאקס)" },
     "h5b>avraham-david-laks": { en: "Mekubal R' Avraham David Laks הי\"ד", yi: "המקובל ר' אברהם דוד לאקס הי\"ד" },
-    "h4b>h5b-eb": { en: "R' Eliezer Berbeshter z\"l (R' Yosef Chaim's father-in-law)", yi: "ר' אליעזר בערבשטער ז\"ל (ר' יוסף חיים'ס שווער)" },
-    "h5b-eb>h4b": { en: "R' Yosef Chaim HaKohen Weiss's wife (daughter)", yi: "ר' יוסף חיים הכהן ווייס'ס ווייב (טאכטער)" },
+    "h4b>h5b-hn": {"en":"R' Alexander Aryeh & Ida Idel Honig (parents of Faiga)","yi":"ר' אלכסנדר אריה און איידא איידל האניג (עלטערן פון פייגא)"},
+    "h5b-hn>h4b": {"en":"Faiga Weiss (Honig) a\"h","yi":"פייגא ווייס (האניג) ע\"ה"},
     "h4b>mordechai-hersh-weiss": { en: "R' Mordechai Tzvi (Hersh) Weiss z\"l", yi: "ר' מרדכי צבי (הערש) ווייס ז\"ל" },
     "h4b-g>breindel-leah-weiss": { en: "Breindel Leah Weiss (Guttman) a\"h", yi: "בריינדל לאה ווייס (גוטמאן) ע\"ה" },
     "z4a-dd>z4a": { en: "R' Ephraim Tzvi Zafir z\"l", yi: "ר' אפרים צבי זאפיר ז\"ל" },
@@ -2459,7 +2460,7 @@
       var info = D.SIDE_INFO[s.side];
       d = { id: s.id, branch: SIDE_BRANCH[s.side], name: enName(s.id) || (t(s.name) + (t(info.surname) ? " " + t(info.surname) : "")), role: (siblingRole(s) === null ? t(info.label) : siblingRole(s)) + (s.parent ? t(info.highlight) : ""), story: t(s.story) || t(info.parents), towns: t(s.towns), namesake: t(s.namesake), image: s.image, badge: "" };
     } else if (n && n.detail) {
-      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, siblingGroups: n.detail.siblingGroups, dates: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
+      d = { id: n.key, branch: "shared", name: t(n.name), role: t(n.detail.role), story: t(n.detail.story), siblings: n.detail.siblings, siblingsTitle: n.detail.siblingsTitle, siblingGroups: n.detail.siblingGroups, dates: (/^(w_rap|w_man1|w_man2|h5b-hn)$/.test(n.key) && n.detail.dates) ? t(n.detail.dates) : "", yahrzeit: (/^(w_rap|w_man1|w_man2)$/.test(n.key) && n.detail.yahrzeit) ? t(n.detail.yahrzeit) : "" };
       // find column branch
       D.COLUMNS.forEach(function (c) { var found = false; (function w(items) { items.forEach(function (it) { if (it.node && it.node.key === n.key) found = true; if (it.pair) it.pair.forEach(function (q) { if (q.key === n.key) found = true; }); if (it.tracks) it.tracks.forEach(w); }); })(c.chain); if (found) d.branch = c.key; });
     } else if (n && n.person) { return openDetail(n.person, true); }
@@ -2741,6 +2742,7 @@
     { type: "birthday", open: "chaya-sarah-zafir", m: "Av", d: 26, name: { yi: "באבא חיה שרה (גראס) זאפיר ע\"ה", en: "Baba Chaya Sarah (Gross) Zafir a\"h" }, heb: { yi: "כ\"ו אב", en: "26 Av" }, born: 5682 },
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "birthday", open: "h4b", m: "Av", d: 2, name: { yi: "ר' יוסף חיים הכהן ווייס ז\"ל", en: "R' Yosef Chaim HaKohen Weiss z\"l" }, heb: { yi: "ב' אב", en: "2 Av" }, born: 5634 },
+    {"type":"birthday","open":"h4b","m":"Cheshvan","d":8,"name":{"yi":"פייגא ווייס (האניג) ע\"ה","en":"Faiga Weiss (Honig) a\"h"},"heb":{"yi":"ח' חשון","en":"8 Cheshvan"},"born":5641},
     { type: "birthday", open: "h4b-g", m: "Tamuz", d: 16, name: { yi: "ר' יצחק גוטמאן ז\"ל", en: "R' Yitzchok Guttman z\"l" }, heb: { yi: "ט\"ז תמוז", en: "16 Tamuz" }, born: 5649 },
     { type: "yahrzeit", open: "h5b-mw", m: "Shevat", d: 5, name: { yi: "שיינדל ווייס ע\"ה", en: "Shindel Weisz a\"h" }, heb: { yi: "ה' שבט", en: "5 Shevat" }, note: { yi: "מאמע פון ר' יוסף חיים הכהן ווייס", en: "Mother of R' Yosef Chaim HaKohen Weiss" } },
     { type: "yahrzeit", open: "mordechai-hersh-weiss", m: "Tishrei", d: 11, name: { yi: "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l" }, heb: { yi: "י\"א תשרי", en: "11 Tishrei" }, note: { yi: "טאטע פון באבע פרומעט (ווייס)", en: "Father of Baba Frimet (Weiss)" } },

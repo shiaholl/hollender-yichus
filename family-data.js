@@ -973,8 +973,8 @@
         "en": "Satmar, Williamsburg (119 Rutledge St.), Kiryas Yoel (ב 12 - 41)"
       },
       "story": {
-        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (בערבשטער) ווייס, און אייניקל פון ר' אליעזר בערבשטער, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל, אב\"ד סאטמאר, און פון דעם בעל שם אליעזר זי\"ע, און ער איז אויך געווען פון די מבאי ביתו פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. דער הספד אין דער אידישער צייטונג שרייבט אז אין תשכ\"ג איז ער בחסדי ד' ארויסגעקומען אויף דער פרייער וועלט, געקומען קיין ניו יארק, און זיך באזעצט אין וויליאמסבורג. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף יד ושם און אויף דער סאטמארער מארטירער ליסטע ווערט אילאנקא ליבע פריעדמאן (ווייס), 28 יאר אלט, פון בערקו לעבן סאטמאר, די ווייב פון זלמן יחזקאל פריעדמאן, וואס איז אומגעקומען אין אוישוויץ אין מאי 1944 צוזאמען מיט אירע פיר קליינע קינדער אגי, יענעווקע, זשוזשיקא, און יאזשיקא, פארשריבן אלס א טאכטער פון יוסף חיים ווייס. מסתמא איז זי געווען איינע פון די זעקס שוועסטער וואס זענען אומגעקומען הי\"ד אין אוישוויץ. אויף Geni שטייט אויך נאך א ווייב, סורי ווייס, און א זון בנימין ווייס, א האלבער ברודער פון פרומעט.",
-        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Berbeshter) Weiss, and grandson of R' Eliezer Berbeshter, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l, the av beis din of Satmar, and of the Shem Eliezer zy\"a, and he was also a frequent visitor in the home of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for a year and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. The Yiddish newspaper obituary writes that in 5723 (תשכ\"ג) he came out to the free world, came to New York, and settled in Williamsburg. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman. Yad Vashem and the Satu Mare Martyrs List record Ilonka Libe Friedmann (Weisz), age 28, of Bercu near Satu Mare, married to Zoltan Jehezkel Friedmann, who was murdered at Auschwitz in May 1944 together with her four young children Agi, Jenoke, Zsuzsika, and Jozsika, as a daughter of Jozsef Haym Weisz. She was likely one of the six sisters who perished הי\"ד in Auschwitz. Geni also lists another wife, Suri Weisz, and a son Benjamin Weisz, a half-brother of Frimet."
+        "yi": "ר' מרדכי צבי (הערש) הכהן ווייס, מיטן ציווילן נאמען Maximilian Weisz, זון פון ר' יוסף חיים הכהן ווייס און פייגא (האניג) ווייס, און אייניקל פון ר' אלכסנדר אריה הכהן האניג און איידא איידל האניג, איז געבוירן אין סאטמאר דעם 17טן אפריל 1910. ער איז געווען דער איינציגסטער זון, און ער האט געהאט זעקס שוועסטער, וואס אלע זענען אומגעקומען הי\"ד אין אוישוויץ. ער איז געווען א תלמיד פון דעם בעל קרן לדוד זצ\"ל, אב\"ד סאטמאר, און פון דעם בעל שם אליעזר זי\"ע, און ער איז אויך געווען פון די מבאי ביתו פון רבי אהרן ראטה בעל שומר אמונים זצ\"ל. נאך דער מלחמה איז ער געבליבן אין סאטמאר, וואו ער האט געדינט אלס מלמד פאר אידישע קינדער אונטער דער שווערער קאמוניסטישער רעגירונג. צוליב זיין מסירת נפש פאר אידישקייט האבן די קאמוניסטן אים אריינגעזעצט אין תפיסה אויף א יאר צייט, און געשלאגן מיט אכזריות ווייל ער האט בשום אופן נישט געוואלט אויסזאגן די נעמען פון אנדערע אידן. ער איז געווען נאענט צום סקולענער רבי'ן זצ\"ל אין מעשים פון הצלת ישראל. דעם 24סטן אפריל 1962 (תשכ\"ב) האט ער באקומען זיין רומענישן רייזע-דאקומענט דורך בעלגיע און ארויסגעקומען אויף דער פרייער וועלט. דער הספד אין דער אידישער צייטונג שרייבט אז אין תשכ\"ג איז ער בחסדי ד' ארויסגעקומען אויף דער פרייער וועלט, געקומען קיין ניו יארק, און זיך באזעצט אין וויליאמסבורג. מיט זיין ווייב בריינדל לאה (גוטמאן) האט ער זיך באזעצט אויף 119 ראטלעדזש סטריט אין וויליאמסבורג, געווארן א מלמד אין דער וויזניצער תלמוד תורה, געלערנט ביי שיעורים אינדערפרי און אויפדערנאכט אין סאטמארער בית המדרש, און געזאמלט פושקעס פאר מוסדות יטב לב אין ארץ ישראל. אונטן אויף זיין מצבה איז דא א הזכרה פאר משפחה וואס איז אומגעקומען הי\"ד. זייער טאכטער פרומעט הייסט נאך איר באבע פרומעט גוטמאן. אויף יד ושם און אויף דער סאטמארער מארטירער ליסטע ווערט אילאנקא ליבע פריעדמאן (ווייס), 28 יאר אלט, פון בערקו לעבן סאטמאר, די ווייב פון זלמן יחזקאל פריעדמאן, וואס איז אומגעקומען אין אוישוויץ אין מאי 1944 צוזאמען מיט אירע פיר קליינע קינדער אגי, יענעווקע, זשוזשיקא, און יאזשיקא, פארשריבן אלס א טאכטער פון יוסף חיים ווייס. מסתמא איז זי געווען איינע פון די זעקס שוועסטער וואס זענען אומגעקומען הי\"ד אין אוישוויץ. אויף Geni שטייט אויך נאך א ווייב, סורי ווייס, און א זון בנימין ווייס, א האלבער ברודער פון פרומעט.",
+        "en": "R' Mordechai Tzvi (Hersh) HaKohen Weiss, civil name Maximilian Weisz, son of R' Yosef Chaim HaKohen Weiss and Faiga (Honig) Weiss, and grandson of R' Alexander Aryeh Honig HaCohen and Ida Idel Honig, was born in Satmar on April 17, 1910. He was the only son, and he had six sisters, all of whom perished הי\"ד in Auschwitz. He was a talmid of the Keren L'Dovid zt\"l, the av beis din of Satmar, and of the Shem Eliezer zy\"a, and he was also a frequent visitor in the home of Rav Aharon Roth, author of Shomer Emunim zt\"l. After the war he remained in Satmar, teaching young Jewish children as a melamed under Romania's harsh Communist regime. For his work keeping Yiddishkeit alive, the authorities imprisoned him for a year and beat him mercilessly when he refused to give up the names of other Jews. He was close to the Skulener Rebbe zt\"l, who esteemed him deeply for his efforts in hatzalas Yisrael. On April 24, 1962 (5722), he obtained his Romanian travel certificate via Belgium and reached the free world. The Yiddish newspaper obituary writes that in 5723 (תשכ\"ג) he came out to the free world, came to New York, and settled in Williamsburg. Settling with his wife Breindel Leah (Guttman) at 119 Rutledge St. in Williamsburg, he taught at the Vizhnitzer Talmud Torah, attended daily shiurim morning and evening in the Satmar Beis Medrash, and collected pushkes for Mosdos Yitav Lev in Eretz Yisrael. The base of his matzeiva carries a memorial for family members who were killed הי\"ד. Their daughter Frimet is named after her grandmother Frimet Guttman. Yad Vashem and the Satu Mare Martyrs List record Ilonka Libe Friedmann (Weisz), age 28, of Bercu near Satu Mare, married to Zoltan Jehezkel Friedmann, who was murdered at Auschwitz in May 1944 together with her four young children Agi, Jenoke, Zsuzsika, and Jozsika, as a daughter of Jozsef Haym Weisz. She was likely one of the six sisters who perished הי\"ד in Auschwitz. Geni also lists another wife, Suri Weisz, and a son Benjamin Weisz, a half-brother of Frimet."
       }
     },
     {
@@ -990,8 +990,8 @@
         "en": "Great-grandmother (Guttman)"
       },
       "dates": {
-        "yi": "געבוירן 2 סעפטעמבער 1918 (לויט איר אימיגראציע פערמיט), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
-        "en": "Born Sept 2, 1918 (per 1966 INS permit), niftar 11 Sivan 5758 (June 5, 1998)"
+        "yi": "געבוירן 1917 (לויט Geni), נפטר י\"א סיון תשנ\"ח (5 יוני 1998)",
+        "en": "Born 1917 (per Geni), niftar 11 Sivan 5758 (June 5, 1998)"
       },
       "yahrzeit": {
         "yi": "י\"א סיון",
@@ -1006,8 +1006,8 @@
         "en": "Her daughter Frimet is named after her mother Frimet Guttman"
       },
       "story": {
-        "yi": "בריינדל לאה ווייס (גוטמאן), מיטן ציווילן נאמען סערענא, די ווייב פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל, איז געווען א טאכטער פון ר' יצחק גוטמאן, און איר מאמע האט געהייסן פרומעט. זי איז געבוירן דעם 2טן סעפטעמבער 1918, לויט איר אמעריקאנער אימיגראציע פערמיט פון 1966. זי האט זיך באזעצט מיט איר מאן אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. זי איז נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998), און ליגט אין קרית יואל (א 30 - 40). אויף איר מצבה שטייט בת ר' יצחק גוטמאן, שם אמה פרומעט.",
-        "en": "Breindel Leah Weiss (Guttman), civil name Serena, the wife of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l, was a daughter of R' Yitzchok Guttman, and her mother's name was Frimet. She was born Sept 2, 1918, according to her 1966 U.S. immigration permit. She settled with her husband at 119 Rutledge St. in Williamsburg. She was niftar 11 Sivan 5758 (June 5, 1998) and is buried in Kiryas Yoel (א 30 - 40). Her matzeiva reads: daughter of R' Yitzchok Guttman, mother's name Frimet."
+        "yi": "בריינדל לאה ווייס (גוטמאן), מיטן ציווילן נאמען סערענא, די ווייב פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל, איז געווען א טאכטער פון ר' יצחק גוטמאן, און איר מאמע האט געהייסן פרומעט. זי איז געבוירן געווארן אין 1917, לויט Geni. אויף איר אמעריקאנער אימיגראציע פערמיט פון 1966 שטייט 2 סעפטעמבער 1918. זי האט זיך באזעצט מיט איר מאן אויף 119 ראטלעדזש סטריט אין וויליאמסבורג. זי איז נפטר געווארן י\"א סיון תשנ\"ח (5 יוני 1998), און ליגט אין קרית יואל (א 30 - 40). אויף איר מצבה שטייט בת ר' יצחק גוטמאן, שם אמה פרומעט.",
+        "en": "Breindel Leah Weiss (Guttman), civil name Serena, the wife of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l, was a daughter of R' Yitzchok Guttman, and her mother's name was Frimet. She was born in 1917, according to Geni. Her 1966 U.S. INS permit listed Sept 2, 1918. She settled with her husband at 119 Rutledge St. in Williamsburg. She was niftar 11 Sivan 5758 (June 5, 1998) and is buried in Kiryas Yoel (א 30 - 40). Her matzeiva reads: daughter of R' Yitzchok Guttman, mother's name Frimet."
       },
       "siblings": [
         {
@@ -2292,8 +2292,8 @@
                       "node": {
                         "key": "h5f",
                         "name": {
-                          "yi": "יעקב זיצערמאן און מלכה פריעדמאן",
-                          "en": "Jacob Ziecerman & Malka Friedman"
+                          "yi": "יעקב זיכערמאן און מלכה פריעדמאן",
+                          "en": "Jacob Zicherman & Malka Friedman"
                         },
                         "detail": {
                           "role": {
@@ -2301,8 +2301,8 @@
                             "en": "Parents of R' Mordechai Friedman"
                           },
                           "story": {
-                            "yi": "לויט Geni זענען די עלטערן פון ר' מרדכי פריעדמאן ז\"ל געווען יעקב זיצערמאן און מלכה פריעדמאן. מלכה איז געווען א טאכטער פון דוד אריה און לאה ראזענטאל.",
-                            "en": "According to Geni, the parents of R' Mordechai Friedman z\"l were Jacob Ziecerman and Malka Friedman. Malka was a daughter of David Arye and Leah Rosental."
+                            "yi": "לויט Geni זענען די עלטערן פון ר' מרדכי פריעדמאן ז\"ל געווען יעקב זיכערמאן און מלכה פריעדמאן. מלכה איז געווען א טאכטער פון דוד אריה און לאה ראזענטאל.",
+                            "en": "According to Geni, the parents of R' Mordechai Friedman z\"l were Jacob Zicherman and Malka Friedman. Malka was a daughter of David Arye and Leah Rosental."
                           }
                         }
                       }
@@ -2641,8 +2641,8 @@
                 "node": {
                   "key": "h4b",
                   "name": {
-                    "yi": "ר' יוסף חיים הכהן ווייס ז\"ל און פייגא (בערבשטער) ווייס ע\"ה",
-                    "en": "R' Yosef Chaim HaKohen Weiss z\"l & Faiga (Berbeshter) Weiss a\"h"
+                    "yi": "ר' יוסף חיים הכהן ווייס ז\"ל און פייגא (האניג) ווייס ע\"ה",
+                    "en": "R' Yosef Chaim HaKohen Weiss z\"l & Faiga (Honig) Weiss a\"h"
                   },
                   "detail": {
                     "role": {
@@ -2650,8 +2650,8 @@
                       "en": "2x Great-grandparents (Weiss)"
                     },
                     "story": {
-                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא איז געווען א טאכטער פון ר' אליעזר בערבשטער ז\"ל, און ר' יוסף חיים איז געווען זיין איידעם. זיידע און באבע פון פרומעט האללענדער (ווייס). אין דעם הספד אין דער אידישער צייטונג אויף זייער זון ר' מרדכי הערש ווערט זיין טאטע ר' יוסף חיים ז\"ל אנגערופן \"דער ארויסגעבער פון דעם קובץ 'מגד ירחים' אין סאטמאר\". אויף Geni שטייט אז ר' יוסף חיים איז געבוירן געווארן דעם 16טן יולי 1874 (ב' אב תרל\"ד) אין ראהאד, און זיינע געשוויסטער זענען צבי הערש, מנחם מענדל, יצחק יודא און פערל. אויף Geni שטייט אויך דעם 20סטן מערץ 1904 (ד' ניסן תרס\"ד) אלס דער טאג פון זייער חתונה.",
-                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga was a daughter of R' Eliezer Berbeshter z\"l, and R' Yosef Chaim was his son-in-law. Grandparents of Frimet Hollender (Weiss). The Yiddish newspaper obituary for their son R' Mordechai Hersh calls his father R' Yosef Chaim z\"l \"the publisher of the journal 'מגד ירחים' in Satmar\". Geni lists R' Yosef Chaim as born July 16, 1874 (2 Av 5634) in Rohod, and lists his siblings as Zvi Hersch, Menachem Mendel, Yitzchuk Yida, and Perl. Geni also gives March 20, 1904 (4 Nisan 5664) as the date of their wedding."
+                      "yi": "טאטע און מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס פון סאטמאר. פייגא (פאני) ווייס (האניג) ע\"ה איז געבוירן געווארן דעם 13טן אקטאבער 1880 (ח' חשון תרמ\"א) אין ראהאד, לויט Geni. זי האט חתונה געהאט מיט ר' יוסף חיים הכהן ווייס דעם 20סטן מערץ 1904 (ד' ניסן תרס\"ד). זיידע און באבע פון פרומעט האללענדער (ווייס). אין דעם הספד אין דער אידישער צייטונג אויף זייער זון ר' מרדכי הערש ווערט זיין טאטע ר' יוסף חיים ז\"ל אנגערופן \"דער ארויסגעבער פון דעם קובץ 'מגד ירחים' אין סאטמאר\". אויף Geni שטייט אז ר' יוסף חיים איז געבוירן געווארן דעם 16טן יולי 1874 (ב' אב תרל\"ד) אין ראהאד, און זיינע געשוויסטער זענען צבי הערש, מנחם מענדל, יצחק יודא און פערל. אויף Geni שטייט אויך דעם 20סטן מערץ 1904 (ד' ניסן תרס\"ד) אלס דער טאג פון זייער חתונה.",
+                      "en": "Father and mother of R' Mordechai Tzvi (Hersh) HaKohen Weiss of Satmar. Faiga (Fani) Weiss (Honig) a\"h was born October 13, 1880 (8 Cheshvan 5641) in Rohod, according to Geni. She married R' Yosef Chaim HaKohen Weiss on March 20, 1904 (4 Nisan 5664). Grandparents of Frimet Hollender (Weiss). The Yiddish newspaper obituary for their son R' Mordechai Hersh calls his father R' Yosef Chaim z\"l \"the publisher of the journal 'מגד ירחים' in Satmar\". Geni lists R' Yosef Chaim as born July 16, 1874 (2 Av 5634) in Rohod, and lists his siblings as Zvi Hersch, Menachem Mendel, Yitzchuk Yida, and Perl. Geni also gives March 20, 1904 (4 Nisan 5664) as the date of their wedding."
                     },
                     "siblingGroups": [
                       {
@@ -2710,19 +2710,23 @@
                   [
                     {
                       "node": {
-                        "key": "h5b-eb",
+                        "key": "h5b-hn",
                         "name": {
-                          "yi": "ר' אליעזר בערבשטער ז\"ל",
-                          "en": "R' Eliezer Berbeshter z\"l"
+                          "yi": "ר' אלכסנדר אריה און איידא איידל האניג",
+                          "en": "R' Alexander Aryeh & Ida Idel Honig"
                         },
                         "detail": {
                           "role": {
-                            "yi": "3x עלטער-זיידע (שווער פון ר' יוסף חיים הכהן ווייס)",
-                            "en": "3x Great-grandfather (father-in-law of R' Yosef Chaim HaKohen Weiss)"
+                            "yi": "עלטערן פון פייגא ווייס (האניג)",
+                            "en": "Parents of Faiga Weiss (Honig)"
+                          },
+                          "dates": {
+                            "yi": "ר' אלכסנדר אריה האניג: 1839-1917 · איידא איידל האניג: 1845-1932",
+                            "en": "R' Alexander Aryeh Honig: 1839-1917 · Ida Idel Honig: 1845-1932"
                           },
                           "story": {
-                            "yi": "טאטע פון פייגא (בערבשטער) ווייס ע\"ה, שווער פון ר' יוסף חיים הכהן ווייס ז\"ל, און זיידע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל פון סאטמאר.",
-                            "en": "Father of Faiga (Berbeshter) Weiss a\"h, father-in-law of R' Yosef Chaim HaKohen Weiss z\"l, and maternal grandfather of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l of Satmar."
+                            "yi": "ר' אלכסנדר אריה הכהן האניג ז\"ל און איידא איידל האניג ע\"ה זענען געווען די עלטערן פון פייגא ווייס (האניג) ע\"ה, לויט Geni. זיי זענען די עלטערן פון דער מאמע פון ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל.",
+                            "en": "R' Alexander Aryeh Honig HaCohen z\"l and Ida Idel Honig a\"h were the parents of Faiga Weiss (Honig) a\"h, according to Geni. They are the maternal grandparents of R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l."
                           }
                         }
                       }
