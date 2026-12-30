@@ -439,7 +439,20 @@
     document.getElementById("tree").innerHTML = printTitle("tree") + h;
     var tb = document.getElementById("treebody"); if (tb) tb.className = "treebody br-" + state.branch + (tpzMobile() ? " tpz-board" : "");
     if (tpzMobile()) initTpz();
+    else centerDesktopTree();
   }
+  function centerDesktopTree() {
+    var host = document.getElementById("tree");
+    if (!host) return;
+    requestAnimationFrame(function () {
+      if (host.scrollWidth <= host.clientWidth + 2) return;
+      var top = host.querySelector(".children") || host.querySelector(".parents") || host.querySelector(".treebody");
+      if (!top) return;
+      var hr = host.getBoundingClientRect(), tr = top.getBoundingClientRect();
+      host.scrollLeft += (tr.left + tr.width / 2) - (hr.left + hr.width / 2);
+    });
+  }
+
 
   // ---------- map ----------
   var markers = {};
@@ -1096,7 +1109,7 @@
     function closeTag(o) { return (o.open || o.img) ? "</button>" : "</span>"; }
     var h = "";
     if (f.spouse) {
-      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true">⚭</span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
+      h += '<div class="rel-row fam-rel" data-fam="spouse"><div class="rel-k"><span class="rel-ico" aria-hidden="true"><svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="9.2" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="14.8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span>' + (yi() ? spouseLabelYi(id) : "Spouse") + '</div><div class="rel-v">' + openTag(f.spouse, "fam-v fam-person") + thumb(f.spouse) + esc(t(f.spouse)) + closeTag(f.spouse) + "</div></div>";
     }
     if (f.children && f.children.length) {
       h += '<div class="rel-row fam-rel" data-fam="children"><div class="rel-k"><span class="rel-ico" aria-hidden="true">' + REL_ARROW_DOWN + '</span>' + ((f.children.length === 1) ? (yi() ? "קינד" : "Child") : (yi() ? "קינדער" : "Children")) + '</div><div class="rel-v fam-kids">' +
@@ -2028,7 +2041,7 @@
   ["chaim-zafir", "dovid-dov-zafir"].forEach(function (id) { var cur = POPUP_SOURCES[id] || []; var x = { yi: "סאטמארער קדושים ליסטע (szatmar.us)", en: "Satu Mare Martyrs List (szatmar.us)", url: "https://szatmar.us/db/Martirok.html" }; if (!cur.some(function (y) { return y.url === x.url; })) cur.push(x); POPUP_SOURCES[id] = cur; });
     // ASS95_POPUP_SOURCES: Geni archival profiles for Weiss, Honig/Schenker, and Guttman/Tischler/Zupnick/Baum lines
   (function () {
-    var map = {"h5b-mw":[{"yi":"Geni: ר' מרדכי ווייס","en":"Geni: R' Mordechai Weiss","url":"https://www.geni.com/people/x/6000000003926271685"},{"yi":"Geni: שיינדל ווייס","en":"Geni: Shindel Weiss","url":"https://www.geni.com/people/x/6000000200370454868"},{"yi":"Geni: ר' מנחם (טאטע פון שיינדל)","en":"Geni: R' Menachem (father of Shindel)","url":"https://www.geni.com/people/Menachem/6000000200370959821"}],"h6b-ycw":[{"yi":"Geni: ר' יוסף חיים ווייס (טאטע פון ר' מרדכי)","en":"Geni: R' Yosef Chaim Weiss (father of R' Mordechai)","url":"https://www.geni.com/people/Josif-Weisz/6000000200370485859"}],"h7b-tw":[{"yi":"Geni: ר' צבי ווייס","en":"Geni: R' Tzvi Weiss","url":"https://www.geni.com/people/Tzvi-Weisz/6000000200370486850"}],"h6b-mh":[{"yi":"Geni: ר' משה האניג (1807-1904)","en":"Geni: R' Moshe Honig (1807-1904)","url":"https://www.geni.com/people/Moses-Moshe-Honig/6000000000767154004"},{"yi":"Geni: עטל האניג (גראסמאן) (1821-1898)","en":"Geni: Ettel Honig (Grossman) (1821-1898)","url":"https://www.geni.com/people/Ettel-Grossman/6000000000767153014"},{"yi":"Geni: ר' מאיר גראסמאן","en":"Geni: R' Mayer Grossman","url":"https://www.geni.com/people/Mayer-Groszman/6000000089116844874"},{"yi":"Geni: צפורה גראסמאן","en":"Geni: Tzipora Grossman","url":"https://www.geni.com/people/Tzipora/6000000089116844988"}],"h7b-yth":[{"yi":"Geni: ר' יצחק צבי (הערמאן) האניג (1780-1850)","en":"Geni: R' Yitzchak Tzvi (Herman) Honig (1780-1850)","url":"https://www.geni.com/people/Herman-Honig/6000000089116844860"},{"yi":"Geni: מאריא אנא האניג (שוואטקען)","en":"Geni: Maria Anna Honig (Schwatken)","url":"https://www.geni.com/people/Maria-Honig/6000000199527581831"}],"h8b-mgh":[{"yi":"Geni: ר' מרדכי גימפל האניג","en":"Geni: R' Mordechai Gimpel Honig","url":"https://www.geni.com/people/Mordechay-Gimpel-Honig/6000000009494913435"}],"h6b-sc":[{"yi":"Geni: ר' יעקב יצחק (יענא) שענקער","en":"Geni: R' Yaakov Yitzchak (Jeno) Schenker","url":"https://www.geni.com/people/Jeno-Schenker/6000000089116844852"},{"yi":"Geni: פערל (פעפי) שענקער (ווייס)","en":"Geni: Perl (Pepi) Schenker (Weisz)","url":"https://www.geni.com/people/Pepi-Perl-Schenker/6000000089116844856"}],"h4b-g":[{"yi":"Geni: ר' יצחק גוטמאן (1889-1944)","en":"Geni: R' Yitzchok Guttman (1889-1944)","url":"https://www.geni.com/people/Yitzchok-Gutman/6000000008854485441"},{"yi":"Geni: פרומעט גוטמאן (קליין) (נפטר 1944)","en":"Geni: Frimet Guttman (Klein) (d. 1944)","url":"https://www.geni.com/people/Frimet-Gutman/6000000010310557897"}],"h5b-gp":[{"yi":"Geni: ר' אליקים געציל (איגנאץ) גוטמאן (1861-1937)","en":"Geni: R' Elyakim Getzel (Ignaz) Guttmann (1861-1937)","url":"https://www.geni.com/people/Ignaz-Eljakim-G%C3%B6tzel-Guttmann/6000000056059613936"},{"yi":"Geni: אסתר גוטמאן (טישלער) (1863-1928)","en":"Geni: Esther Guttmann (Tischler) (1863-1928)","url":"https://www.geni.com/people/Esther-Tischler/6000000056059058119"}],"h5b-kl":[{"yi":"Geni: ר' מרדכי קליין","en":"Geni: R' Mordechai Klein","url":"https://www.geni.com/people/Mordechai-Klein/6000000066604900851"},{"yi":"Geni: פריידל קליין","en":"Geni: Fradel Klein","url":"https://www.geni.com/people/Fradel-Klein/6000000199248910847"}],"h6b-yg":[{"yi":"Geni: ר' יצחק (איגנאץ) גוטמאן (1837-1886)","en":"Geni: R' Yitzchak (Ignatz) Guttmann (1837-1886)","url":"https://www.geni.com/people/Ignatz-Yitzchak-Guttmann/6000000056059675864"},{"yi":"Geni: שרה (ראזאליא / זאלי) גוטמאן (ארום 1840-1916)","en":"Geni: Sarah (Rosalia / Záli) Guttmann (c. 1840-1916)","url":"https://www.geni.com/people/Z%C3%A1li-Guttmann/6000000056059418080"},{"yi":"Geni: שמואל גוטמאן (טאטע פון שרה)","en":"Geni: Sámuel Guttmann (father of Sarah)","url":"https://www.geni.com/people/S%C3%A1muel-Guttmann/6000000222413265887"},{"yi":"Geni: לעני גוטמאן (פריעדמאן) (מאמע פון שרה)","en":"Geni: Leni Guttmann (Friedmann) (mother of Sarah)","url":"https://www.geni.com/people/Leni-Guttmann/6000000222413406824"}],"h7b-zup":[{"yi":"Geni: ר' יחיאל זופניק (ארום 1750)","en":"Geni: R' Yechiel Zupnik (c. 1750)","url":"https://www.geni.com/people/Yechiel-Zupnik/6000000173997692984"},{"yi":"Geni: הרב ר' אליקים געציל זופניק זצ\"ל, אב\"ד סטרופקוב (ארום 1780-1844)","en":"Geni: Rabbi Elyakim Getzel Zupnick zt\"l, Av Beis Din of Stropkov (c. 1780-1844)","url":"https://www.geni.com/people/Rabbi-Elyakim-Elikum-Szupnik/6000000026766928681"},{"yi":"Geni: דבורה זופניק","en":"Geni: Devorah Zupnick","url":"https://www.geni.com/people/Devorah-Zupnick/6000000024089063458"},{"yi":"Geni: ר' יוסף לייב (יהודה) זופניק (ארום 1805-1853)","en":"Geni: R' Yosef Leib (Yehuda) Zupnick (c. 1805-1853)","url":"https://www.geni.com/people/Yosef-Zupnick-Zabnicki/6000000023980314222"},{"yi":"Geni: אנא (פעסל?) זופניק (בוים) (געבוירן 1804)","en":"Geni: Anna (Pessel?) Zupnick (Baum) (b. 1804)","url":"https://www.geni.com/people/Anna-Zupnick/6000000024022377769"},{"yi":"Geni: ר' שמואל בוים מסווידניק","en":"Geni: R' Shmuel Baum of Svidnik","url":"https://www.geni.com/people/Shmuel-Baum/6000000013343442270"},{"yi":"Geni: ר' דוד לייב בוים מסווידניק (געבוירן 1781)","en":"Geni: R' Dovid Leib Baum of Svidnik (b. 1781)","url":"https://www.geni.com/people/R-Dovid-Leib-Baum-of-Svidnik/6000000006712095122"},{"yi":"Geni: שיינדל בוים (גאלד) (געבוירן 1782)","en":"Geni: Scheindel Baum (Gold) (b. 1782)","url":"https://www.geni.com/people/Scheindel-Szura-Baum/6000000006712095128"},{"yi":"Geni: שעיה העשיל בוים (פשעווארסק פארבינדונג)","en":"Geni: Shia Heshil Baum (Pshevorsk connection)","url":"https://www.geni.com/people/Shia-Heshil-Baum/6000000006712106266"}],"h6b-st":[{"yi":"Geni: ר' שמואל טישלער (1820-1892)","en":"Geni: R' Shmuel Tischler (1820-1892)","url":"https://www.geni.com/people/Samuel-Tischler/6000000022375852397"},{"yi":"Geni: פאני טישלער (קופפערשטיין) (1822-1895)","en":"Geni: Fani Tischler (Kupferstein) (1822-1895)","url":"https://www.geni.com/people/Fani-Tischler/6000000025975808604"}]};
+    var map = {"h5b-mw":[{"yi":"Geni: ר' מרדכי ווייס","en":"Geni: R' Mordechai Weiss","url":"https://www.geni.com/people/x/6000000003926271685"},{"yi":"Geni: שיינדל ווייס","en":"Geni: Shindel Weiss","url":"https://www.geni.com/people/x/6000000200370454868"},{"yi":"Geni: ר' מנחם (טאטע פון שיינדל)","en":"Geni: R' Menachem (father of Shindel)","url":"https://www.geni.com/people/Menachem/6000000200370959821"}],"h6b-ycw":[{"yi":"Geni: ר' יוסף חיים ווייס (טאטע פון ר' מרדכי)","en":"Geni: R' Yosef Chaim Weiss (father of R' Mordechai)","url":"https://www.geni.com/people/Josif-Weisz/6000000200370485859"}],"h7b-tw":[{"yi":"Geni: ר' צבי ווייס","en":"Geni: R' Tzvi Weiss","url":"https://www.geni.com/people/Tzvi-Weisz/6000000200370486850"}],"h6b-mh":[{"yi":"Geni: ר' משה האניג (1807-1904)","en":"Geni: R' Moshe Honig (1807-1904)","url":"https://www.geni.com/people/Moses-Moshe-Honig/6000000000767154004"},{"yi":"Geni: עטל האניג (גראסמאן) (1821-1898)","en":"Geni: Ettel Honig (Grossman) (1821-1898)","url":"https://www.geni.com/people/Ettel-Grossman/6000000000767153014"},{"yi":"Geni: ר' מאיר גראסמאן","en":"Geni: R' Mayer Grossman","url":"https://www.geni.com/people/Mayer-Groszman/6000000089116844874"},{"yi":"Geni: צפורה גראסמאן","en":"Geni: Tzipora Grossman","url":"https://www.geni.com/people/Tzipora/6000000089116844988"}],"h7b-yth":[{"yi":"Geni: ר' יצחק צבי (הערמאן) האניג (1780-1850)","en":"Geni: R' Yitzchak Tzvi (Herman) Honig (1780-1850)","url":"https://www.geni.com/people/Herman-Honig/6000000089116844860"},{"yi":"Geni: מאריא אנא האניג (שוואטקען)","en":"Geni: Maria Anna Honig (Schwatken)","url":"https://www.geni.com/people/Maria-Honig/6000000199527581831"}],"h8b-mgh":[{"yi":"Geni: ר' מרדכי גימפל האניג","en":"Geni: R' Mordechai Gimpel Honig","url":"https://www.geni.com/people/Mordechay-Gimpel-Honig/6000000009494913435"}],"h6b-sc":[{"yi":"Geni: ר' יעקב יצחק (יענא) שענקער","en":"Geni: R' Yaakov Yitzchak (Jeno) Schenker","url":"https://www.geni.com/people/Jeno-Schenker/6000000089116844852"},{"yi":"Geni: פערל (פעפי) שענקער (ווייס)","en":"Geni: Perl (Pepi) Schenker (Weisz)","url":"https://www.geni.com/people/Pepi-Perl-Schenker/6000000089116844856"}],"h4b-g":[{"yi":"Geni: ר' יצחק גוטמאן (1889-1944)","en":"Geni: R' Yitzchok Guttman (1889-1944)","url":"https://www.geni.com/people/Yitzchok-Gutman/6000000008854485441"},{"yi":"Geni: פרומעט גוטמאן (קליין) (נפטר 1944)","en":"Geni: Frimet Guttman (Klein) (d. 1944)","url":"https://www.geni.com/people/Frimet-Gutman/6000000010310557897"}],"h5b-gp":[{"yi":"Geni: ר' אליקים געציל (איגנאץ) גוטמאן (1861-1937)","en":"Geni: R' Elyakim Getzel (Ignaz) Guttmann (1861-1937)","url":"https://www.geni.com/people/Ignaz-Eljakim-G%C3%B6tzel-Guttmann/6000000056059613936"},{"yi":"Geni: אסתר גוטמאן (טישלער) (1863-1928)","en":"Geni: Esther Guttmann (Tischler) (1863-1928)","url":"https://www.geni.com/people/Esther-Tischler/6000000056059058119"}],"h5b-kl":[{"yi":"Geni: ר' מרדכי קליין","en":"Geni: R' Mordechai Klein","url":"https://www.geni.com/people/Mordechai-Klein/6000000066604900851"},{"yi":"Geni: פריידל קליין","en":"Geni: Fradel Klein","url":"https://www.geni.com/people/Fradel-Klein/6000000199248910847"}],"h6b-yg":[{"yi":"Geni: ר' יצחק (איגנאץ) גוטמאן (1837-1886)","en":"Geni: R' Yitzchak (Ignatz) Guttmann (1837-1886)","url":"https://www.geni.com/people/Ignatz-Yitzchak-Guttmann/6000000056059675864"},{"yi":"Geni: שרה (ראזאליא / זאלי) גוטמאן (ארום 1840-1916)","en":"Geni: Sarah (Rosalia / Záli) Guttmann (c. 1840-1916)","url":"https://www.geni.com/people/Z%C3%A1li-Guttmann/6000000056059418080"},{"yi":"Geni: שמואל גוטמאן (טאטע פון שרה)","en":"Geni: Sámuel Guttmann (father of Sarah)","url":"https://www.geni.com/people/S%C3%A1muel-Guttmann/6000000222413265887"},{"yi":"Geni: לעני גוטמאן (פריעדמאן) (מאמע פון שרה)","en":"Geni: Leni Guttmann (Friedmann) (mother of Sarah)","url":"https://www.geni.com/people/Leni-Guttmann/6000000222413406824"}],"h7b-zup":[{"yi":"Geni: ר' יחיאל זופניק (ארום 1750)","en":"Geni: R' Yechiel Zupnik (c. 1750)","url":"https://www.geni.com/people/Yechiel-Zupnik/6000000173997692984"},{"yi":"Geni: הרב ר' אליקים געציל זופניק זצ\"ל, אב\"ד סטרופקוב (ארום 1780-1844)","en":"Geni: Rabbi Elyakim Getzel Zupnick zt\"l, Av Beis Din of Stropkov (c. 1780-1844)","url":"https://www.geni.com/people/Rabbi-Elyakim-Elikum-Szupnik/6000000026766928681"},{"yi":"Geni: דבורה זופניק","en":"Geni: Devorah Zupnick","url":"https://www.geni.com/people/Devorah-Zupnick/6000000024089063458"},{"yi":"Geni: ר' יוסף לייב (יהודה) זופניק (ארום 1805-1853)","en":"Geni: R' Yosef Leib (Yehuda) Zupnick (c. 1805-1853)","url":"https://www.geni.com/people/Yosef-Zupnick-Zabnicki/6000000023980314222"},{"yi":"Geni: אנא (פעסל?) זופניק (בוים) (געבוירן 1804)","en":"Geni: Anna (Pessel?) Zupnick (Baum) (b. 1804)","url":"https://www.geni.com/people/Anna-Zupnick/6000000024022377769"},{"yi":"Geni: ר' שמואל בוים מסווידניק","en":"Geni: R' Shmuel Baum of Svidnik","url":"https://www.geni.com/people/Shmuel-Baum/6000000013343442270"},{"yi":"Geni: ר' דוד לייב בוים מסווידניק (געבוירן 1781)","en":"Geni: R' Dovid Leib Baum of Svidnik (b. 1781)","url":"https://www.geni.com/people/R-Dovid-Leib-Baum-of-Svidnik/6000000006712095122"},{"yi":"Geni: שיינדל בוים (גאלד) (געבוירן 1782)","en":"Geni: Scheindel Baum (Gold) (b. 1782)","url":"https://www.geni.com/people/Scheindel-Szura-Baum/6000000006712095128"},{"yi":"Geni: יושע העשיל בוים (פשעווארסק פארבינדונג)","en":"Geni: Shia Heshil Baum (Pshevorsk connection)","url":"https://www.geni.com/people/Shia-Heshil-Baum/6000000006712106266"}],"h6b-st":[{"yi":"Geni: ר' שמואל טישלער (1820-1892)","en":"Geni: R' Shmuel Tischler (1820-1892)","url":"https://www.geni.com/people/Samuel-Tischler/6000000022375852397"},{"yi":"Geni: פאני טישלער (קופפערשטיין) (1822-1895)","en":"Geni: Fani Tischler (Kupferstein) (1822-1895)","url":"https://www.geni.com/people/Fani-Tischler/6000000025975808604"}]};
     Object.keys(map).forEach(function (k) {
       var list = (POPUP_SOURCES[k] = POPUP_SOURCES[k] || []);
       map[k].forEach(function (item) {
@@ -2043,14 +2056,14 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
       { yi: "Geni: הרב ר' אליקים געציל זופניק זצ\"ל, אב\"ד סטרופקוב", en: "Geni: Rabbi Elyakim Getzel Zupnick zt\"l, Av Beis Din of Stropkov", url: "https://www.geni.com/people/Rabbi-Elyakim-Elikum-Szupnik/6000000026766928681" },
       { yi: "Geni: ר' יוסף לייב (יהודה) זופניק (ארום 1805-1853)", en: "Geni: R' Yosef Leib (Yehuda) Zupnick (c. 1805-1853)", url: "https://www.geni.com/people/Yosef-Zupnick-Zabnicki/6000000023980314222" },
       { yi: "Geni: ר' דוד לייב בוים מסווידניק (געבוירן 1781)", en: "Geni: R' Dovid Leib Baum of Svidnik (b. 1781)", url: "https://www.geni.com/people/R-Dovid-Leib-Baum-of-Svidnik/6000000006712095122" },
-      { yi: "Geni: שעיה העשיל בוים (פשעווארסק פארבינדונג)", en: "Geni: Shia Heshil Baum (Pshevorsk connection)", url: "https://www.geni.com/people/Shia-Heshil-Baum/6000000006712106266" },
+      { yi: "Geni: יושע העשיל בוים (פשעווארסק פארבינדונג)", en: "Geni: Shia Heshil Baum (Pshevorsk connection)", url: "https://www.geni.com/people/Shia-Heshil-Baum/6000000006712106266" },
       { yi: "Geni: ר' יצחק (איגנאץ) גוטמאן (1837-1886)", en: "Geni: R' Yitzchak (Ignatz) Guttmann (1837-1886)", url: "https://www.geni.com/people/Ignatz-Yitzchak-Guttmann/6000000056059675864" },
       { yi: "Geni: ר' משה האניג (1807-1904)", en: "Geni: R' Moshe Honig (1807-1904)", url: "https://www.geni.com/people/Moses-Moshe-Honig/6000000000767154004" },
       { yi: "Geni: ר' מרדכי ווייס (טאטע פון ר' יוסף חיים)", en: "Geni: R' Mordechai Weiss (father of R' Yosef Chaim)", url: "https://www.geni.com/people/x/6000000003926271685" }
     ]
   });
   function onlineSourcesHtml() {
-    return '<section class="online-sources"><h3>' + (yi() ? "אָנליין אַרכיוו-רעקאָרדס און מקורות" : "Online Archival Records &amp; Sources") + '</h3>' +
+    return '<section class="online-sources"><h3>' + (yi() ? "אנליין ארכיוו מקורות" : "Online Archival Records &amp; Sources") + '</h3>' +
       ONLINE_SOURCES.map(function (g) {
         return '<div class="os-group"><h4>' + esc(t(g.title)) + '</h4><ul>' + g.items.map(function (x) { return '<li><a href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t(x)) + ' ↗</a></li>'; }).join("") + "</ul></div>";
       }).join("") + "</section>";
@@ -2088,6 +2101,7 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
   function norm(s) { return String(s || "").toLowerCase().replace(/[֑-ׇ]/g, "").replace(/["'’‘”“()★.,]/g, " ").replace(/\s+/g, " ").trim(); }
   // Spouses of the brothers and sisters (Shia on the Eisdorfer site, Yides on the Hollender site, and the in-laws)
   // get their own small card, opened from the Spouse pill, showing their husband or wife and their children.
+  var KID_REL = {};
   (function () {
     var INLAW_CARDS = [
       {
@@ -2129,6 +2143,55 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
       var own = { spouse: back };
       if (f.children && f.children.length) own.children = f.children;
       FAMILIES[c.card] = own;
+    });
+
+    var KID_NAMESAKES = {
+      "kid-avrum-yitzchok": {
+        yi: "הייסט נאך זיין עלטער-זיידן ר' אברהם יצחק אייזדארפער ז\"ל",
+        en: "Named after his great-grandfather R' Avraham Yitzchak Eisdorfer z\"l"
+      },
+      "kid-shloma-zev": {
+        yi: "הייסט נאך זיין עלטער-זיידן ר' שלמה זאב ברייער ז\"ל",
+        en: "Named after his great-grandfather Reb Shlomo Zev Breier z\"l"
+      }
+    };
+    Object.keys(FAMILIES).forEach(function (sibId) {
+      if (!/^sib-/.test(sibId)) return;
+      var f = FAMILIES[sibId];
+      if (!f || !f.children || !f.children.length) return;
+      var sx = sibling(sibId);
+      var info = (sx && D.SIDE_INFO[sx.side]) || { surname: { yi: "", en: "" } };
+      var p1Yi = sx ? sx.name.yi : "";
+      var p1En = sx ? (EN_EVERYDAY[sibId] || sx.name.en) : "";
+      var surYi = (sibId === "sib-yides") ? "האללענדער" : (info.surname && info.surname.yi ? info.surname.yi : "");
+      var surEn = (sibId === "sib-yides") ? "Hollender" : (info.surname && info.surname.en ? info.surname.en : "");
+      var sp = f.spouse;
+      var p2Yi = sp ? sp.yi.replace(/\s*\([^)]*\)/g, "").replace(/\s+(האללענדער|אייזדארפער|בראדי)$/, "").trim() : "";
+      var p2En = sp ? sp.en.replace(/\s*\([^)]*\)/g, "").replace(/\s+(Hollender|Eisdorfer|Brody)$/, "").trim() : "";
+      var parentIds = [sibId];
+      if (sp && sp.open) parentIds.push(sp.open);
+      var kidBranch = (sx && SIDE_BRANCH[sx.side]) || "shared";
+      var assigned = [];
+      f.children.forEach(function (c, idx) {
+        if (!c || !c.img || c.open) return;
+        var kidId = "";
+        if ((sibId === "sib-shia" || sibId === "sib-yides") && c.en === "Avrum Yitzchok") kidId = "kid-avrum-yitzchok";
+        else if ((sibId === "sib-shia" || sibId === "sib-yides") && c.en === "Shloma Zev") kidId = "kid-shloma-zev";
+        else kidId = "kid-" + sibId.replace(/^sib-/, "") + "-" + idx;
+        c.open = kidId;
+        assigned.push(kidId);
+        var fullYi = c.yi + (surYi ? " " + surYi : "");
+        var fullEn = c.en + (surEn ? " " + surEn : "");
+        var roleYi = (p1Yi && p2Yi) ? ("קינד פון " + p1Yi + " און " + p2Yi + (surYi ? " " + surYi : "")) : ("קינד פון " + p1Yi + (surYi ? " " + surYi : ""));
+        var roleEn = (p1En && p2En) ? ("Child of " + p1En + " & " + p2En + (surEn ? " " + surEn : "")) : ("Child of " + p1En + (surEn ? " " + surEn : ""));
+        var ep = { id: kidId, branch: kidBranch, name: { yi: fullYi, en: fullEn }, role: { yi: roleYi, en: roleEn } };
+        if (KID_NAMESAKES[kidId]) ep.namesake = KID_NAMESAKES[kidId];
+        EXTRA_PEOPLE[kidId] = ep;
+        if (!AVATARS[kidId]) AVATARS[kidId] = { src: c.img, full: c.full || c.img, alt: { yi: fullYi, en: fullEn }, caption: c.cap || { yi: fullYi, en: fullEn } };
+      });
+      assigned.forEach(function (kidId) {
+        KID_REL[kidId] = { parents: parentIds.slice(), siblings: assigned.filter(function (x) { return x !== kidId; }) };
+      });
     });
     Object.keys(AVATARS).forEach(function (k) { var src = AVATARS[k].src; if (!AVATAR_OWNER[src] || EN_EVERYDAY[k]) AVATAR_OWNER[src] = k; });
   })();
@@ -2278,7 +2341,7 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
   function relOf(id) {
     id = canon(id);
     var r = { parents: [], spouse: [], children: [], siblings: [] };
-    var base = REL[id] || {};
+    var base = REL[id] || KID_REL[id] || {};
     ["parents", "spouse", "children", "siblings"].forEach(function (k) { r[k] = (base[k] || []).slice(); });
     var s = sibling(id);
     if (s) {
@@ -2426,9 +2489,9 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
     var r = relOf(id);
     var groups = [
       ["parents", { yi: "עלטערן", en: "Parents" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 20V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
-      ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, "⚭"],
+      ["spouse", { yi: "מאן אדער ווייב", en: "Spouse" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><circle cx="9.2" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="14.8" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>'],
       ["children", { yi: "קינדער", en: "Children" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'],
-      ["siblings", { yi: "געשוויסטער", en: "Siblings" }, "↔"]
+      ["siblings", { yi: "געשוויסטער", en: "Siblings" }, '<svg class="rel-ico rel-arrow" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" focusable="false"><path d="M4 12h16M8.5 7.5 4 12l4.5 4.5M15.5 7.5 20 12l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>']
     ];
     var rows = groups.filter(function (g) { return r[g[0]].length; }).map(function (g) {
       var ids = r[g[0]];
@@ -2516,7 +2579,7 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
     var cp = d.id ? couplePortraits(d.id) : null;
     var pav = d.id ? avatarObj(d.id) : null;
     if (pav && (MODERN_PORTRAIT.indexOf(d.id) >= 0 || !img)) img = pav;
-    function hav(a, cap) { return '<span class="av av-zoom" data-zoom="' + esc(a.src) + '" data-cap="' + esc(cap || "") + '" role="button" tabindex="0" title="' + esc(cap || "") + '"><img src="' + esc(a.src) + '" alt="' + esc(cap || "") + '"></span>'; }
+    function hav(a, cap) { return '<span class="av av-zoom" data-zoom="' + esc(a.full || a.src) + '" data-cap="' + esc(cap || "") + '" role="button" tabindex="0" title="' + esc(cap || "") + '"><img src="' + esc(a.src) + '" alt="' + esc(cap || "") + '"></span>'; }
     var av = pav ? hav(pav, avCap(pav, t(pav.alt) || d.name)) : "";
     if (cp && cp.length > 1) av = '<span class="avpair">' + cp.map(function (a) { return hav(a, avCap(a, t(a.caption) || t(a.alt))); }).join("") + "</span>";
     else if (cp && cp.length === 1) av = hav(cp[0], t(cp[0].caption) || t(cp[0].alt) || d.name);
@@ -2560,7 +2623,7 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
     if (cpExtra.length > 1 && (!img || cpExtra.some(function (a) { return MODERN_SRC.indexOf(a.src) >= 0; }))) {
       cpExtra.forEach(function (a) { shownSrc[normSrc(a.src)] = true; });
       h += '<div class="m-couple">' + cpExtra.map(function (a) { return '<figure><img src="' + esc(a.src) + '" alt="' + esc(t(a.alt)) + '" data-zoom="' + esc(a.src) + '"><figcaption>' + linkPeople(avCap(a, t(a.caption)), d.id, "span") + "</figcaption></figure>"; }).join("") + "</div>";
-    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || /^inl-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
+    } else if (img && !shownSrc[normSrc(img.src)] && !(d.id && (/^sib-/.test(d.id) || /^inl-/.test(d.id) || /^kid-/.test(d.id) || PARENT_PROFILE_IDS.indexOf(d.id) >= 0) && pav && img.src === pav.src)) {
       
       shownSrc[normSrc(img.src)] = true;
       h += '<div class="m-img"><img src="' + esc(img.src) + '" alt="' + esc(t(img.alt)) + '" data-zoom="' + esc(img.src) + '"><div class="m-cap">' + linkPeople(avCap(img, t(img.caption)), d.id, "span") + "</div></div>";
@@ -2789,8 +2852,8 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
     { type: "birthday", open: "sarah-hollender", m: "Shevat", d: 14, name: { yi: "שרה האללענדער (פריעדמאן) ע\"ה", en: "Sarah Hollender (Friedman) a\"h" }, heb: { yi: "י\"ד שבט", en: "14 Shevat" }, born: 5689 },
     { type: "birthday", open: "h4b", m: "Av", d: 2, name: { yi: "ר' יוסף חיים הכהן ווייס ז\"ל", en: "R' Yosef Chaim HaKohen Weiss z\"l" }, heb: { yi: "ב' אב", en: "2 Av" }, born: 5634 },
     {"type":"birthday","open":"h4b","m":"Cheshvan","d":8,"name":{"yi":"פייגא ווייס (האניג) ע\"ה","en":"Faiga Weiss (Honig) a\"h"},"heb":{"yi":"ח' חשון","en":"8 Cheshvan"},"born":5641},
-    { type: "birthday", open: "h4b-g", m: "Tamuz", d: 16, name: { yi: "ר' יצחק גוטמאן ז\"ל", en: "R' Yitzchok Guttman z\"l" }, heb: { yi: "ט\"ז תמוז", en: "16 Tamuz" }, born: 5649 },
-    { type: "yahrzeit", open: "h5b-mw", m: "Shevat", d: 5, name: { yi: "שיינדל ווייס ע\"ה", en: "Shindel Weisz a\"h" }, heb: { yi: "ה' שבט", en: "5 Shevat" }, note: { yi: "מאמע פון ר' יוסף חיים הכהן ווייס", en: "Mother of R' Yosef Chaim HaKohen Weiss" } },
+    { type: "birthday", open: "h4b-g", m: "Tamuz", d: 16, name: { yi: "ר' יצחק גוטמאן ז\"ל", en: "R' Yitzchok Guttman z\"l" }, heb: { yi: "ט\"ז תמוז", en: "16 Tammuz" }, born: 5649 },
+    { type: "yahrzeit", open: "h5b-mw", m: "Shevat", d: 5, name: { yi: "שיינדל ווייס ע\"ה", en: "Shindel Weiss a\"h" }, heb: { yi: "ה' שבט", en: "5 Shevat" }, note: { yi: "מאמע פון ר' יוסף חיים הכהן ווייס", en: "Mother of R' Yosef Chaim HaKohen Weiss" } },
     { type: "yahrzeit", open: "mordechai-hersh-weiss", m: "Tishrei", d: 11, name: { yi: "ר' מרדכי צבי (הערש) הכהן ווייס ז\"ל", en: "R' Mordechai Tzvi (Hersh) HaKohen Weiss z\"l" }, heb: { yi: "י\"א תשרי", en: "11 Tishrei" }, note: { yi: "טאטע פון באבע פרומעט (ווייס)", en: "Father of Baba Frimet (Weiss)" } },
     { type: "yahrzeit", open: "breindel-leah-weiss", m: "Sivan", d: 11, name: { yi: "בריינדל לאה ווייס (גוטמאן) ע\"ה", en: "Breindel (Brandel) Leah Weiss (Guttman) a\"h" }, heb: { yi: "י\"א סיון", en: "11 Sivan" }, note: { yi: "מאמע פון באבע פרומעט (ווייס)", en: "Mother of Baba Frimet (Weiss)" } },
     {"type":"yahrzeit","open":"h6b-mh","m":"Tevet","d":5,"name":{"yi":"ר' משה האניג ז\"ל","en":"R' Moshe Honig z\"l"},"heb":{"yi":"ה' טבת","en":"5 Tevet"},"note":{"yi":"טאטע פון ר' אלכסנדר אריה הכהן האניג","en":"Father of R' Alexander Aryeh Honig HaCohen"}},

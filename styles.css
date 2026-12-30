@@ -110,7 +110,7 @@ button.card{cursor:pointer}
 .tl-body{font-size:15.5px;line-height:1.62;color:var(--ink)}
 
 /* gallery */
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:start}
 .gitem{cursor:pointer;border:1px solid var(--border);background:var(--card);border-radius:12px;padding:8px;box-shadow:var(--shadow);text-align:center}
 .gitem .ph-box{aspect-ratio:3/4;background:var(--soft);border-radius:8px;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .gitem.land .ph-box{aspect-ratio:4/3}
@@ -1035,3 +1035,6 @@ span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 .tpz-stage > .treebody.tpz-board.br-all{width:1600px!important}
 .tpz-board.br-all .sides{grid-template-columns:1.4fr 1fr!important}
 .tpz-board.br-all .sides > .side:first-child > .cols2{grid-template-columns:1fr 1.35fr!important}
+
+/* Keep search bar & branch pills centered horizontally while #tree scrolls on desktop (not vertically sticky) */
+#tree:has(> .treebody.br-all) > .tree-tools, #tree:has(> .treebody.br-all) > .ttools{position:sticky;left:0;right:0;inline-size:100%;max-inline-size:100%}
