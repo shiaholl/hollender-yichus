@@ -440,6 +440,8 @@
     var tb = document.getElementById("treebody"); if (tb) tb.className = "treebody br-" + state.branch + (tpzMobile() ? " tpz-board" : "");
     if (tpzMobile()) initTpz();
     else centerDesktopTree();
+    dtpSchedule();
+    requestAnimationFrame(function () { requestAnimationFrame(dtpSchedule); });
   }
   function centerDesktopTree() {
     var host = document.getElementById("tree");
@@ -2714,6 +2716,7 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
   function renderAll() {
     renderHeader();
     TABS.forEach(function (tb) { document.getElementById("panel-" + tb.key).hidden = state.tab !== tb.key; });
+    dtpSchedule();
     renderTree(); renderStories(); renderGallery(); renderDates(); if (state.tab === "map") renderMap();
   }
 
@@ -2918,5 +2921,126 @@ var ONLINE_SOURCES = [{"title": {"yi": "שטיינבערגער און שוואר
     h += "</ol></div>";
     host.innerHTML = h;
   }
+
+  // ---------- ASS98: desktop tree panning (drag + edge arrows), desktop >= 768px only ----------
+  var dtp = { left: null, right: null, fadeL: null, fadeR: null, down: false, dragging: false, pid: null, sx: 0, sl: 0, suppress: false, raf: 0 };
+  function dtpDesktop() { return window.innerWidth >= 768; }
+  function dtpHost() { return document.getElementById("tree"); }
+  function dtpOverlayOpen() {
+    var ov = document.getElementById("overlay"), lb = document.getElementById("lb");
+    return (ov && !ov.hidden) || (lb && !lb.hidden);
+  }
+  // Distance scrolled away from the visual LEFT edge (works for LTR and for RTL negative / legacy positive scrollLeft).
+  function dtpFromLeft(host) {
+    var max = host.scrollWidth - host.clientWidth, sl = host.scrollLeft;
+    if (getComputedStyle(host).direction !== "rtl") return sl;
+    return sl <= 0 ? sl + max : sl;
+  }
+  function dtpMakeBtn(side) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "dtp-arrow dtp-" + side + " noprint";
+    b.hidden = true;
+    var d = side === "left" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7";
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + d + '"/></svg>';
+    b.addEventListener("click", function (e) {
+      e.preventDefault(); e.stopPropagation();
+      var host = dtpHost(); if (!host) return;
+      host.scrollBy({ left: side === "left" ? -380 : 380, behavior: "smooth" });
+    });
+    document.body.appendChild(b);
+    var f = document.createElement("div");
+    f.className = "dtp-fade dtp-" + side + " noprint";
+    f.setAttribute("aria-hidden", "true");
+    f.hidden = true;
+    document.body.appendChild(f);
+    return [b, f];
+  }
+  function dtpInit() {
+    if (dtp.left) return;
+    var a = dtpMakeBtn("left"), c = dtpMakeBtn("right");
+    dtp.left = a[0]; dtp.fadeL = a[1]; dtp.right = c[0]; dtp.fadeR = c[1];
+    var host = dtpHost();
+    if (host) {
+      host.addEventListener("scroll", dtpSchedule, { passive: true });
+      host.addEventListener("pointerdown", dtpDown);
+      host.addEventListener("dragstart", function (e) { if (dtpDesktop()) e.preventDefault(); });
+      host.addEventListener("click", function (e) {
+        if (dtp.suppress) { dtp.suppress = false; e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
+      }, true);
+    }
+    window.addEventListener("pointermove", dtpMove);
+    window.addEventListener("pointerup", dtpUp);
+    window.addEventListener("pointercancel", dtpUp);
+    window.addEventListener("resize", dtpSchedule);
+    window.addEventListener("scroll", dtpSchedule, { passive: true });
+    var mo = new MutationObserver(dtpSchedule);
+    ["overlay", "lb"].forEach(function (id) { var n = document.getElementById(id); if (n) mo.observe(n, { attributes: true, attributeFilter: ["hidden"] }); });
+    var pt = document.getElementById("panel-tree"); if (pt) mo.observe(pt, { attributes: true, attributeFilter: ["hidden"] });
+  }
+  function dtpSchedule() { if (dtp.raf) return; dtp.raf = requestAnimationFrame(function () { dtp.raf = 0; dtpUpdate(); }); }
+  function dtpUpdate() {
+    dtpInit();
+    var host = dtpHost(); if (!host) return;
+    var panel = document.getElementById("panel-tree");
+    var overflow = host.scrollWidth - host.clientWidth;
+    var active = dtpDesktop() && panel && !panel.hidden && overflow > 2;
+    host.classList.toggle("dtp-pan", !!active);
+    var showL = false, showR = false;
+    if (active && !dtpOverlayOpen()) {
+      var fl = dtpFromLeft(host);
+      showL = fl > 2;
+      showR = fl < overflow - 2;
+    }
+    dtp.left.hidden = !showL; dtp.fadeL.hidden = !showL;
+    dtp.right.hidden = !showR; dtp.fadeR.hidden = !showR;
+    dtp.left.setAttribute("aria-label", yi() ? "רוקט לינקס" : "Scroll left");
+    dtp.right.setAttribute("aria-label", yi() ? "רוקט רעכטס" : "Scroll right");
+    // keep the arrows over the middle of the visible tree area
+    var hr = host.getBoundingClientRect();
+    var top = Math.max(hr.top, 0), bot = Math.min(hr.bottom, window.innerHeight);
+    var mid = Math.round((top + bot) / 2);
+    dtp.left.style.top = mid + "px"; dtp.right.style.top = mid + "px";
+    dtp.fadeL.style.top = Math.round(top) + "px"; dtp.fadeR.style.top = Math.round(top) + "px";
+    dtp.fadeL.style.bottom = Math.round(Math.max(0, window.innerHeight - bot)) + "px";
+    dtp.fadeR.style.bottom = dtp.fadeL.style.bottom;
+  }
+  function dtpDown(e) {
+    dtp.suppress = false;
+    if (!dtpDesktop() || e.pointerType !== "mouse" || e.button !== 0) return;
+    var host = dtpHost();
+    if (!host || host.scrollWidth - host.clientWidth <= 2) return;
+    if (e.target.closest && e.target.closest(".tree-tools, input, textarea, select, .sugg")) return;
+    var hr = host.getBoundingClientRect();
+    if (e.clientY > hr.top + host.clientHeight) return; // on the horizontal scrollbar
+    dtp.down = true; dtp.dragging = false; dtp.pid = e.pointerId; dtp.sx = e.clientX; dtp.sl = host.scrollLeft;
+  }
+  function dtpMove(e) {
+    if (!dtp.down || e.pointerId !== dtp.pid) return;
+    var host = dtpHost(); if (!host) return;
+    var dx = e.clientX - dtp.sx;
+    if (!dtp.dragging) {
+      if (Math.abs(dx) <= 6) return;
+      dtp.dragging = true;
+      host.classList.add("dtp-dragging");
+      try { host.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    host.scrollLeft = dtp.sl - dx;
+    e.preventDefault();
+  }
+  function dtpUp(e) {
+    if (!dtp.down || (e && e.pointerId !== dtp.pid)) return;
+    var host = dtpHost();
+    dtp.down = false;
+    if (dtp.dragging) {
+      dtp.dragging = false;
+      dtp.suppress = true;
+      setTimeout(function () { dtp.suppress = false; }, 0);
+      if (host) { host.classList.remove("dtp-dragging"); try { host.releasePointerCapture(dtp.pid); } catch (err) {} }
+    }
+    dtpSchedule();
+  }
+
   renderAll();
+  dtpInit(); dtpSchedule();
 })();

@@ -1038,3 +1038,27 @@ span.fam-kid{cursor:default;border-style:dashed;background:transparent}
 
 /* Keep search bar & branch pills centered horizontally while #tree scrolls on desktop (not vertically sticky) */
 #tree:has(> .treebody.br-all) > .tree-tools, #tree:has(> .treebody.br-all) > .ttools{position:sticky;left:0;right:0;inline-size:100%;max-inline-size:100%}
+
+/* ASS98: desktop tree navigation prototype (desktop >= 768px only; phones and print untouched) */
+@media screen and (min-width:768px){
+  main:has(> #panel-tree:not([hidden])){max-width:none;padding:16px 20px 60px}
+  main:has(> #panel-tree:not([hidden])) > .panel:not(#panel-tree){max-width:1252px;margin-inline:auto}
+  #tree.dtp-pan{cursor:grab}
+  #tree.dtp-pan .card,#tree.dtp-pan .child,#tree.dtp-pan .pcard,#tree.dtp-pan button{cursor:pointer}
+  #tree.dtp-dragging,#tree.dtp-dragging *{cursor:grabbing!important;user-select:none!important;-webkit-user-select:none!important}
+  #tree.dtp-dragging img{pointer-events:none}
+  .dtp-arrow{position:fixed;top:50%;transform:translateY(-50%);z-index:35;width:42px;height:42px;border-radius:50%;
+    border:1px solid var(--border);background:color-mix(in srgb,var(--card) 92%,transparent);color:var(--gold);
+    box-shadow:0 1px 2px rgba(70,50,25,.06),0 6px 18px -8px rgba(70,50,25,.28);display:flex;align-items:center;justify-content:center;
+    padding:0;cursor:pointer;opacity:.92;transition:opacity .15s,background .15s,box-shadow .15s;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+  .dtp-arrow:hover{opacity:1;background:var(--card);box-shadow:0 2px 4px rgba(70,50,25,.08),0 10px 24px -8px rgba(70,50,25,.35)}
+  .dtp-arrow[hidden]{display:none!important}
+  .dtp-arrow.dtp-left{left:12px}
+  .dtp-arrow.dtp-right{right:12px}
+  .dtp-fade{position:fixed;top:0;bottom:0;width:64px;pointer-events:none;z-index:34}
+  .dtp-fade[hidden]{display:none!important}
+  .dtp-fade.dtp-left{left:0;background:linear-gradient(to right,color-mix(in srgb,var(--bg) 88%,transparent),transparent)}
+  .dtp-fade.dtp-right{right:0;background:linear-gradient(to left,color-mix(in srgb,var(--bg) 88%,transparent),transparent)}
+}
+@media screen and (max-width:767px){ .dtp-arrow,.dtp-fade{display:none!important} }
+@media print{ .dtp-arrow,.dtp-fade{display:none!important} #tree.dtp-pan,#tree.dtp-dragging{cursor:auto!important} }
